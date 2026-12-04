@@ -1,0 +1,122 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Maiti, Suvadeep": {
+      "orcid": "0009-0002-0695-8255",
+      "affiliations": [
+        {
+          "name": "International Institute of Information Technology, Hyderabad",
+          "identifier": "https://ror.org/05f11g639",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "S, Mythirayee": {
+      "orcid": "0009-0000-9163-1147",
+      "affiliations": [
+        {
+          "name": "National Institute of Mental Health and Neurosciences",
+          "identifier": "https://ror.org/0405n5e57",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bapi, Raju Surampudi": {
+      "orcid": "0000-0003-2204-0890",
+      "affiliations": [
+        {
+          "name": "International Institute of Information Technology, Hyderabad",
+          "identifier": "https://ror.org/05f11g639",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Srijithesh, PR": {
+      "orcid": "0000-0003-4979-1862",
+      "affiliations": [
+        {
+          "name": "National Institute of Mental Health and Neurosciences",
+          "identifier": "https://ror.org/0405n5e57",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sharma, Shivam": {
+      "orcid": "0009-0008-5655-501X",
+      "affiliations": [
+        {
+          "name": "International Institute of Information Technology, Hyderabad",
+          "identifier": "https://ror.org/05f11g639",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14873844",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-06747-w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001118",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001118",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.66 GB (41 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Whole-night clinical polysomnography recordings from 40 Indian stroke patients, totaling about 313 recording hours. The data include AASM-standard scalp EEG, EOG, chin and limb EMG, ECG, respiratory effort and airflow, and SpO2, together with 30-second sleep-stage scoring events. This BIDS conversion supports sleep analysis in stroke populations.",
+  "methods_description": "Clinical whole-night polysomnography with AASM scalp EEG (F3/F4/C3/C4/O1/O2 referenced to M1/M2), EOG, chin/limb EMG, ECG, respiratory effort/airflow and SpO2 oximetry, sampled at 256 Hz. Sleep stages were scored in 30-second epochs. Data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "sleep staging"
+    }
+  ],
+  "source_hash": "97473f93564be000b4466c51e9e6a3c8ce3d4104713a6950320e29215d4a0a97"
+}
