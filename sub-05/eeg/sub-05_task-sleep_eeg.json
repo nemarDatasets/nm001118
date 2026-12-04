@@ -1,0 +1,19 @@
+{
+  "TaskName": "sleep",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 24878.99609375,
+  "RecordingType": "continuous",
+  "EEGReference": "M1/M2 mastoid references (AASM montage)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 4,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 13,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Overnight clinical polysomnography recording in stroke patients (EEG, EOG, EMG, ECG, respiratory and oximetry channels)"
+}

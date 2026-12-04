@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Epoch onset relative to start of PSG recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Epoch duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Scored sleep stage label from SOMNOmedics Sleep profile"
+  },
+  "sleep_stage": {
+    "Description": "Scored sleep stage (Wake, N1, N2, N3, N4, REM, Movement, A)"
+  }
+}

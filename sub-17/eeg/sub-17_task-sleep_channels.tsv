@@ -1,0 +1,27 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+E1:M2	EOG	uV	0.0	256.0	ElectroOculoGram	512.0	good	n/a
+E2:M2	EOG	uV	0.0	256.0	ElectroOculoGram	512.0	good	n/a
+F4:M1	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
+F3:M2	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
+C4:M1	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
+C3:M2	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
+O2:M1	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
+O1:M2	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
+Chin 1	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
+Chin 2	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
+ECG	ECG	uV	0.0	256.0	ElectroCardioGram	512.0	good	n/a
+PLM l	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
+PLM r	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
+Snore	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Pressure Snore	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Pressure Flow	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Flow Th	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+RIP Abdomen	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+SPO2	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Pulse	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Pos.	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+RIP Thorax	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Light	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Accu	MISC	mV	0.0	256.0	Miscellaneous	512.0	good	n/a
+Activit	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+Sum RIPs	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a

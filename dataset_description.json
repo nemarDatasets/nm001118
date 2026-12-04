@@ -1,0 +1,35 @@
+{
+  "Name": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Maiti, Suvadeep",
+    "S, Mythirayee",
+    "Bapi, Raju Surampudi",
+    "Srijithesh, PR",
+    "Sharma, Shivam"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.14873844",
+      "URL": "https://zenodo.org/records/14873844"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Approval was obtained from the NIMHANS Institutional Ethics Committee [No. All participating patients provided written informed consent, ensuring they were fully aware of the study procedures and objectives. (PMC13004959, Ethics statement)"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/14873844",
+    "https://doi.org/10.1038/s41597-026-06747-w"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

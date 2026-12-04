@@ -1,0 +1,21 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+E1:M2	EOG	uV	0.0	128.0	ElectroOculoGram	256.0	good	n/a
+E2:M2	EOG	uV	0.0	128.0	ElectroOculoGram	256.0	good	n/a
+C4:M1	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
+C3:M2	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
+O2:M1	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
+O1:M2	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
+EMG	EMG	uV	0.0	128.0	ElectroMyoGram	256.0	good	n/a
+ECG 2	ECG	uV	0.0	128.0	ElectroCardioGram	256.0	good	n/a
+PLMr	EMG	uV	0.0	128.0	ElectroMyoGram	256.0	good	n/a
+Snore	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Pressure Snore	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Pressure Flow	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Flow Th	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Thorax	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+SPO2	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Pulse	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Pleth	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Pos.	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Light	MISC	n/a	0.0	128.0	Miscellaneous	256.0	good	n/a
+Battery	MISC	mV	0.0	128.0	Miscellaneous	256.0	good	n/a

@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "species": {
+    "Description": "Species of the participant"
+  },
+  "clinical_group": {
+    "Description": "Clinical diagnosis cohort"
+  },
+  "recording_hours": {
+    "Description": "Duration of overnight polysomnography recording",
+    "Units": "hours"
+  }
+}
