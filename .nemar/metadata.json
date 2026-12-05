@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
+  "description": "Whole-night clinical polysomnography recordings from 40 Indian stroke patients, totaling about 313 recording hours, converted to BIDS. The data include AASM-standard scalp EEG (F3/F4/C3/C4/O1/O2 referenced to M1/M2), EOG, chin and limb EMG, ECG, respiratory effort and airflow, and SpO2, together with 30-second sleep-stage scoring events. The dataset supports sleep analysis in stroke populations.",
+  "methods_description": "Clinical whole-night polysomnography following AASM scalp EEG montage, with EOG, EMG, ECG, respiratory and oximetry channels sampled at 256 Hz and sleep stages scored in 30-second epochs. The BIDS conversion used MNE-BIDS without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maiti, Suvadeep": {
       "orcid": "0009-0002-0695-8255",
@@ -53,6 +58,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "sleep staging"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.14873844",
@@ -75,14 +103,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.66 GB (41 files)"
   ],
@@ -93,30 +118,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Whole-night clinical polysomnography recordings from 40 Indian stroke patients, totaling about 313 recording hours. The data include AASM-standard scalp EEG, EOG, chin and limb EMG, ECG, respiratory effort and airflow, and SpO2, together with 30-second sleep-stage scoring events. This BIDS conversion supports sleep analysis in stroke populations.",
-  "methods_description": "Clinical whole-night polysomnography with AASM scalp EEG (F3/F4/C3/C4/O1/O2 referenced to M1/M2), EOG, chin/limb EMG, ECG, respiratory effort/airflow and SpO2 oximetry, sampled at 256 Hz. Sleep stages were scored in 30-second epochs. Data were converted to BIDS with MNE-BIDS without altering signal values.",
-  "keywords": [
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "sleep staging"
-    }
-  ],
-  "source_hash": "97473f93564be000b4466c51e9e6a3c8ce3d4104713a6950320e29215d4a0a97"
+  "source_hash": "afa89bfe0b2807d7b354597c268bfcca0dd3bdc67d45fe7e645304d4b104d994"
 }
