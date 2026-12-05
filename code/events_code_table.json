@@ -1,0 +1,103 @@
+{
+  "dataset_id": "nm001118",
+  "sources": [
+    {
+      "url": "https://zenodo.org/records/14873844",
+      "note": "Zenodo record of the iSLEEPS polysomnography dataset, description read 2026-12-05"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41597-026-06747-w",
+      "note": "data descriptor (PMC13004959), full text read 2026-12-05 via NCBI efetch"
+    }
+  ],
+  "trial_type": {
+    "Wake": {
+      "name": "Wake",
+      "description": "Wake epoch of the sleep-stage scoring: stages manually scored at 30-second epochs per AASM (2017).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs, detailed respiratory events, periodic limb movements, oxygen desaturation episodes, and clinical metrics, as per AASM (2017) guidelines.\""
+    },
+    "N1": {
+      "name": "Sleep stage N1",
+      "description": "NREM stage N1 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "N2": {
+      "name": "Sleep stage N2",
+      "description": "NREM stage N2 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "N3": {
+      "name": "Sleep stage N3",
+      "description": "NREM stage N3 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "REM": {
+      "name": "REM sleep",
+      "description": "REM epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "A": {
+      "name": "A",
+      "description": "not documented upstream",
+      "source": "neither the Zenodo record 14873844 nor the data descriptor defines this label of the sleep-stage sheet"
+    },
+    "Artefact": {
+      "name": "Artefact",
+      "description": "not documented upstream",
+      "source": "neither the Zenodo record 14873844 nor the data descriptor defines this label"
+    },
+    "Movement": {
+      "name": "Movement",
+      "description": "not documented upstream",
+      "source": "neither the Zenodo record 14873844 nor the data descriptor defines this label"
+    }
+  },
+  "sleep_stage": {
+    "Wake": {
+      "name": "Wake",
+      "description": "Wake epoch of the sleep-stage scoring (AASM 2017, 30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "N1": {
+      "name": "Sleep stage N1",
+      "description": "NREM stage N1 epoch (AASM 2017, 30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "N2": {
+      "name": "Sleep stage N2",
+      "description": "NREM stage N2 epoch (AASM 2017, 30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "N3": {
+      "name": "Sleep stage N3",
+      "description": "NREM stage N3 epoch (AASM 2017, 30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "REM": {
+      "name": "REM sleep",
+      "description": "REM epoch (AASM 2017, 30-second epochs).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines.\""
+    },
+    "A": {
+      "name": "A",
+      "description": "not documented upstream",
+      "source": "not defined in the record or the data descriptor"
+    },
+    "Artefact": {
+      "name": "Artefact",
+      "description": "not documented upstream",
+      "source": "not defined in the record or the data descriptor"
+    },
+    "Movement": {
+      "name": "Movement",
+      "description": "not documented upstream",
+      "source": "not defined in the record or the data descriptor"
+    }
+  },
+  "columns": {
+    "sleep_stage": {
+      "Description": "Sleep stage of the epoch as stored in the upstream annotation file (sleep stages manually scored at 30-second epochs, AASM 2017).",
+      "source": "paper: \"sleep stages manually scored at 30-second epochs\""
+    }
+  }
+}

@@ -1,16 +1,35 @@
 {
   "onset": {
     "Description": "Epoch onset relative to start of PSG recording",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "Epoch duration",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
-    "Description": "Scored sleep stage label from SOMNOmedics Sleep profile"
+    "Description": "Scored sleep stage label from SOMNOmedics Sleep profile",
+    "LongName": "Event category",
+    "Levels": {
+      "A": "not documented upstream",
+      "N1": "Sleep stage N1: NREM stage N1 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "N2": "Sleep stage N2: NREM stage N2 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "N3": "Sleep stage N3: NREM stage N3 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "REM": "REM sleep: REM epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
+      "Wake": "Wake epoch of the sleep-stage scoring: stages manually scored at 30-second epochs per AASM (2017)."
+    }
   },
   "sleep_stage": {
-    "Description": "Scored sleep stage (Wake, N1, N2, N3, N4, REM, Movement, A)"
+    "Description": "Scored sleep stage (Wake, N1, N2, N3, N4, REM, Movement, A)",
+    "Levels": {
+      "A": "not documented upstream",
+      "N1": "Sleep stage N1: NREM stage N1 epoch (AASM 2017, 30-second epochs).",
+      "N2": "Sleep stage N2: NREM stage N2 epoch (AASM 2017, 30-second epochs).",
+      "N3": "Sleep stage N3: NREM stage N3 epoch (AASM 2017, 30-second epochs).",
+      "REM": "REM sleep: REM epoch (AASM 2017, 30-second epochs).",
+      "Wake": "Wake epoch of the sleep-stage scoring (AASM 2017, 30-second epochs)."
+    }
   }
 }
