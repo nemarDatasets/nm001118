@@ -1,3 +1,8 @@
+1.1.1 2026-12-06
+  - README corrections after an independent audit; no data file, sidecar or event file changed. The filters bullet now says that the generic header text "HP:10.0Hz LP:1000.0Hz N:NoneHz" of sub-01 and sub-02 was not copied into channels.tsv (low_cutoff, high_cutoff and notch are n/a for those two recordings); the units sentence now says that n/a is also written where the header gives a non-unit label ("position" for Pos. in 37 recordings) and for the non-biopotential channels of sub-01 and sub-02.
+  - README names the data descriptor by its title (Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients, Scientific Data 2026, doi:10.1038/s41597-026-06747-w) and uses iSLEEPS only as the acronym of the 100-patient dataset; the SpO2 alignment check is described as consistent within the 30-second resolution of the SpO2 sheet; the SN15/SN28 comparison is stated precisely (event rows identical, SN28.xlsx has no "Sleep stage" column, authors' subject_description.xlsx gives identical clinical rows).
+  - Version set to 1.1.1.
+
 1.1.0 2026-12-06
   - Rebuilt the sidecars from the recording headers: channels.tsv now lists every channel at its own sampling rate and unit with the types EEG, EOG, EMG, ECG, RESP and MISC (previously all channels were listed at 256 Hz in uV), and the *_eeg.json files give manufacturer, model, hardware filters and per-recording channel counts.
   - Rebuilt events.tsv from the upstream annotation workbooks and the EDF+ annotations, aligned to the recording start (sleep stages plus respiratory events, desaturations, arousals, periodic limb movements and Lights On/Off markers); events.json now describes only these columns and values (one file, task-sleep_events.json, replaces the per-subject copies).
