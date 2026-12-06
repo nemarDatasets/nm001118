@@ -1,35 +1,91 @@
 {
   "onset": {
-    "Description": "Epoch onset relative to start of PSG recording",
+    "Description": "Onset in seconds from the start of the EDF recording (first data point). Events and epochs are placed by the time of day of the annotation workbook measured against the EDF header start time of day; epochs that started before the first data point are shortened to start at 0.",
     "Units": "s",
     "LongName": "Event onset"
   },
   "duration": {
-    "Description": "Epoch duration",
+    "Description": "Duration in seconds (Time end minus Time start in the workbook sheets; 30 s for sleep-profile epochs, shortened where the epoch extends beyond the recording; 0 for EDF+ markers).",
     "Units": "s",
     "LongName": "Event duration"
   },
   "trial_type": {
-    "Description": "Scored sleep stage label from SOMNOmedics Sleep profile",
+    "Description": "Name of the epoch label or event exactly as written in the upstream workbook or EDF+ annotation.",
     "LongName": "Event category",
     "Levels": {
-      "A": "not documented upstream",
-      "N1": "Sleep stage N1: NREM stage N1 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
-      "N2": "Sleep stage N2: NREM stage N2 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
-      "N3": "Sleep stage N3: NREM stage N3 epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
-      "REM": "REM sleep: REM epoch of the AASM (2017) sleep-stage scoring (30-second epochs).",
-      "Wake": "Wake epoch of the sleep-stage scoring: stages manually scored at 30-second epochs per AASM (2017)."
+      "A": "not documented upstream (value 'A' in the sleep-profile sheet; the data descriptor does not define it)",
+      "Arousal": "event named 'Arousal' in the sheet(s) Classification Arousals; arousal; the data descriptor says the annotation files document sleep-related arousals",
+      "Arousal (Autonomic)": "event named 'Arousal (Autonomic)' in the sheet(s) Classification Arousals; arousal; the data descriptor says the annotation files document sleep-related arousals",
+      "Arousal (EEG)": "event named 'Arousal (EEG)' in the sheet(s) Classification Arousals; arousal; the data descriptor says the annotation files document sleep-related arousals",
+      "Arousal (EMG)": "event named 'Arousal (EMG)' in the sheet(s) Classification Arousals; arousal; the data descriptor says the annotation files document sleep-related arousals",
+      "Artefact": "not documented upstream under this spelling; the data descriptor says that “Sleep stage?” or “Artifact” labels denote ambiguous or unscorable epochs, typically occurring after “Lights On” or due to technical issues",
+      "Body Position Desaturation": "event named 'Body Position Desaturation' in the sheet(s) SpO2 Events; not documented upstream beyond its name",
+      "Body event": "event named 'Body event' in the sheet(s) Flow Events; not documented upstream beyond its name",
+      "Central Apnea": "event named 'Central Apnea' in the sheet(s) Flow Events; respiratory event named in the data descriptor (Data Records, Flow Events sheet)",
+      "Desaturation": "event named 'Desaturation' in the sheet(s) SpO2 Events; oxygen desaturation event; the data descriptor says the annotation files document oxygen desaturation events",
+      "Hypopnea": "event named 'Hypopnea' in the sheet(s) Flow Events; respiratory event named in the data descriptor (Data Records, Flow Events sheet)",
+      "I-Marker": "event named 'I-Marker' in the sheet(s) PLM Events; not documented upstream beyond its name",
+      "LM Arousal": "event named 'LM Arousal' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "LM Arousal (Autonomic)": "event named 'LM Arousal (Autonomic)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "LM Arousal (EEG)": "event named 'LM Arousal (EEG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "LM Arousal (EMG)": "event named 'LM Arousal (EMG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "LM Body Position": "event named 'LM Body Position' in the sheet(s) PLM Events; not documented upstream beyond its name",
+      "LM Resp": "event named 'LM Resp' in the sheet(s) PLM Events; not documented upstream beyond its name",
+      "Lights Off": "EDF+ marker 'Lights Off' (kept with the capitalisation recorded in the file); not defined in the record or the data descriptor",
+      "Lights On": "EDF+ marker 'Lights On' (kept with the capitalisation recorded in the file); the data descriptor refers to “Lights On” as the time after which unscorable epochs typically occur",
+      "Mixed Apnea": "event named 'Mixed Apnea' in the sheet(s) Flow Events; respiratory event named in the data descriptor (Data Records, Flow Events sheet)",
+      "Movement": "value 'Movement' of the sleep-profile sheet; the sheet lists its possible values as N4,N3,N2,N1,REM,Wake,Movement; not defined further upstream",
+      "N1": "NREM stage N1 epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "N2": "NREM stage N2 epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "N3": "NREM stage N3 epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "Obstructive Apnea": "event named 'Obstructive Apnea' in the sheet(s) Flow Events; respiratory event named in the data descriptor (Data Records, Flow Events sheet)",
+      "P-Marker": "event named 'P-Marker' in the sheet(s) PLM Events; not documented upstream beyond its name",
+      "PLM Arousal": "event named 'PLM Arousal' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "PLM Arousal (Autonomic)": "event named 'PLM Arousal (Autonomic)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "PLM Arousal (EEG)": "event named 'PLM Arousal (EEG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "PLM Arousal (EMG)": "event named 'PLM Arousal (EMG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "REM": "REM epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "RERA": "event named 'RERA' in the sheet(s) Flow Events; Respiratory Effort-Related Arousal, named in the data descriptor (Data Records, Flow Events sheet)",
+      "Respiratory Arousal": "event named 'Respiratory Arousal' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Respiratory Arousal (Autonomic)": "event named 'Respiratory Arousal (Autonomic)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Respiratory Arousal (EEG)": "event named 'Respiratory Arousal (EEG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Respiratory Arousal (EMG)": "event named 'Respiratory Arousal (EMG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Snore Arousal": "event named 'Snore Arousal' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Snore Arousal (EEG)": "event named 'Snore Arousal (EEG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Snore Arousal (EMG)": "event named 'Snore Arousal (EMG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "SpO2 Arousal (Autonomic)": "event named 'SpO2 Arousal (Autonomic)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "SpO2 Arousal (EEG)": "event named 'SpO2 Arousal (EEG)' in the sheet(s) Classification Arousals; not documented upstream beyond its name",
+      "Wake": "Wake epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "lights off": "EDF+ marker 'Lights Off' (kept with the capitalisation recorded in the file); not defined in the record or the data descriptor",
+      "lights on": "EDF+ marker 'Lights On' (kept with the capitalisation recorded in the file); the data descriptor refers to “Lights On” as the time after which unscorable epochs typically occur"
     }
   },
-  "sleep_stage": {
-    "Description": "Scored sleep stage (Wake, N1, N2, N3, N4, REM, Movement, A)",
+  "event_source": {
+    "Description": "Where the row comes from: the sheet of the upstream annotation workbook (SN<number>.xlsx) or the EDF+ annotations channel of the recording.",
     "Levels": {
-      "A": "not documented upstream",
-      "N1": "Sleep stage N1: NREM stage N1 epoch (AASM 2017, 30-second epochs).",
-      "N2": "Sleep stage N2: NREM stage N2 epoch (AASM 2017, 30-second epochs).",
-      "N3": "Sleep stage N3: NREM stage N3 epoch (AASM 2017, 30-second epochs).",
-      "REM": "REM sleep: REM epoch (AASM 2017, 30-second epochs).",
-      "Wake": "Wake epoch of the sleep-stage scoring (AASM 2017, 30-second epochs)."
+      "Classification Arousals": "event from the sheet 'Classification Arousals' of the upstream annotation workbook; Value unit: s",
+      "EDF+ annotation": "marker stored in the EDF+ annotations channel of the recording itself",
+      "Flow Events": "event from the sheet 'Flow Events' of the upstream annotation workbook; Value unit: s",
+      "PLM Events": "event from the sheet 'PLM Events' of the upstream annotation workbook; Value unit: dB*s",
+      "Sleep profile": "30-second sleep-stage epoch from the 'Sleep profile' sheet of the upstream annotation workbook (manual scoring, AASM 2017)",
+      "SpO2 Events": "event from the sheet 'SpO2 Events' of the upstream annotation workbook; Value unit: %"
+    }
+  },
+  "event_value": {
+    "Description": "Content of the 'Value' column of the workbook sheet in the unit stated in that sheet's 'Unit' header row (see Levels of event_source); n/a for sleep-profile epochs and EDF+ markers. Its meaning is not defined further upstream.",
+    "Units": "see event_source"
+  },
+  "sleep_stage": {
+    "Description": "For sleep-profile epochs the epoch label; for events the content of the 'Sleep stage' column of the sheet (stage during the event); n/a where the sheet has no such column and for EDF+ markers.",
+    "Levels": {
+      "Wake": "Wake epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "N1": "NREM stage N1 epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "N2": "NREM stage N2 epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "N3": "NREM stage N3 epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "REM": "REM epoch of the manually scored sleep profile (30-second epochs, AASM 2017)",
+      "Movement": "value 'Movement' of the sleep-profile sheet; the sheet lists its possible values as N4,N3,N2,N1,REM,Wake,Movement; not defined further upstream",
+      "A": "not documented upstream (value 'A' in the sleep-profile sheet; the data descriptor does not define it)",
+      "Artefact": "not documented upstream under this spelling; the data descriptor says that “Sleep stage?” or “Artifact” labels denote ambiguous or unscorable epochs, typically occurring after “Lights On” or due to technical issues"
     }
   }
 }

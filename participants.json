@@ -1,15 +1,15 @@
 {
   "participant_id": {
-    "Description": "Unique participant identifier"
+    "Description": "Participant label; the number is the number of the upstream recording (sub-05 is SN5.edf). sub-28 is not present, see README."
   },
   "species": {
     "Description": "Species of the participant"
   },
   "clinical_group": {
-    "Description": "Clinical diagnosis cohort"
+    "Description": "Clinical cohort: patients diagnosed with ischemic stroke within one month of onset (data descriptor, Methods, Study Subjects). Age and sex are not part of the Zenodo record."
   },
   "recording_hours": {
-    "Description": "Duration of overnight polysomnography recording",
+    "Description": "Duration of the overnight polysomnography recording, from the EDF header (number of records times record duration).",
     "Units": "hours"
   }
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Whole-night clinical polysomnography recordings from 40 Indian stroke patients, totaling about 313 recording hours, converted to BIDS. The data include AASM-standard scalp EEG (F3/F4/C3/C4/O1/O2 referenced to M1/M2), EOG, chin and limb EMG, ECG, respiratory effort and airflow, and SpO2, together with 30-second sleep-stage scoring events. The dataset supports sleep analysis in stroke populations.",
-  "methods_description": "Clinical whole-night polysomnography following AASM scalp EEG montage, with EOG, EMG, ECG, respiratory and oximetry channels sampled at 256 Hz and sleep stages scored in 30-second epochs. The BIDS conversion used MNE-BIDS without altering signal values.",
+  "description": "Whole-night clinical polysomnography (PSG) recordings of 39 patients with ischemic stroke from NIMHANS, Bengaluru, India (306.05 recording hours), converted to BIDS from Zenodo record 14873844 (iSLEEPS data descriptor, doi:10.1038/s41597-026-06747-w). Scalp EEG with mastoid references, EOG, EMG, ECG, airflow, respiratory effort, snore, SpO2 and other channels at their own sampling rates, with manually scored 30-second sleep stages (AASM 2017) and respiratory, desaturation, arousal and periodic-limb-movement events in the events files.",
+  "methods_description": "Overnight PSG recorded with the SOMNOscreen plus system and stored as EDF+; the deposited EDF files hold the upstream signal data unchanged (only patient and recording identification, start date and start time of the header were overwritten). Channel sampling rates are those of the EDF headers (mostly 128 Hz EEG/EOG, 256 Hz EMG/ECG, 4 Hz SpO2). Sleep stages and events were taken from the upstream annotation workbooks and EDF+ markers and aligned to the recording start.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {

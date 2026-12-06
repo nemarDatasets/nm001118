@@ -1,19 +1,54 @@
 {
   "TaskName": "sleep",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": 50.0,
-  "SamplingFrequency": 256.0,
-  "SoftwareFilters": "n/a",
-  "RecordingDuration": 23602.99609375,
-  "RecordingType": "continuous",
-  "EEGReference": "M1/M2 mastoid references (AASM montage)",
+  "TaskDescription": "Overnight polysomnography (PSG) of a patient with ischemic stroke, performed according to the AASM 2017 guidelines with the SOMNOscreen plus system (SOMNOmedics GmbH, Germany) at the National Institute of Mental Health and Neurosciences (NIMHANS), Bengaluru, India; sleep stages were manually scored in 30-second epochs.",
+  "InstitutionName": "National Institute of Mental Health and Neurosciences (NIMHANS)",
+  "InstitutionAddress": "Bengaluru, India",
+  "Manufacturer": "SOMNOmedics GmbH",
+  "ManufacturersModelName": "SOMNOscreen plus",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 128.0,
+  "EEGReference": "bilateral mastoids (M1/M2), named in each EEG channel label",
   "EEGGround": "n/a",
   "EEGPlacementScheme": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "EEG, EOG and EMG channels": {
+      "HighpassFilter": {
+        "CutoffFrequency": 0.2
+      },
+      "LowpassFilter": {
+        "CutoffFrequency": 35
+      },
+      "NotchFilter": {
+        "CutoffFrequency": 50
+      }
+    },
+    "ECG channel": {
+      "HighpassFilter": {
+        "CutoffFrequency": 0.3
+      },
+      "LowpassFilter": {
+        "CutoffFrequency": 70
+      },
+      "NotchFilter": {
+        "CutoffFrequency": "enabled, frequency not stated"
+      }
+    },
+    "Respiratory channels (thoracoabdominal belts, nasal pressure, thermistor)": {
+      "HighpassFilter": {
+        "CutoffFrequency": 0.1
+      },
+      "LowpassFilter": {
+        "CutoffFrequency": 15
+      }
+    }
+  },
+  "RecordingDuration": 23603.0,
+  "RecordingType": "continuous",
   "EEGChannelCount": 6,
   "EOGChannelCount": 2,
   "ECGChannelCount": 1,
   "EMGChannelCount": 4,
-  "MiscChannelCount": 15,
-  "TriggerChannelCount": 0,
-  "TaskDescription": "Overnight clinical polysomnography recording in stroke patients (EEG, EOG, EMG, ECG, respiratory and oximetry channels)"
+  "MISCChannelCount": 9,
+  "TriggerChannelCount": 0
 }

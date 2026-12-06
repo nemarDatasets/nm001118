@@ -1,716 +1,808 @@
-onset	duration	trial_type	sleep_stage
-0.000	30.000	A	A
-30.000	30.000	Wake	Wake
-60.000	30.000	Wake	Wake
-90.000	30.000	Wake	Wake
-120.000	30.000	Wake	Wake
-150.000	30.000	Wake	Wake
-180.000	30.000	Wake	Wake
-210.000	30.000	Wake	Wake
-240.000	30.000	Wake	Wake
-270.000	30.000	Wake	Wake
-300.000	30.000	Wake	Wake
-330.000	30.000	Wake	Wake
-360.000	30.000	Wake	Wake
-390.000	30.000	Wake	Wake
-420.000	30.000	Wake	Wake
-450.000	30.000	Wake	Wake
-480.000	30.000	Wake	Wake
-510.000	30.000	Wake	Wake
-540.000	30.000	Wake	Wake
-570.000	30.000	Wake	Wake
-600.000	30.000	Wake	Wake
-630.000	30.000	Wake	Wake
-660.000	30.000	Wake	Wake
-690.000	30.000	Wake	Wake
-720.000	30.000	Wake	Wake
-750.000	30.000	Wake	Wake
-780.000	30.000	Wake	Wake
-810.000	30.000	Wake	Wake
-840.000	30.000	Wake	Wake
-870.000	30.000	Wake	Wake
-900.000	30.000	Wake	Wake
-930.000	30.000	Wake	Wake
-960.000	30.000	Wake	Wake
-990.000	30.000	Wake	Wake
-1020.000	30.000	Wake	Wake
-1050.000	30.000	Wake	Wake
-1080.000	30.000	Wake	Wake
-1110.000	30.000	Wake	Wake
-1140.000	30.000	Wake	Wake
-1170.000	30.000	Wake	Wake
-1200.000	30.000	Wake	Wake
-1230.000	30.000	Wake	Wake
-1260.000	30.000	Wake	Wake
-1290.000	30.000	Wake	Wake
-1320.000	30.000	Wake	Wake
-1350.000	30.000	Wake	Wake
-1380.000	30.000	Wake	Wake
-1410.000	30.000	Wake	Wake
-1440.000	30.000	Wake	Wake
-1470.000	30.000	Wake	Wake
-1500.000	30.000	Wake	Wake
-1530.000	30.000	Wake	Wake
-1560.000	30.000	Wake	Wake
-1590.000	30.000	Wake	Wake
-1620.000	30.000	Wake	Wake
-1650.000	30.000	Wake	Wake
-1680.000	30.000	Wake	Wake
-1710.000	30.000	Wake	Wake
-1740.000	30.000	Wake	Wake
-1770.000	30.000	Wake	Wake
-1800.000	30.000	Wake	Wake
-1830.000	30.000	Wake	Wake
-1860.000	30.000	Wake	Wake
-1890.000	30.000	Wake	Wake
-1920.000	30.000	Wake	Wake
-1950.000	30.000	Wake	Wake
-1980.000	30.000	Wake	Wake
-2010.000	30.000	Wake	Wake
-2040.000	30.000	Wake	Wake
-2070.000	30.000	Wake	Wake
-2100.000	30.000	Wake	Wake
-2130.000	30.000	Wake	Wake
-2160.000	30.000	Wake	Wake
-2190.000	30.000	Wake	Wake
-2220.000	30.000	Wake	Wake
-2250.000	30.000	Wake	Wake
-2280.000	30.000	Wake	Wake
-2310.000	30.000	Wake	Wake
-2340.000	30.000	Wake	Wake
-2370.000	30.000	Wake	Wake
-2400.000	30.000	N1	N1
-2430.000	30.000	N1	N1
-2460.000	30.000	N1	N1
-2490.000	30.000	N1	N1
-2520.000	30.000	N1	N1
-2550.000	30.000	N1	N1
-2580.000	30.000	N2	N2
-2610.000	30.000	N2	N2
-2640.000	30.000	N2	N2
-2670.000	30.000	N2	N2
-2700.000	30.000	N2	N2
-2730.000	30.000	N2	N2
-2760.000	30.000	N2	N2
-2790.000	30.000	N2	N2
-2820.000	30.000	N2	N2
-2850.000	30.000	N2	N2
-2880.000	30.000	N2	N2
-2910.000	30.000	N2	N2
-2940.000	30.000	N2	N2
-2970.000	30.000	N2	N2
-3000.000	30.000	N2	N2
-3030.000	30.000	N2	N2
-3060.000	30.000	N2	N2
-3090.000	30.000	N2	N2
-3120.000	30.000	N2	N2
-3150.000	30.000	N2	N2
-3180.000	30.000	N2	N2
-3210.000	30.000	N2	N2
-3240.000	30.000	Wake	Wake
-3270.000	30.000	N1	N1
-3300.000	30.000	N2	N2
-3330.000	30.000	N2	N2
-3360.000	30.000	N2	N2
-3390.000	30.000	N2	N2
-3420.000	30.000	N2	N2
-3450.000	30.000	N2	N2
-3480.000	30.000	N2	N2
-3510.000	30.000	N2	N2
-3540.000	30.000	Wake	Wake
-3570.000	30.000	Wake	Wake
-3600.000	30.000	Wake	Wake
-3630.000	30.000	Wake	Wake
-3660.000	30.000	Wake	Wake
-3690.000	30.000	Wake	Wake
-3720.000	30.000	Wake	Wake
-3750.000	30.000	Wake	Wake
-3780.000	30.000	Wake	Wake
-3810.000	30.000	Wake	Wake
-3840.000	30.000	Wake	Wake
-3870.000	30.000	Wake	Wake
-3900.000	30.000	Wake	Wake
-3930.000	30.000	Wake	Wake
-3960.000	30.000	Wake	Wake
-3990.000	30.000	Wake	Wake
-4020.000	30.000	Wake	Wake
-4050.000	30.000	Wake	Wake
-4080.000	30.000	Wake	Wake
-4110.000	30.000	Wake	Wake
-4140.000	30.000	A	A
-4170.000	30.000	A	A
-4200.000	30.000	A	A
-4230.000	30.000	A	A
-4260.000	30.000	A	A
-4290.000	30.000	A	A
-4320.000	30.000	A	A
-4350.000	30.000	A	A
-4380.000	30.000	A	A
-4410.000	30.000	A	A
-4440.000	30.000	Wake	Wake
-4470.000	30.000	Wake	Wake
-4500.000	30.000	Wake	Wake
-4530.000	30.000	Wake	Wake
-4560.000	30.000	Wake	Wake
-4590.000	30.000	Wake	Wake
-4620.000	30.000	Wake	Wake
-4650.000	30.000	Wake	Wake
-4680.000	30.000	Wake	Wake
-4710.000	30.000	Wake	Wake
-4740.000	30.000	Wake	Wake
-4770.000	30.000	Wake	Wake
-4800.000	30.000	Wake	Wake
-4830.000	30.000	Wake	Wake
-4860.000	30.000	Wake	Wake
-4890.000	30.000	Wake	Wake
-4920.000	30.000	Wake	Wake
-4950.000	30.000	Wake	Wake
-4980.000	30.000	Wake	Wake
-5010.000	30.000	Wake	Wake
-5040.000	30.000	Wake	Wake
-5070.000	30.000	Wake	Wake
-5100.000	30.000	Wake	Wake
-5130.000	30.000	Wake	Wake
-5160.000	30.000	Wake	Wake
-5190.000	30.000	Wake	Wake
-5220.000	30.000	Wake	Wake
-5250.000	30.000	Wake	Wake
-5280.000	30.000	Wake	Wake
-5310.000	30.000	Wake	Wake
-5340.000	30.000	Wake	Wake
-5370.000	30.000	Wake	Wake
-5400.000	30.000	Wake	Wake
-5430.000	30.000	Wake	Wake
-5460.000	30.000	Wake	Wake
-5490.000	30.000	Wake	Wake
-5520.000	30.000	Wake	Wake
-5550.000	30.000	Wake	Wake
-5580.000	30.000	Wake	Wake
-5610.000	30.000	Wake	Wake
-5640.000	30.000	Wake	Wake
-5670.000	30.000	Wake	Wake
-5700.000	30.000	Wake	Wake
-5730.000	30.000	Wake	Wake
-5760.000	30.000	Wake	Wake
-5790.000	30.000	Wake	Wake
-5820.000	30.000	Wake	Wake
-5850.000	30.000	Wake	Wake
-5880.000	30.000	Wake	Wake
-5910.000	30.000	Wake	Wake
-5940.000	30.000	Wake	Wake
-5970.000	30.000	Wake	Wake
-6000.000	30.000	Wake	Wake
-6030.000	30.000	Wake	Wake
-6060.000	30.000	Wake	Wake
-6090.000	30.000	Wake	Wake
-6120.000	30.000	Wake	Wake
-6150.000	30.000	Wake	Wake
-6180.000	30.000	Wake	Wake
-6210.000	30.000	Wake	Wake
-6240.000	30.000	Wake	Wake
-6270.000	30.000	Wake	Wake
-6300.000	30.000	Wake	Wake
-6330.000	30.000	Wake	Wake
-6360.000	30.000	Wake	Wake
-6390.000	30.000	Wake	Wake
-6420.000	30.000	Wake	Wake
-6450.000	30.000	Wake	Wake
-6480.000	30.000	Wake	Wake
-6510.000	30.000	Wake	Wake
-6540.000	30.000	Wake	Wake
-6570.000	30.000	Wake	Wake
-6600.000	30.000	Wake	Wake
-6630.000	30.000	Wake	Wake
-6660.000	30.000	Wake	Wake
-6690.000	30.000	Wake	Wake
-6720.000	30.000	Wake	Wake
-6750.000	30.000	Wake	Wake
-6780.000	30.000	Wake	Wake
-6810.000	30.000	Wake	Wake
-6840.000	30.000	N1	N1
-6870.000	30.000	N1	N1
-6900.000	30.000	N1	N1
-6930.000	30.000	N1	N1
-6960.000	30.000	N1	N1
-6990.000	30.000	N1	N1
-7020.000	30.000	N1	N1
-7050.000	30.000	N1	N1
-7080.000	30.000	N1	N1
-7110.000	30.000	N1	N1
-7140.000	30.000	N1	N1
-7170.000	30.000	N2	N2
-7200.000	30.000	N2	N2
-7230.000	30.000	N2	N2
-7260.000	30.000	N2	N2
-7290.000	30.000	N2	N2
-7320.000	30.000	N2	N2
-7350.000	30.000	N2	N2
-7380.000	30.000	N2	N2
-7410.000	30.000	N2	N2
-7440.000	30.000	N2	N2
-7470.000	30.000	N2	N2
-7500.000	30.000	N2	N2
-7530.000	30.000	N2	N2
-7560.000	30.000	N2	N2
-7590.000	30.000	N2	N2
-7620.000	30.000	N2	N2
-7650.000	30.000	N2	N2
-7680.000	30.000	N2	N2
-7710.000	30.000	N2	N2
-7740.000	30.000	N2	N2
-7770.000	30.000	N2	N2
-7800.000	30.000	N2	N2
-7830.000	30.000	N2	N2
-7860.000	30.000	N2	N2
-7890.000	30.000	N2	N2
-7920.000	30.000	N2	N2
-7950.000	30.000	N2	N2
-7980.000	30.000	N2	N2
-8010.000	30.000	N2	N2
-8040.000	30.000	N2	N2
-8070.000	30.000	N2	N2
-8100.000	30.000	N2	N2
-8130.000	30.000	N2	N2
-8160.000	30.000	N2	N2
-8190.000	30.000	N2	N2
-8220.000	30.000	N2	N2
-8250.000	30.000	N2	N2
-8280.000	30.000	N2	N2
-8310.000	30.000	N2	N2
-8340.000	30.000	N2	N2
-8370.000	30.000	N2	N2
-8400.000	30.000	N2	N2
-8430.000	30.000	N2	N2
-8460.000	30.000	N2	N2
-8490.000	30.000	N2	N2
-8520.000	30.000	N2	N2
-8550.000	30.000	N2	N2
-8580.000	30.000	N2	N2
-8610.000	30.000	N2	N2
-8640.000	30.000	N2	N2
-8670.000	30.000	N2	N2
-8700.000	30.000	N2	N2
-8730.000	30.000	N2	N2
-8760.000	30.000	N2	N2
-8790.000	30.000	N2	N2
-8820.000	30.000	N2	N2
-8850.000	30.000	N2	N2
-8880.000	30.000	N2	N2
-8910.000	30.000	N2	N2
-8940.000	30.000	N2	N2
-8970.000	30.000	N2	N2
-9000.000	30.000	N2	N2
-9030.000	30.000	N2	N2
-9060.000	30.000	N2	N2
-9090.000	30.000	REM	REM
-9120.000	30.000	REM	REM
-9150.000	30.000	REM	REM
-9180.000	30.000	REM	REM
-9210.000	30.000	REM	REM
-9240.000	30.000	REM	REM
-9270.000	30.000	REM	REM
-9300.000	30.000	REM	REM
-9330.000	30.000	REM	REM
-9360.000	30.000	REM	REM
-9390.000	30.000	REM	REM
-9420.000	30.000	REM	REM
-9450.000	30.000	REM	REM
-9480.000	30.000	REM	REM
-9510.000	30.000	REM	REM
-9540.000	30.000	REM	REM
-9570.000	30.000	REM	REM
-9600.000	30.000	REM	REM
-9630.000	30.000	REM	REM
-9660.000	30.000	REM	REM
-9690.000	30.000	REM	REM
-9720.000	30.000	REM	REM
-9750.000	30.000	REM	REM
-9780.000	30.000	REM	REM
-9810.000	30.000	REM	REM
-9840.000	30.000	REM	REM
-9870.000	30.000	REM	REM
-9900.000	30.000	REM	REM
-9930.000	30.000	REM	REM
-9960.000	30.000	REM	REM
-9990.000	30.000	REM	REM
-10020.000	30.000	REM	REM
-10050.000	30.000	REM	REM
-10080.000	30.000	REM	REM
-10110.000	30.000	REM	REM
-10140.000	30.000	REM	REM
-10170.000	30.000	REM	REM
-10200.000	30.000	REM	REM
-10230.000	30.000	REM	REM
-10260.000	30.000	REM	REM
-10290.000	30.000	REM	REM
-10320.000	30.000	REM	REM
-10350.000	30.000	REM	REM
-10380.000	30.000	REM	REM
-10410.000	30.000	REM	REM
-10440.000	30.000	REM	REM
-10470.000	30.000	REM	REM
-10500.000	30.000	REM	REM
-10530.000	30.000	REM	REM
-10560.000	30.000	Wake	Wake
-10590.000	30.000	Wake	Wake
-10620.000	30.000	Wake	Wake
-10650.000	30.000	Wake	Wake
-10680.000	30.000	N1	N1
-10710.000	30.000	N1	N1
-10740.000	30.000	N2	N2
-10770.000	30.000	N2	N2
-10800.000	30.000	N2	N2
-10830.000	30.000	N2	N2
-10860.000	30.000	N2	N2
-10890.000	30.000	N2	N2
-10920.000	30.000	N2	N2
-10950.000	30.000	N2	N2
-10980.000	30.000	N2	N2
-11010.000	30.000	N2	N2
-11040.000	30.000	N2	N2
-11070.000	30.000	N2	N2
-11100.000	30.000	N2	N2
-11130.000	30.000	N2	N2
-11160.000	30.000	N2	N2
-11190.000	30.000	N2	N2
-11220.000	30.000	N2	N2
-11250.000	30.000	N2	N2
-11280.000	30.000	N2	N2
-11310.000	30.000	N2	N2
-11340.000	30.000	N2	N2
-11370.000	30.000	N2	N2
-11400.000	30.000	N2	N2
-11430.000	30.000	N2	N2
-11460.000	30.000	N2	N2
-11490.000	30.000	Wake	Wake
-11520.000	30.000	Wake	Wake
-11550.000	30.000	Wake	Wake
-11580.000	30.000	Wake	Wake
-11610.000	30.000	A	A
-11640.000	30.000	A	A
-11670.000	30.000	A	A
-11700.000	30.000	A	A
-11730.000	30.000	A	A
-11760.000	30.000	A	A
-11790.000	30.000	A	A
-11820.000	30.000	A	A
-11850.000	30.000	A	A
-11880.000	30.000	A	A
-11910.000	30.000	A	A
-11940.000	30.000	Wake	Wake
-11970.000	30.000	Wake	Wake
-12000.000	30.000	Wake	Wake
-12030.000	30.000	Wake	Wake
-12060.000	30.000	Wake	Wake
-12090.000	30.000	Wake	Wake
-12120.000	30.000	Wake	Wake
-12150.000	30.000	Wake	Wake
-12180.000	30.000	Wake	Wake
-12210.000	30.000	Wake	Wake
-12240.000	30.000	Wake	Wake
-12270.000	30.000	Wake	Wake
-12300.000	30.000	Wake	Wake
-12330.000	30.000	Wake	Wake
-12360.000	30.000	Wake	Wake
-12390.000	30.000	Wake	Wake
-12420.000	30.000	Wake	Wake
-12450.000	30.000	Wake	Wake
-12480.000	30.000	Wake	Wake
-12510.000	30.000	Wake	Wake
-12540.000	30.000	Wake	Wake
-12570.000	30.000	Wake	Wake
-12600.000	30.000	Wake	Wake
-12630.000	30.000	Wake	Wake
-12660.000	30.000	Wake	Wake
-12690.000	30.000	Wake	Wake
-12720.000	30.000	Wake	Wake
-12750.000	30.000	Wake	Wake
-12780.000	30.000	Wake	Wake
-12810.000	30.000	Wake	Wake
-12840.000	30.000	Wake	Wake
-12870.000	30.000	Wake	Wake
-12900.000	30.000	Wake	Wake
-12930.000	30.000	Wake	Wake
-12960.000	30.000	Wake	Wake
-12990.000	30.000	Wake	Wake
-13020.000	30.000	Wake	Wake
-13050.000	30.000	Wake	Wake
-13080.000	30.000	Wake	Wake
-13110.000	30.000	Wake	Wake
-13140.000	30.000	Wake	Wake
-13170.000	30.000	Wake	Wake
-13200.000	30.000	Wake	Wake
-13230.000	30.000	Wake	Wake
-13260.000	30.000	Wake	Wake
-13290.000	30.000	Wake	Wake
-13320.000	30.000	Wake	Wake
-13350.000	30.000	Wake	Wake
-13380.000	30.000	Wake	Wake
-13410.000	30.000	Wake	Wake
-13440.000	30.000	Wake	Wake
-13470.000	30.000	Wake	Wake
-13500.000	30.000	Wake	Wake
-13530.000	30.000	Wake	Wake
-13560.000	30.000	Wake	Wake
-13590.000	30.000	Wake	Wake
-13620.000	30.000	Wake	Wake
-13650.000	30.000	Wake	Wake
-13680.000	30.000	Wake	Wake
-13710.000	30.000	Wake	Wake
-13740.000	30.000	Wake	Wake
-13770.000	30.000	Wake	Wake
-13800.000	30.000	Wake	Wake
-13830.000	30.000	Wake	Wake
-13860.000	30.000	Wake	Wake
-13890.000	30.000	Wake	Wake
-13920.000	30.000	Wake	Wake
-13950.000	30.000	Wake	Wake
-13980.000	30.000	Wake	Wake
-14010.000	30.000	Wake	Wake
-14040.000	30.000	Wake	Wake
-14070.000	30.000	Wake	Wake
-14100.000	30.000	Wake	Wake
-14130.000	30.000	Wake	Wake
-14160.000	30.000	Wake	Wake
-14190.000	30.000	Wake	Wake
-14220.000	30.000	Wake	Wake
-14250.000	30.000	Wake	Wake
-14280.000	30.000	Wake	Wake
-14310.000	30.000	Wake	Wake
-14340.000	30.000	Wake	Wake
-14370.000	30.000	Wake	Wake
-14400.000	30.000	Wake	Wake
-14430.000	30.000	Wake	Wake
-14460.000	30.000	Wake	Wake
-14490.000	30.000	Wake	Wake
-14520.000	30.000	Wake	Wake
-14550.000	30.000	Wake	Wake
-14580.000	30.000	Wake	Wake
-14610.000	30.000	Wake	Wake
-14640.000	30.000	Wake	Wake
-14670.000	30.000	Wake	Wake
-14700.000	30.000	Wake	Wake
-14730.000	30.000	Wake	Wake
-14760.000	30.000	Wake	Wake
-14790.000	30.000	Wake	Wake
-14820.000	30.000	Wake	Wake
-14850.000	30.000	Wake	Wake
-14880.000	30.000	Wake	Wake
-14910.000	30.000	Wake	Wake
-14940.000	30.000	Wake	Wake
-14970.000	30.000	Wake	Wake
-15000.000	30.000	Wake	Wake
-15030.000	30.000	Wake	Wake
-15060.000	30.000	Wake	Wake
-15090.000	30.000	Wake	Wake
-15120.000	30.000	Wake	Wake
-15150.000	30.000	Wake	Wake
-15180.000	30.000	Wake	Wake
-15210.000	30.000	Wake	Wake
-15240.000	30.000	Wake	Wake
-15270.000	30.000	Wake	Wake
-15300.000	30.000	Wake	Wake
-15330.000	30.000	Wake	Wake
-15360.000	30.000	Wake	Wake
-15390.000	30.000	Wake	Wake
-15420.000	30.000	Wake	Wake
-15450.000	30.000	Wake	Wake
-15480.000	30.000	Wake	Wake
-15510.000	30.000	Wake	Wake
-15540.000	30.000	Wake	Wake
-15570.000	30.000	Wake	Wake
-15600.000	30.000	Wake	Wake
-15630.000	30.000	Wake	Wake
-15660.000	30.000	Wake	Wake
-15690.000	30.000	Wake	Wake
-15720.000	30.000	Wake	Wake
-15750.000	30.000	N1	N1
-15780.000	30.000	N1	N1
-15810.000	30.000	N1	N1
-15840.000	30.000	N1	N1
-15870.000	30.000	N1	N1
-15900.000	30.000	N1	N1
-15930.000	30.000	N1	N1
-15960.000	30.000	N1	N1
-15990.000	30.000	N1	N1
-16020.000	30.000	Wake	Wake
-16050.000	30.000	Wake	Wake
-16080.000	30.000	Wake	Wake
-16110.000	30.000	Wake	Wake
-16140.000	30.000	Wake	Wake
-16170.000	30.000	Wake	Wake
-16200.000	30.000	Wake	Wake
-16230.000	30.000	Wake	Wake
-16260.000	30.000	Wake	Wake
-16290.000	30.000	Wake	Wake
-16320.000	30.000	Wake	Wake
-16350.000	30.000	Wake	Wake
-16380.000	30.000	Wake	Wake
-16410.000	30.000	Wake	Wake
-16440.000	30.000	N1	N1
-16470.000	30.000	N1	N1
-16500.000	30.000	N2	N2
-16530.000	30.000	N2	N2
-16560.000	30.000	N2	N2
-16590.000	30.000	N2	N2
-16620.000	30.000	N2	N2
-16650.000	30.000	N2	N2
-16680.000	30.000	N2	N2
-16710.000	30.000	N2	N2
-16740.000	30.000	N2	N2
-16770.000	30.000	N2	N2
-16800.000	30.000	N2	N2
-16830.000	30.000	N2	N2
-16860.000	30.000	N2	N2
-16890.000	30.000	N2	N2
-16920.000	30.000	N2	N2
-16950.000	30.000	N2	N2
-16980.000	30.000	N2	N2
-17010.000	30.000	N2	N2
-17040.000	30.000	N2	N2
-17070.000	30.000	N2	N2
-17100.000	30.000	N2	N2
-17130.000	30.000	N2	N2
-17160.000	30.000	N2	N2
-17190.000	30.000	N2	N2
-17220.000	30.000	N2	N2
-17250.000	30.000	N2	N2
-17280.000	30.000	N2	N2
-17310.000	30.000	N2	N2
-17340.000	30.000	N2	N2
-17370.000	30.000	N2	N2
-17400.000	30.000	N2	N2
-17430.000	30.000	N2	N2
-17460.000	30.000	N2	N2
-17490.000	30.000	N2	N2
-17520.000	30.000	N2	N2
-17550.000	30.000	N2	N2
-17580.000	30.000	N2	N2
-17610.000	30.000	N2	N2
-17640.000	30.000	N2	N2
-17670.000	30.000	N2	N2
-17700.000	30.000	N2	N2
-17730.000	30.000	N2	N2
-17760.000	30.000	Wake	Wake
-17790.000	30.000	Wake	Wake
-17820.000	30.000	Wake	Wake
-17850.000	30.000	Wake	Wake
-17880.000	30.000	Wake	Wake
-17910.000	30.000	Wake	Wake
-17940.000	30.000	Wake	Wake
-17970.000	30.000	Wake	Wake
-18000.000	30.000	Wake	Wake
-18030.000	30.000	Wake	Wake
-18060.000	30.000	Wake	Wake
-18090.000	30.000	Wake	Wake
-18120.000	30.000	Wake	Wake
-18150.000	30.000	Wake	Wake
-18180.000	30.000	Wake	Wake
-18210.000	30.000	Wake	Wake
-18240.000	30.000	Wake	Wake
-18270.000	30.000	Wake	Wake
-18300.000	30.000	Wake	Wake
-18330.000	30.000	Wake	Wake
-18360.000	30.000	Wake	Wake
-18390.000	30.000	Wake	Wake
-18420.000	30.000	Wake	Wake
-18450.000	30.000	Wake	Wake
-18480.000	30.000	Wake	Wake
-18510.000	30.000	Wake	Wake
-18540.000	30.000	Wake	Wake
-18570.000	30.000	Wake	Wake
-18600.000	30.000	Wake	Wake
-18630.000	30.000	N1	N1
-18660.000	30.000	N1	N1
-18690.000	30.000	N1	N1
-18720.000	30.000	N1	N1
-18750.000	30.000	N1	N1
-18780.000	30.000	N1	N1
-18810.000	30.000	N1	N1
-18840.000	30.000	Wake	Wake
-18870.000	30.000	Wake	Wake
-18900.000	30.000	Wake	Wake
-18930.000	30.000	Wake	Wake
-18960.000	30.000	Wake	Wake
-18990.000	30.000	Wake	Wake
-19020.000	30.000	Wake	Wake
-19050.000	30.000	N1	N1
-19080.000	30.000	N1	N1
-19110.000	30.000	N1	N1
-19140.000	30.000	N2	N2
-19170.000	30.000	N2	N2
-19200.000	30.000	N2	N2
-19230.000	30.000	N2	N2
-19260.000	30.000	N2	N2
-19290.000	30.000	N2	N2
-19320.000	30.000	N2	N2
-19350.000	30.000	N2	N2
-19380.000	30.000	N2	N2
-19410.000	30.000	N2	N2
-19440.000	30.000	N2	N2
-19470.000	30.000	N2	N2
-19500.000	30.000	N2	N2
-19530.000	30.000	N2	N2
-19560.000	30.000	N2	N2
-19590.000	30.000	N2	N2
-19620.000	30.000	N2	N2
-19650.000	30.000	N2	N2
-19680.000	30.000	N2	N2
-19710.000	30.000	N2	N2
-19740.000	30.000	N2	N2
-19770.000	30.000	N2	N2
-19800.000	30.000	N2	N2
-19830.000	30.000	Wake	Wake
-19860.000	30.000	Wake	Wake
-19890.000	30.000	Wake	Wake
-19920.000	30.000	Wake	Wake
-19950.000	30.000	Wake	Wake
-19980.000	30.000	Wake	Wake
-20010.000	30.000	Wake	Wake
-20040.000	30.000	Wake	Wake
-20070.000	30.000	Wake	Wake
-20100.000	30.000	Wake	Wake
-20130.000	30.000	Wake	Wake
-20160.000	30.000	Wake	Wake
-20190.000	30.000	Wake	Wake
-20220.000	30.000	Wake	Wake
-20250.000	30.000	Wake	Wake
-20280.000	30.000	Wake	Wake
-20310.000	30.000	Wake	Wake
-20340.000	30.000	Wake	Wake
-20370.000	30.000	Wake	Wake
-20400.000	30.000	Wake	Wake
-20430.000	30.000	Wake	Wake
-20460.000	30.000	Wake	Wake
-20490.000	30.000	Wake	Wake
-20520.000	30.000	Wake	Wake
-20550.000	30.000	N1	N1
-20580.000	30.000	N2	N2
-20610.000	30.000	N2	N2
-20640.000	30.000	N2	N2
-20670.000	30.000	N2	N2
-20700.000	30.000	N2	N2
-20730.000	30.000	N2	N2
-20760.000	30.000	N2	N2
-20790.000	30.000	N2	N2
-20820.000	30.000	N2	N2
-20850.000	30.000	N2	N2
-20880.000	30.000	N2	N2
-20910.000	30.000	Wake	Wake
-20940.000	30.000	Wake	Wake
-20970.000	30.000	Wake	Wake
-21000.000	30.000	Wake	Wake
-21030.000	30.000	Wake	Wake
-21060.000	30.000	Wake	Wake
-21090.000	30.000	Wake	Wake
-21120.000	30.000	A	A
-21150.000	30.000	A	A
-21180.000	30.000	A	A
-21210.000	30.000	A	A
-21240.000	30.000	A	A
-21270.000	30.000	A	A
-21300.000	30.000	A	A
-21330.000	30.000	A	A
-21360.000	30.000	A	A
-21390.000	30.000	A	A
-21420.000	7.000	Movement	Movement
+onset	duration	trial_type	event_source	event_value	sleep_stage
+0	13	A	Sleep profile	n/a	A
+13	30	Wake	Sleep profile	n/a	Wake
+13.52	0	Lights Off	EDF+ annotation	n/a	n/a
+43	30	Wake	Sleep profile	n/a	Wake
+73	30	Wake	Sleep profile	n/a	Wake
+103	30	Wake	Sleep profile	n/a	Wake
+133	30	Wake	Sleep profile	n/a	Wake
+163	30	Wake	Sleep profile	n/a	Wake
+193	30	Wake	Sleep profile	n/a	Wake
+223	30	Wake	Sleep profile	n/a	Wake
+253	30	Wake	Sleep profile	n/a	Wake
+283	30	Wake	Sleep profile	n/a	Wake
+313	30	Wake	Sleep profile	n/a	Wake
+343	30	Wake	Sleep profile	n/a	Wake
+373	30	Wake	Sleep profile	n/a	Wake
+403	30	Wake	Sleep profile	n/a	Wake
+433	30	Wake	Sleep profile	n/a	Wake
+463	30	Wake	Sleep profile	n/a	Wake
+493	30	Wake	Sleep profile	n/a	Wake
+523	30	Wake	Sleep profile	n/a	Wake
+553	30	Wake	Sleep profile	n/a	Wake
+583	30	Wake	Sleep profile	n/a	Wake
+613	30	Wake	Sleep profile	n/a	Wake
+643	30	Wake	Sleep profile	n/a	Wake
+673	30	Wake	Sleep profile	n/a	Wake
+703	30	Wake	Sleep profile	n/a	Wake
+733	30	Wake	Sleep profile	n/a	Wake
+763	30	Wake	Sleep profile	n/a	Wake
+793	30	Wake	Sleep profile	n/a	Wake
+823	30	Wake	Sleep profile	n/a	Wake
+853	30	Wake	Sleep profile	n/a	Wake
+883	30	Wake	Sleep profile	n/a	Wake
+913	30	Wake	Sleep profile	n/a	Wake
+943	30	Wake	Sleep profile	n/a	Wake
+973	30	Wake	Sleep profile	n/a	Wake
+1003	30	Wake	Sleep profile	n/a	Wake
+1033	30	Wake	Sleep profile	n/a	Wake
+1063	30	Wake	Sleep profile	n/a	Wake
+1093	30	Wake	Sleep profile	n/a	Wake
+1123	30	Wake	Sleep profile	n/a	Wake
+1153	30	Wake	Sleep profile	n/a	Wake
+1183	30	Wake	Sleep profile	n/a	Wake
+1213	30	Wake	Sleep profile	n/a	Wake
+1243	30	Wake	Sleep profile	n/a	Wake
+1273	30	Wake	Sleep profile	n/a	Wake
+1303	30	Wake	Sleep profile	n/a	Wake
+1333	30	Wake	Sleep profile	n/a	Wake
+1363	30	Wake	Sleep profile	n/a	Wake
+1393	30	Wake	Sleep profile	n/a	Wake
+1423	30	Wake	Sleep profile	n/a	Wake
+1453	30	Wake	Sleep profile	n/a	Wake
+1483	30	Wake	Sleep profile	n/a	Wake
+1513	30	Wake	Sleep profile	n/a	Wake
+1543	30	Wake	Sleep profile	n/a	Wake
+1559.459	4.005	I-Marker	PLM Events	100	Wake
+1573	30	Wake	Sleep profile	n/a	Wake
+1603	30	Wake	Sleep profile	n/a	Wake
+1620.749	6.041	I-Marker	PLM Events	126	Wake
+1633	30	Wake	Sleep profile	n/a	Wake
+1663	30	Wake	Sleep profile	n/a	Wake
+1693	30	Wake	Sleep profile	n/a	Wake
+1723	30	Wake	Sleep profile	n/a	Wake
+1753	30	Wake	Sleep profile	n/a	Wake
+1783	30	Wake	Sleep profile	n/a	Wake
+1813	30	Wake	Sleep profile	n/a	Wake
+1843	30	Wake	Sleep profile	n/a	Wake
+1860.274	5.022	I-Marker	PLM Events	118	Wake
+1873	30	Wake	Sleep profile	n/a	Wake
+1903	30	Wake	Sleep profile	n/a	Wake
+1933	30	Wake	Sleep profile	n/a	Wake
+1963	30	Wake	Sleep profile	n/a	Wake
+1991.133	2.783	I-Marker	PLM Events	72	Wake
+1993	30	Wake	Sleep profile	n/a	Wake
+2023	30	Wake	Sleep profile	n/a	Wake
+2053	30	Wake	Sleep profile	n/a	Wake
+2083	30	Wake	Sleep profile	n/a	Wake
+2113	30	Wake	Sleep profile	n/a	Wake
+2143	30	Wake	Sleep profile	n/a	Wake
+2165.839	8.688	I-Marker	PLM Events	188	Wake
+2173	30	Wake	Sleep profile	n/a	Wake
+2203	30	Wake	Sleep profile	n/a	Wake
+2233	30	Wake	Sleep profile	n/a	Wake
+2263	30	Wake	Sleep profile	n/a	Wake
+2293	30	Wake	Sleep profile	n/a	Wake
+2323	30	Wake	Sleep profile	n/a	Wake
+2353	30	Wake	Sleep profile	n/a	Wake
+2383	30	N1	Sleep profile	n/a	N1
+2413	30	N1	Sleep profile	n/a	N1
+2443	30	N1	Sleep profile	n/a	N1
+2473	30	N1	Sleep profile	n/a	N1
+2503	30	N1	Sleep profile	n/a	N1
+2533	30	N1	Sleep profile	n/a	N1
+2563	30	N2	Sleep profile	n/a	N2
+2593	30	N2	Sleep profile	n/a	N2
+2623	30	N2	Sleep profile	n/a	N2
+2653	30	N2	Sleep profile	n/a	N2
+2683	30	N2	Sleep profile	n/a	N2
+2713	30	N2	Sleep profile	n/a	N2
+2743	30	N2	Sleep profile	n/a	N2
+2773	30	N2	Sleep profile	n/a	N2
+2803	30	N2	Sleep profile	n/a	N2
+2833	30	N2	Sleep profile	n/a	N2
+2863	30	N2	Sleep profile	n/a	N2
+2893	30	N2	Sleep profile	n/a	N2
+2923	30	N2	Sleep profile	n/a	N2
+2953	30	N2	Sleep profile	n/a	N2
+2983	30	N2	Sleep profile	n/a	N2
+3013	30	N2	Sleep profile	n/a	N2
+3043	30	N2	Sleep profile	n/a	N2
+3073	30	N2	Sleep profile	n/a	N2
+3103	30	N2	Sleep profile	n/a	N2
+3133	30	N2	Sleep profile	n/a	N2
+3163	30	N2	Sleep profile	n/a	N2
+3193	30	N2	Sleep profile	n/a	N2
+3223	30	Wake	Sleep profile	n/a	Wake
+3229.482	8.891	I-Marker	PLM Events	171	Wake
+3253	30	N1	Sleep profile	n/a	N1
+3283	30	N2	Sleep profile	n/a	N2
+3313	30	N2	Sleep profile	n/a	N2
+3343	30	N2	Sleep profile	n/a	N2
+3373	30	N2	Sleep profile	n/a	N2
+3403	30	N2	Sleep profile	n/a	N2
+3433	30	N2	Sleep profile	n/a	N2
+3463	30	N2	Sleep profile	n/a	N2
+3493	30	N2	Sleep profile	n/a	N2
+3523	30	Wake	Sleep profile	n/a	Wake
+3553	30	Wake	Sleep profile	n/a	Wake
+3583	30	Wake	Sleep profile	n/a	Wake
+3613	30	Wake	Sleep profile	n/a	Wake
+3643	30	Wake	Sleep profile	n/a	Wake
+3673	30	Wake	Sleep profile	n/a	Wake
+3703	30	Wake	Sleep profile	n/a	Wake
+3733	30	Wake	Sleep profile	n/a	Wake
+3763	30	Wake	Sleep profile	n/a	Wake
+3793	30	Wake	Sleep profile	n/a	Wake
+3823	30	Wake	Sleep profile	n/a	Wake
+3853	30	Wake	Sleep profile	n/a	Wake
+3883	30	Wake	Sleep profile	n/a	Wake
+3913	30	Wake	Sleep profile	n/a	Wake
+3943	30	Wake	Sleep profile	n/a	Wake
+3973	30	Wake	Sleep profile	n/a	Wake
+4003	30	Wake	Sleep profile	n/a	Wake
+4033	30	Wake	Sleep profile	n/a	Wake
+4063	30	Wake	Sleep profile	n/a	Wake
+4093	30	Wake	Sleep profile	n/a	Wake
+4123	30	A	Sleep profile	n/a	A
+4153	30	A	Sleep profile	n/a	A
+4183	30	A	Sleep profile	n/a	A
+4213	30	A	Sleep profile	n/a	A
+4243	30	A	Sleep profile	n/a	A
+4273	30	A	Sleep profile	n/a	A
+4303	30	A	Sleep profile	n/a	A
+4333	30	A	Sleep profile	n/a	A
+4363	30	A	Sleep profile	n/a	A
+4393	30	A	Sleep profile	n/a	A
+4423	30	Wake	Sleep profile	n/a	Wake
+4453	30	Wake	Sleep profile	n/a	Wake
+4483	30	Wake	Sleep profile	n/a	Wake
+4513	30	Wake	Sleep profile	n/a	Wake
+4543	30	Wake	Sleep profile	n/a	Wake
+4573	30	Wake	Sleep profile	n/a	Wake
+4603	30	Wake	Sleep profile	n/a	Wake
+4633	30	Wake	Sleep profile	n/a	Wake
+4663	30	Wake	Sleep profile	n/a	Wake
+4678.102	2.579	I-Marker	PLM Events	67	Wake
+4682.106	1.358	I-Marker	PLM Events	37	Wake
+4693	30	Wake	Sleep profile	n/a	Wake
+4723	30	Wake	Sleep profile	n/a	Wake
+4723.509	3.258	LM Body Position	PLM Events	77	Wake
+4753	30	Wake	Sleep profile	n/a	Wake
+4783	30	Wake	Sleep profile	n/a	Wake
+4813	30	Wake	Sleep profile	n/a	Wake
+4843	30	Wake	Sleep profile	n/a	Wake
+4873	30	Wake	Sleep profile	n/a	Wake
+4903	30	Wake	Sleep profile	n/a	Wake
+4933	30	Wake	Sleep profile	n/a	Wake
+4963	30	Wake	Sleep profile	n/a	Wake
+4993	30	Wake	Sleep profile	n/a	Wake
+5023	30	Wake	Sleep profile	n/a	Wake
+5053	30	Wake	Sleep profile	n/a	Wake
+5083	30	Wake	Sleep profile	n/a	Wake
+5113	30	Wake	Sleep profile	n/a	Wake
+5143	30	Wake	Sleep profile	n/a	Wake
+5173	30	Wake	Sleep profile	n/a	Wake
+5203	30	Wake	Sleep profile	n/a	Wake
+5233	30	Wake	Sleep profile	n/a	Wake
+5263	30	Wake	Sleep profile	n/a	Wake
+5293	30	Wake	Sleep profile	n/a	Wake
+5323	30	Wake	Sleep profile	n/a	Wake
+5353	30	Wake	Sleep profile	n/a	Wake
+5383	30	Wake	Sleep profile	n/a	Wake
+5413	30	Wake	Sleep profile	n/a	Wake
+5443	30	Wake	Sleep profile	n/a	Wake
+5473	30	Wake	Sleep profile	n/a	Wake
+5503	30	Wake	Sleep profile	n/a	Wake
+5533	30	Wake	Sleep profile	n/a	Wake
+5563	30	Wake	Sleep profile	n/a	Wake
+5593	30	Wake	Sleep profile	n/a	Wake
+5623	30	Wake	Sleep profile	n/a	Wake
+5653	30	Wake	Sleep profile	n/a	Wake
+5683	30	Wake	Sleep profile	n/a	Wake
+5713	30	Wake	Sleep profile	n/a	Wake
+5743	30	Wake	Sleep profile	n/a	Wake
+5773	30	Wake	Sleep profile	n/a	Wake
+5803	30	Wake	Sleep profile	n/a	Wake
+5833	30	Wake	Sleep profile	n/a	Wake
+5863	30	Wake	Sleep profile	n/a	Wake
+5893	30	Wake	Sleep profile	n/a	Wake
+5923	30	Wake	Sleep profile	n/a	Wake
+5953	30	Wake	Sleep profile	n/a	Wake
+5983	30	Wake	Sleep profile	n/a	Wake
+6013	30	Wake	Sleep profile	n/a	Wake
+6043	30	Wake	Sleep profile	n/a	Wake
+6073	30	Wake	Sleep profile	n/a	Wake
+6103	30	Wake	Sleep profile	n/a	Wake
+6111.79	4.547	LM Body Position	PLM Events	97	Wake
+6133	30	Wake	Sleep profile	n/a	Wake
+6163	30	Wake	Sleep profile	n/a	Wake
+6193	30	Wake	Sleep profile	n/a	Wake
+6223	30	Wake	Sleep profile	n/a	Wake
+6253	30	Wake	Sleep profile	n/a	Wake
+6283	30	Wake	Sleep profile	n/a	Wake
+6313	30	Wake	Sleep profile	n/a	Wake
+6343	30	Wake	Sleep profile	n/a	Wake
+6373	30	Wake	Sleep profile	n/a	Wake
+6403	30	Wake	Sleep profile	n/a	Wake
+6433	30	Wake	Sleep profile	n/a	Wake
+6463	30	Wake	Sleep profile	n/a	Wake
+6493	30	Wake	Sleep profile	n/a	Wake
+6521.473	1.968	I-Marker	PLM Events	39	Wake
+6523	30	Wake	Sleep profile	n/a	Wake
+6553	30	Wake	Sleep profile	n/a	Wake
+6564.233	2.308	I-Marker	PLM Events	46	Wake
+6583	30	Wake	Sleep profile	n/a	Wake
+6613	30	Wake	Sleep profile	n/a	Wake
+6643	30	Wake	Sleep profile	n/a	Wake
+6673	30	Wake	Sleep profile	n/a	Wake
+6703	30	Wake	Sleep profile	n/a	Wake
+6733	30	Wake	Sleep profile	n/a	Wake
+6763	30	Wake	Sleep profile	n/a	Wake
+6793	30	Wake	Sleep profile	n/a	Wake
+6823	30	N1	Sleep profile	n/a	N1
+6834.826	23.143	Hypopnea	Flow Events	23	N1
+6853	30	N1	Sleep profile	n/a	N1
+6872.581	10.657	Hypopnea	Flow Events	11	N1
+6883	30	N1	Sleep profile	n/a	N1
+6900.05	15.588	Hypopnea	Flow Events	16	N1
+6913	30	N1	Sleep profile	n/a	N1
+6943	30	N1	Sleep profile	n/a	N1
+6973	30	N1	Sleep profile	n/a	N1
+6990.342	16.086	Hypopnea	Flow Events	16	N1
+7003	30	N1	Sleep profile	n/a	N1
+7033	30	N1	Sleep profile	n/a	N1
+7055.22	5.023	Arousal	Classification Arousals	5	N1
+7063	30	N1	Sleep profile	n/a	N1
+7089.64	15.747	Hypopnea	Flow Events	16	N1
+7093	30	N1	Sleep profile	n/a	N1
+7110.51	15.723	Hypopnea	Flow Events	16	N1
+7123	30	N1	Sleep profile	n/a	N1
+7150.975	10.482	Hypopnea	Flow Events	10	N1
+7153	30	N2	Sleep profile	n/a	N2
+7183	30	N2	Sleep profile	n/a	N2
+7213	30	N2	Sleep profile	n/a	N2
+7243	30	N2	Sleep profile	n/a	N2
+7273	30	N2	Sleep profile	n/a	N2
+7303	30	N2	Sleep profile	n/a	N2
+7333	30	N2	Sleep profile	n/a	N2
+7363	30	N2	Sleep profile	n/a	N2
+7393	30	N2	Sleep profile	n/a	N2
+7423	30	N2	Sleep profile	n/a	N2
+7453	30	N2	Sleep profile	n/a	N2
+7483	30	N2	Sleep profile	n/a	N2
+7513	30	N2	Sleep profile	n/a	N2
+7543	30	N2	Sleep profile	n/a	N2
+7573	30	N2	Sleep profile	n/a	N2
+7603	30	N2	Sleep profile	n/a	N2
+7633	30	N2	Sleep profile	n/a	N2
+7663	30	N2	Sleep profile	n/a	N2
+7693	30	N2	Sleep profile	n/a	N2
+7723	30	N2	Sleep profile	n/a	N2
+7753	30	N2	Sleep profile	n/a	N2
+7783	30	N2	Sleep profile	n/a	N2
+7813	30	N2	Sleep profile	n/a	N2
+7843	30	N2	Sleep profile	n/a	N2
+7873	30	N2	Sleep profile	n/a	N2
+7903	30	N2	Sleep profile	n/a	N2
+7933	30	N2	Sleep profile	n/a	N2
+7963	30	N2	Sleep profile	n/a	N2
+7993	30	N2	Sleep profile	n/a	N2
+8023	30	N2	Sleep profile	n/a	N2
+8053	30	N2	Sleep profile	n/a	N2
+8083	30	N2	Sleep profile	n/a	N2
+8113	30	N2	Sleep profile	n/a	N2
+8143	30	N2	Sleep profile	n/a	N2
+8173	30	N2	Sleep profile	n/a	N2
+8188.161	3.92	Arousal	Classification Arousals	4	N2
+8203	30	N2	Sleep profile	n/a	N2
+8233	30	N2	Sleep profile	n/a	N2
+8263	30	N2	Sleep profile	n/a	N2
+8293	30	N2	Sleep profile	n/a	N2
+8323	30	N2	Sleep profile	n/a	N2
+8353	30	N2	Sleep profile	n/a	N2
+8383	30	N2	Sleep profile	n/a	N2
+8413	30	N2	Sleep profile	n/a	N2
+8443	30	N2	Sleep profile	n/a	N2
+8473	30	N2	Sleep profile	n/a	N2
+8503	30	N2	Sleep profile	n/a	N2
+8533	30	N2	Sleep profile	n/a	N2
+8557.129	17.783	Hypopnea	Flow Events	18	N2
+8563	30	N2	Sleep profile	n/a	N2
+8593	30	N2	Sleep profile	n/a	N2
+8623	30	N2	Sleep profile	n/a	N2
+8653	30	N2	Sleep profile	n/a	N2
+8683	30	N2	Sleep profile	n/a	N2
+8713	30	N2	Sleep profile	n/a	N2
+8743	30	N2	Sleep profile	n/a	N2
+8773	30	N2	Sleep profile	n/a	N2
+8803	30	N2	Sleep profile	n/a	N2
+8833	30	N2	Sleep profile	n/a	N2
+8863	30	N2	Sleep profile	n/a	N2
+8893	30	N2	Sleep profile	n/a	N2
+8923	30	N2	Sleep profile	n/a	N2
+8953	30	N2	Sleep profile	n/a	N2
+8983	30	N2	Sleep profile	n/a	N2
+9013	30	N2	Sleep profile	n/a	N2
+9043	30	N2	Sleep profile	n/a	N2
+9069.171	104.192	Obstructive Apnea	Flow Events	104	N2
+9073	30	REM	Sleep profile	n/a	REM
+9103	30	REM	Sleep profile	n/a	REM
+9133	30	REM	Sleep profile	n/a	REM
+9163	30	REM	Sleep profile	n/a	REM
+9193	30	REM	Sleep profile	n/a	REM
+9204.571	28.043	Obstructive Apnea	Flow Events	28	REM
+9223	30	REM	Sleep profile	n/a	REM
+9253	30	REM	Sleep profile	n/a	REM
+9264.503	43.086	Obstructive Apnea	Flow Events	43	REM
+9283	30	REM	Sleep profile	n/a	REM
+9313	30	REM	Sleep profile	n/a	REM
+9329.608	31.991	Obstructive Apnea	Flow Events	32	REM
+9343	30	REM	Sleep profile	n/a	REM
+9373	30	REM	Sleep profile	n/a	REM
+9402.575	37.027	Obstructive Apnea	Flow Events	37	REM
+9403	30	REM	Sleep profile	n/a	REM
+9433	30	REM	Sleep profile	n/a	REM
+9458.865	35.088	Obstructive Apnea	Flow Events	35	REM
+9463	30	REM	Sleep profile	n/a	REM
+9493	30	REM	Sleep profile	n/a	REM
+9523	30	REM	Sleep profile	n/a	REM
+9553	30	REM	Sleep profile	n/a	REM
+9553.204	19.127	Obstructive Apnea	Flow Events	19	REM
+9583	30	REM	Sleep profile	n/a	REM
+9600.952	32.468	Obstructive Apnea	Flow Events	32	REM
+9613	30	REM	Sleep profile	n/a	REM
+9643	30	REM	Sleep profile	n/a	REM
+9650.011	17.833	Obstructive Apnea	Flow Events	18	REM
+9673	30	REM	Sleep profile	n/a	REM
+9703	30	REM	Sleep profile	n/a	REM
+9705.655	13.885	Obstructive Apnea	Flow Events	14	REM
+9729.478	10.005	Obstructive Apnea	Flow Events	10	REM
+9733	30	REM	Sleep profile	n/a	REM
+9763	30	REM	Sleep profile	n/a	REM
+9767.016	14.43	Obstructive Apnea	Flow Events	14	REM
+9793	30	REM	Sleep profile	n/a	REM
+9823	30	REM	Sleep profile	n/a	REM
+9828.241	11.163	Hypopnea	Flow Events	11	REM
+9851.247	12.592	Hypopnea	Flow Events	13	REM
+9853	30	REM	Sleep profile	n/a	REM
+9883	30	REM	Sleep profile	n/a	REM
+9890.771	23.145	Hypopnea	Flow Events	23	REM
+9913	30	REM	Sleep profile	n/a	REM
+9941.809	10.074	Obstructive Apnea	Flow Events	10	REM
+9943	30	REM	Sleep profile	n/a	REM
+9955.592	12.252	Hypopnea	Flow Events	12	REM
+9973	30	REM	Sleep profile	n/a	REM
+9997.146	16.608	Obstructive Apnea	Flow Events	17	REM
+10003	30	REM	Sleep profile	n/a	REM
+10033	30	REM	Sleep profile	n/a	REM
+10043.397	11.027	Obstructive Apnea	Flow Events	11	REM
+10063	30	REM	Sleep profile	n/a	REM
+10093	30	REM	Sleep profile	n/a	REM
+10093.562	11.23	Obstructive Apnea	Flow Events	11	REM
+10123	30	REM	Sleep profile	n/a	REM
+10144.373	38.389	Obstructive Apnea	Flow Events	38	REM
+10153	30	REM	Sleep profile	n/a	REM
+10183	30	REM	Sleep profile	n/a	REM
+10205.121	19.263	Obstructive Apnea	Flow Events	19	REM
+10213	30	REM	Sleep profile	n/a	REM
+10243	30	REM	Sleep profile	n/a	REM
+10256.273	31.787	Obstructive Apnea	Flow Events	32	REM
+10273	30	REM	Sleep profile	n/a	REM
+10303	30	REM	Sleep profile	n/a	REM
+10319.2	42.609	Obstructive Apnea	Flow Events	43	REM
+10333	30	REM	Sleep profile	n/a	REM
+10363	30	REM	Sleep profile	n/a	REM
+10379.948	19.399	Obstructive Apnea	Flow Events	19	REM
+10393	30	REM	Sleep profile	n/a	REM
+10423	30	REM	Sleep profile	n/a	REM
+10428.99	20.283	Obstructive Apnea	Flow Events	20	REM
+10453	30	REM	Sleep profile	n/a	REM
+10483	30	REM	Sleep profile	n/a	REM
+10483.068	17.833	Obstructive Apnea	Flow Events	18	REM
+10513	30	REM	Sleep profile	n/a	REM
+10513.187	20.692	Hypopnea	Flow Events	21	REM
+10543	30	Wake	Sleep profile	n/a	Wake
+10573	30	Wake	Sleep profile	n/a	Wake
+10603	30	Wake	Sleep profile	n/a	Wake
+10633	30	Wake	Sleep profile	n/a	Wake
+10663	30	N1	Sleep profile	n/a	N1
+10680.493	15.111	Hypopnea	Flow Events	15	N1
+10693	30	N1	Sleep profile	n/a	N1
+10709.595	17.851	Hypopnea	Flow Events	18	N1
+10723	30	N2	Sleep profile	n/a	N2
+10752.762	20.295	Hypopnea	Flow Events	20	N2
+10753	30	N2	Sleep profile	n/a	N2
+10783	30	N2	Sleep profile	n/a	N2
+10792.155	11.027	Hypopnea	Flow Events	11	N2
+10813	30	N2	Sleep profile	n/a	N2
+10817.952	11.095	Hypopnea	Flow Events	11	N2
+10843	30	N2	Sleep profile	n/a	N2
+10873	30	N2	Sleep profile	n/a	N2
+10903	30	N2	Sleep profile	n/a	N2
+10917.396	25.252	Hypopnea	Flow Events	25	N2
+10933	30	N2	Sleep profile	n/a	N2
+10962.423	10.656	Hypopnea	Flow Events	11	N2
+10963	30	N2	Sleep profile	n/a	N2
+10986.381	43.221	Hypopnea	Flow Events	43	N2
+10993	30	N2	Sleep profile	n/a	N2
+11023	30	N2	Sleep profile	n/a	N2
+11039.029	21.713	Hypopnea	Flow Events	22	N2
+11053	30	N2	Sleep profile	n/a	N2
+11068.91	17.561	Hypopnea	Flow Events	18	N2
+11083	30	N2	Sleep profile	n/a	N2
+11113	30	N2	Sleep profile	n/a	N2
+11143	30	N2	Sleep profile	n/a	N2
+11150.5	11.199	Hypopnea	Flow Events	11	N2
+11173	30	N2	Sleep profile	n/a	N2
+11177.339	24.232	Hypopnea	Flow Events	24	N2
+11203	30	N2	Sleep profile	n/a	N2
+11219.132	21.44	Hypopnea	Flow Events	21	N2
+11233	30	N2	Sleep profile	n/a	N2
+11250.477	14.186	Hypopnea	Flow Events	14	N2
+11263	30	N2	Sleep profile	n/a	N2
+11270.568	13.778	Hypopnea	Flow Events	14	N2
+11293	30	N2	Sleep profile	n/a	N2
+11323	30	N2	Sleep profile	n/a	N2
+11353	30	N2	Sleep profile	n/a	N2
+11356.292	10.792	Hypopnea	Flow Events	11	N2
+11383	30	N2	Sleep profile	n/a	N2
+11413	30	N2	Sleep profile	n/a	N2
+11443	30	N2	Sleep profile	n/a	N2
+11456.133	11.946	Hypopnea	Flow Events	12	N2
+11473	30	Wake	Sleep profile	n/a	Wake
+11479.686	8.552	I-Marker	PLM Events	178	Wake
+11503	30	Wake	Sleep profile	n/a	Wake
+11505.477	4.276	I-Marker	PLM Events	81	Wake
+11533	30	Wake	Sleep profile	n/a	Wake
+11563	30	Wake	Sleep profile	n/a	Wake
+11593	30	A	Sleep profile	n/a	A
+11623	30	A	Sleep profile	n/a	A
+11653	30	A	Sleep profile	n/a	A
+11683	30	A	Sleep profile	n/a	A
+11713	30	A	Sleep profile	n/a	A
+11743	30	A	Sleep profile	n/a	A
+11773	30	A	Sleep profile	n/a	A
+11803	30	A	Sleep profile	n/a	A
+11833	30	A	Sleep profile	n/a	A
+11863	30	A	Sleep profile	n/a	A
+11893	30	A	Sleep profile	n/a	A
+11923	30	Wake	Sleep profile	n/a	Wake
+11953	30	Wake	Sleep profile	n/a	Wake
+11983	30	Wake	Sleep profile	n/a	Wake
+12013	30	Wake	Sleep profile	n/a	Wake
+12043	30	Wake	Sleep profile	n/a	Wake
+12073	30	Wake	Sleep profile	n/a	Wake
+12103	30	Wake	Sleep profile	n/a	Wake
+12133	30	Wake	Sleep profile	n/a	Wake
+12163	30	Wake	Sleep profile	n/a	Wake
+12193	30	Wake	Sleep profile	n/a	Wake
+12223	30	Wake	Sleep profile	n/a	Wake
+12253	30	Wake	Sleep profile	n/a	Wake
+12283	30	Wake	Sleep profile	n/a	Wake
+12313	30	Wake	Sleep profile	n/a	Wake
+12343	30	Wake	Sleep profile	n/a	Wake
+12373	30	Wake	Sleep profile	n/a	Wake
+12403	30	Wake	Sleep profile	n/a	Wake
+12433	30	Wake	Sleep profile	n/a	Wake
+12463	30	Wake	Sleep profile	n/a	Wake
+12493	30	Wake	Sleep profile	n/a	Wake
+12523	30	Wake	Sleep profile	n/a	Wake
+12553	30	Wake	Sleep profile	n/a	Wake
+12583	30	Wake	Sleep profile	n/a	Wake
+12613	30	Wake	Sleep profile	n/a	Wake
+12643	30	Wake	Sleep profile	n/a	Wake
+12673	30	Wake	Sleep profile	n/a	Wake
+12703	30	Wake	Sleep profile	n/a	Wake
+12733	30	Wake	Sleep profile	n/a	Wake
+12763	30	Wake	Sleep profile	n/a	Wake
+12793	30	Wake	Sleep profile	n/a	Wake
+12823	30	Wake	Sleep profile	n/a	Wake
+12853	30	Wake	Sleep profile	n/a	Wake
+12883	30	Wake	Sleep profile	n/a	Wake
+12913	30	Wake	Sleep profile	n/a	Wake
+12943	30	Wake	Sleep profile	n/a	Wake
+12973	30	Wake	Sleep profile	n/a	Wake
+13003	30	Wake	Sleep profile	n/a	Wake
+13033	30	Wake	Sleep profile	n/a	Wake
+13063	30	Wake	Sleep profile	n/a	Wake
+13093	30	Wake	Sleep profile	n/a	Wake
+13123	30	Wake	Sleep profile	n/a	Wake
+13153	30	Wake	Sleep profile	n/a	Wake
+13183	30	Wake	Sleep profile	n/a	Wake
+13213	30	Wake	Sleep profile	n/a	Wake
+13243	30	Wake	Sleep profile	n/a	Wake
+13273	30	Wake	Sleep profile	n/a	Wake
+13303	30	Wake	Sleep profile	n/a	Wake
+13333	30	Wake	Sleep profile	n/a	Wake
+13363	30	Wake	Sleep profile	n/a	Wake
+13393	30	Wake	Sleep profile	n/a	Wake
+13423	30	Wake	Sleep profile	n/a	Wake
+13453	30	Wake	Sleep profile	n/a	Wake
+13483	30	Wake	Sleep profile	n/a	Wake
+13513	30	Wake	Sleep profile	n/a	Wake
+13543	30	Wake	Sleep profile	n/a	Wake
+13573	30	Wake	Sleep profile	n/a	Wake
+13603	30	Wake	Sleep profile	n/a	Wake
+13633	30	Wake	Sleep profile	n/a	Wake
+13663	30	Wake	Sleep profile	n/a	Wake
+13693	30	Wake	Sleep profile	n/a	Wake
+13723	30	Wake	Sleep profile	n/a	Wake
+13753	30	Wake	Sleep profile	n/a	Wake
+13783	30	Wake	Sleep profile	n/a	Wake
+13813	30	Wake	Sleep profile	n/a	Wake
+13843	30	Wake	Sleep profile	n/a	Wake
+13873	30	Wake	Sleep profile	n/a	Wake
+13903	30	Wake	Sleep profile	n/a	Wake
+13933	30	Wake	Sleep profile	n/a	Wake
+13963	30	Wake	Sleep profile	n/a	Wake
+13993	30	Wake	Sleep profile	n/a	Wake
+14023	30	Wake	Sleep profile	n/a	Wake
+14053	30	Wake	Sleep profile	n/a	Wake
+14083	30	Wake	Sleep profile	n/a	Wake
+14113	30	Wake	Sleep profile	n/a	Wake
+14143	30	Wake	Sleep profile	n/a	Wake
+14173	30	Wake	Sleep profile	n/a	Wake
+14203	30	Wake	Sleep profile	n/a	Wake
+14233	30	Wake	Sleep profile	n/a	Wake
+14263	30	Wake	Sleep profile	n/a	Wake
+14293	30	Wake	Sleep profile	n/a	Wake
+14323	30	Wake	Sleep profile	n/a	Wake
+14353	30	Wake	Sleep profile	n/a	Wake
+14383	30	Wake	Sleep profile	n/a	Wake
+14413	30	Wake	Sleep profile	n/a	Wake
+14443	30	Wake	Sleep profile	n/a	Wake
+14473	30	Wake	Sleep profile	n/a	Wake
+14503	30	Wake	Sleep profile	n/a	Wake
+14513.758	5.023	I-Marker	PLM Events	132	Wake
+14533	30	Wake	Sleep profile	n/a	Wake
+14563	30	Wake	Sleep profile	n/a	Wake
+14593	30	Wake	Sleep profile	n/a	Wake
+14623	30	Wake	Sleep profile	n/a	Wake
+14653	30	Wake	Sleep profile	n/a	Wake
+14683	30	Wake	Sleep profile	n/a	Wake
+14713	30	Wake	Sleep profile	n/a	Wake
+14743	30	Wake	Sleep profile	n/a	Wake
+14773	30	Wake	Sleep profile	n/a	Wake
+14803	30	Wake	Sleep profile	n/a	Wake
+14833	30	Wake	Sleep profile	n/a	Wake
+14863	30	Wake	Sleep profile	n/a	Wake
+14893	30	Wake	Sleep profile	n/a	Wake
+14923	30	Wake	Sleep profile	n/a	Wake
+14953	30	Wake	Sleep profile	n/a	Wake
+14983	30	Wake	Sleep profile	n/a	Wake
+15013	30	Wake	Sleep profile	n/a	Wake
+15043	30	Wake	Sleep profile	n/a	Wake
+15046.292	13.914	I-Marker	PLM Events	407	Wake
+15073	30	Wake	Sleep profile	n/a	Wake
+15103	30	Wake	Sleep profile	n/a	Wake
+15133	30	Wake	Sleep profile	n/a	Wake
+15163	30	Wake	Sleep profile	n/a	Wake
+15193	30	Wake	Sleep profile	n/a	Wake
+15223	30	Wake	Sleep profile	n/a	Wake
+15253	30	Wake	Sleep profile	n/a	Wake
+15283	30	Wake	Sleep profile	n/a	Wake
+15313	30	Wake	Sleep profile	n/a	Wake
+15324.98	3.597	I-Marker	PLM Events	95	Wake
+15343	30	Wake	Sleep profile	n/a	Wake
+15373	30	Wake	Sleep profile	n/a	Wake
+15385.523	3.529	I-Marker	PLM Events	92	Wake
+15403	30	Wake	Sleep profile	n/a	Wake
+15433	30	Wake	Sleep profile	n/a	Wake
+15463	30	Wake	Sleep profile	n/a	Wake
+15493	30	Wake	Sleep profile	n/a	Wake
+15502.672	2.579	I-Marker	PLM Events	69	Wake
+15523	30	Wake	Sleep profile	n/a	Wake
+15553	30	Wake	Sleep profile	n/a	Wake
+15583	30	Wake	Sleep profile	n/a	Wake
+15609.844	0.814	I-Marker	PLM Events	24	Wake
+15613	30	Wake	Sleep profile	n/a	Wake
+15643	30	Wake	Sleep profile	n/a	Wake
+15673	30	Wake	Sleep profile	n/a	Wake
+15703	30	Wake	Sleep profile	n/a	Wake
+15733	30	N1	Sleep profile	n/a	N1
+15763	30	N1	Sleep profile	n/a	N1
+15793	30	N1	Sleep profile	n/a	N1
+15823	30	N1	Sleep profile	n/a	N1
+15853	30	N1	Sleep profile	n/a	N1
+15883	30	N1	Sleep profile	n/a	N1
+15913	30	N1	Sleep profile	n/a	N1
+15943	30	N1	Sleep profile	n/a	N1
+15973	30	N1	Sleep profile	n/a	N1
+15996.993	6.448	I-Marker	PLM Events	163	N1
+16003	30	Wake	Sleep profile	n/a	Wake
+16033	30	Wake	Sleep profile	n/a	Wake
+16063	30	Wake	Sleep profile	n/a	Wake
+16093	30	Wake	Sleep profile	n/a	Wake
+16123	30	Wake	Sleep profile	n/a	Wake
+16153	30	Wake	Sleep profile	n/a	Wake
+16183	30	Wake	Sleep profile	n/a	Wake
+16213	30	Wake	Sleep profile	n/a	Wake
+16243	30	Wake	Sleep profile	n/a	Wake
+16273	30	Wake	Sleep profile	n/a	Wake
+16303	30	Wake	Sleep profile	n/a	Wake
+16333	30	Wake	Sleep profile	n/a	Wake
+16363	30	Wake	Sleep profile	n/a	Wake
+16393	30	Wake	Sleep profile	n/a	Wake
+16423	30	N1	Sleep profile	n/a	N1
+16453	30	N1	Sleep profile	n/a	N1
+16483	30	N2	Sleep profile	n/a	N2
+16513	30	N2	Sleep profile	n/a	N2
+16543	30	N2	Sleep profile	n/a	N2
+16573	30	N2	Sleep profile	n/a	N2
+16603	30	N2	Sleep profile	n/a	N2
+16633	30	N2	Sleep profile	n/a	N2
+16663	30	N2	Sleep profile	n/a	N2
+16693	30	N2	Sleep profile	n/a	N2
+16723	30	N2	Sleep profile	n/a	N2
+16753	30	N2	Sleep profile	n/a	N2
+16783	30	N2	Sleep profile	n/a	N2
+16813	30	N2	Sleep profile	n/a	N2
+16843	30	N2	Sleep profile	n/a	N2
+16873	30	N2	Sleep profile	n/a	N2
+16903	30	N2	Sleep profile	n/a	N2
+16933	30	N2	Sleep profile	n/a	N2
+16963	30	N2	Sleep profile	n/a	N2
+16993	30	N2	Sleep profile	n/a	N2
+17023	30	N2	Sleep profile	n/a	N2
+17053	30	N2	Sleep profile	n/a	N2
+17083	30	N2	Sleep profile	n/a	N2
+17113	30	N2	Sleep profile	n/a	N2
+17143	30	N2	Sleep profile	n/a	N2
+17173	30	N2	Sleep profile	n/a	N2
+17203	30	N2	Sleep profile	n/a	N2
+17233	30	N2	Sleep profile	n/a	N2
+17263	30	N2	Sleep profile	n/a	N2
+17293	30	N2	Sleep profile	n/a	N2
+17323	30	N2	Sleep profile	n/a	N2
+17353	30	N2	Sleep profile	n/a	N2
+17383	30	N2	Sleep profile	n/a	N2
+17413	30	N2	Sleep profile	n/a	N2
+17443	30	N2	Sleep profile	n/a	N2
+17473	30	N2	Sleep profile	n/a	N2
+17503	30	N2	Sleep profile	n/a	N2
+17533	30	N2	Sleep profile	n/a	N2
+17563	30	N2	Sleep profile	n/a	N2
+17593	30	N2	Sleep profile	n/a	N2
+17623	30	N2	Sleep profile	n/a	N2
+17653	30	N2	Sleep profile	n/a	N2
+17683	30	N2	Sleep profile	n/a	N2
+17713	30	N2	Sleep profile	n/a	N2
+17743	30	Wake	Sleep profile	n/a	Wake
+17773	30	Wake	Sleep profile	n/a	Wake
+17803	30	Wake	Sleep profile	n/a	Wake
+17833	30	Wake	Sleep profile	n/a	Wake
+17863	30	Wake	Sleep profile	n/a	Wake
+17893	30	Wake	Sleep profile	n/a	Wake
+17923	30	Wake	Sleep profile	n/a	Wake
+17953	30	Wake	Sleep profile	n/a	Wake
+17983	30	Wake	Sleep profile	n/a	Wake
+18013	30	Wake	Sleep profile	n/a	Wake
+18043	30	Wake	Sleep profile	n/a	Wake
+18073	30	Wake	Sleep profile	n/a	Wake
+18103	30	Wake	Sleep profile	n/a	Wake
+18133	30	Wake	Sleep profile	n/a	Wake
+18163	30	Wake	Sleep profile	n/a	Wake
+18193	30	Wake	Sleep profile	n/a	Wake
+18223	30	Wake	Sleep profile	n/a	Wake
+18253	30	Wake	Sleep profile	n/a	Wake
+18283	30	Wake	Sleep profile	n/a	Wake
+18313	30	Wake	Sleep profile	n/a	Wake
+18343	30	Wake	Sleep profile	n/a	Wake
+18373	30	Wake	Sleep profile	n/a	Wake
+18403	30	Wake	Sleep profile	n/a	Wake
+18433	30	Wake	Sleep profile	n/a	Wake
+18463	30	Wake	Sleep profile	n/a	Wake
+18493	30	Wake	Sleep profile	n/a	Wake
+18523	30	Wake	Sleep profile	n/a	Wake
+18553	30	Wake	Sleep profile	n/a	Wake
+18583	30	Wake	Sleep profile	n/a	Wake
+18613	30	N1	Sleep profile	n/a	N1
+18643	30	N1	Sleep profile	n/a	N1
+18673	30	N1	Sleep profile	n/a	N1
+18703	30	N1	Sleep profile	n/a	N1
+18733	30	N1	Sleep profile	n/a	N1
+18763	30	N1	Sleep profile	n/a	N1
+18793	30	N1	Sleep profile	n/a	N1
+18823	30	Wake	Sleep profile	n/a	Wake
+18839.934	5.566	I-Marker	PLM Events	132	Wake
+18853	30	Wake	Sleep profile	n/a	Wake
+18883	30	Wake	Sleep profile	n/a	Wake
+18913	30	Wake	Sleep profile	n/a	Wake
+18943	30	Wake	Sleep profile	n/a	Wake
+18973	30	Wake	Sleep profile	n/a	Wake
+19003	30	Wake	Sleep profile	n/a	Wake
+19033	30	N1	Sleep profile	n/a	N1
+19063	30	N1	Sleep profile	n/a	N1
+19093	30	N1	Sleep profile	n/a	N1
+19123	30	N2	Sleep profile	n/a	N2
+19153	30	N2	Sleep profile	n/a	N2
+19183	30	N2	Sleep profile	n/a	N2
+19213	30	N2	Sleep profile	n/a	N2
+19243	30	N2	Sleep profile	n/a	N2
+19273	30	N2	Sleep profile	n/a	N2
+19303	30	N2	Sleep profile	n/a	N2
+19333	30	N2	Sleep profile	n/a	N2
+19363	30	N2	Sleep profile	n/a	N2
+19393	30	N2	Sleep profile	n/a	N2
+19423	30	N2	Sleep profile	n/a	N2
+19453	30	N2	Sleep profile	n/a	N2
+19483	30	N2	Sleep profile	n/a	N2
+19513	30	N2	Sleep profile	n/a	N2
+19543	30	N2	Sleep profile	n/a	N2
+19573	30	N2	Sleep profile	n/a	N2
+19603	30	N2	Sleep profile	n/a	N2
+19633	30	N2	Sleep profile	n/a	N2
+19663	30	N2	Sleep profile	n/a	N2
+19693	30	N2	Sleep profile	n/a	N2
+19723	30	N2	Sleep profile	n/a	N2
+19753	30	N2	Sleep profile	n/a	N2
+19783	30	N2	Sleep profile	n/a	N2
+19813	30	Wake	Sleep profile	n/a	Wake
+19843	30	Wake	Sleep profile	n/a	Wake
+19873	30	Wake	Sleep profile	n/a	Wake
+19903	30	Wake	Sleep profile	n/a	Wake
+19933	30	Wake	Sleep profile	n/a	Wake
+19963	30	Wake	Sleep profile	n/a	Wake
+19993	30	Wake	Sleep profile	n/a	Wake
+20023	30	Wake	Sleep profile	n/a	Wake
+20053	30	Wake	Sleep profile	n/a	Wake
+20083	30	Wake	Sleep profile	n/a	Wake
+20113	30	Wake	Sleep profile	n/a	Wake
+20143	30	Wake	Sleep profile	n/a	Wake
+20173	30	Wake	Sleep profile	n/a	Wake
+20203	30	Wake	Sleep profile	n/a	Wake
+20233	30	Wake	Sleep profile	n/a	Wake
+20263	30	Wake	Sleep profile	n/a	Wake
+20293	30	Wake	Sleep profile	n/a	Wake
+20323	30	Wake	Sleep profile	n/a	Wake
+20353	30	Wake	Sleep profile	n/a	Wake
+20383	30	Wake	Sleep profile	n/a	Wake
+20413	30	Wake	Sleep profile	n/a	Wake
+20443	30	Wake	Sleep profile	n/a	Wake
+20473	30	Wake	Sleep profile	n/a	Wake
+20503	30	Wake	Sleep profile	n/a	Wake
+20533	30	N1	Sleep profile	n/a	N1
+20563	30	N2	Sleep profile	n/a	N2
+20593	30	N2	Sleep profile	n/a	N2
+20623	30	N2	Sleep profile	n/a	N2
+20653	30	N2	Sleep profile	n/a	N2
+20683	30	N2	Sleep profile	n/a	N2
+20713	30	N2	Sleep profile	n/a	N2
+20743	30	N2	Sleep profile	n/a	N2
+20773	30	N2	Sleep profile	n/a	N2
+20803	30	N2	Sleep profile	n/a	N2
+20833	30	N2	Sleep profile	n/a	N2
+20852.994	19.059	Hypopnea	Flow Events	19	N2
+20863	30	N2	Sleep profile	n/a	N2
+20893	30	Wake	Sleep profile	n/a	Wake
+20902.4	10.114	I-Marker	PLM Events	251	Wake
+20914.55	5.09	I-Marker	PLM Events	130	Wake
+20923	30	Wake	Sleep profile	n/a	Wake
+20930.704	8.144	I-Marker	PLM Events	211	Wake
+20942.446	2.172	I-Marker	PLM Events	54	Wake
+20946.993	5.634	I-Marker	PLM Events	140	Wake
+20953	30	Wake	Sleep profile	n/a	Wake
+20970.952	12.693	I-Marker	PLM Events	334	Wake
+20983	30	Wake	Sleep profile	n/a	Wake
+20985.749	10.656	I-Marker	PLM Events	265	Wake
+20997.355	1.493	I-Marker	PLM Events	39	Wake
+21000.138	4.14	I-Marker	PLM Events	101	Wake
+21009.572	10.385	I-Marker	PLM Events	240	Wake
+21013	30	Wake	Sleep profile	n/a	Wake
+21043	30	Wake	Sleep profile	n/a	Wake
+21046.428	13.982	I-Marker	PLM Events	304	Wake
+21062.174	4.344	I-Marker	PLM Events	92	Wake
+21070.84	0	Lights On	EDF+ annotation	n/a	n/a
+21073	30	Wake	Sleep profile	n/a	Wake
+21103	30	A	Sleep profile	n/a	A
+21133	30	A	Sleep profile	n/a	A
+21163	30	A	Sleep profile	n/a	A
+21193	30	A	Sleep profile	n/a	A
+21223	30	A	Sleep profile	n/a	A
+21253	30	A	Sleep profile	n/a	A
+21283	30	A	Sleep profile	n/a	A
+21313	30	A	Sleep profile	n/a	A
+21343	30	A	Sleep profile	n/a	A
+21373	30	A	Sleep profile	n/a	A
+21403	24	Movement	Sleep profile	n/a	Movement

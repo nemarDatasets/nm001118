@@ -1,27 +1,27 @@
-name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-E1:M2	EOG	uV	0.0	256.0	ElectroOculoGram	512.0	good	n/a
-E2:M2	EOG	uV	0.0	256.0	ElectroOculoGram	512.0	good	n/a
-F4:M1	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
-F3:M2	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
-C4:M1	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
-C3:M2	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
-O2:M1	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
-O1:M2	EEG	uV	0.0	256.0	ElectroEncephaloGram	512.0	good	n/a
-Chin 1	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
-Chin 2	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
-ECG	ECG	uV	0.0	256.0	ElectroCardioGram	512.0	good	n/a
-PLM l	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
-PLM r	EMG	uV	0.0	256.0	ElectroMyoGram	512.0	good	n/a
-Snore	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Pressure Snore	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Pressure Flow	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Flow Th	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-RIP Abdomen	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-SPO2	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Pulse	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Pos.	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-RIP Thorax	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Light	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Accu	MISC	mV	0.0	256.0	Miscellaneous	512.0	good	n/a
-Activit	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
-Sum RIPs	MISC	n/a	0.0	256.0	Miscellaneous	512.0	good	n/a
+name	type	units	sampling_frequency	reference	low_cutoff	high_cutoff	notch	status	status_description	description
+E1:M2	EOG	uV	256	M2	n/a	n/a	n/a	good	n/a	EOG with M2 as reference electrode
+E2:M2	EOG	uV	256	M2	n/a	n/a	n/a	good	n/a	EOG with M2 as reference electrode
+F4:M1	EEG	uV	256	M1	n/a	n/a	n/a	good	n/a	EEG with M1 as reference electrode
+F3:M2	EEG	uV	256	M2	n/a	n/a	n/a	good	n/a	EEG with M2 as reference electrode
+C4:M1	EEG	uV	256	M1	n/a	n/a	n/a	good	n/a	EEG with M1 as reference electrode
+C3:M2	EEG	uV	256	M2	n/a	n/a	n/a	good	n/a	EEG with M2 as reference electrode
+O2:M1	EEG	uV	256	M1	n/a	n/a	n/a	good	n/a	EEG with M1 as reference electrode
+O1:M2	EEG	uV	256	M2	n/a	n/a	n/a	good	n/a	EEG with M2 as reference electrode
+Chin 1	EMG	uV	512	n/a	10.0	n/a	50.0	good	n/a	not described in the data descriptor
+Chin 2	EMG	uV	512	n/a	10.0	n/a	50.0	good	n/a	not described in the data descriptor
+ECG	ECG	uV	512	n/a	0.2	1000.0	50.0	good	n/a	ECG
+PLM l	EMG	uV	256	n/a	10.0	n/a	n/a	good	n/a	not described in the data descriptor
+PLM r	EMG	uV	256	n/a	10.0	n/a	n/a	good	n/a	not described in the data descriptor
+Snore	MISC	n/a	512	n/a	40.0	1000.0	n/a	good	n/a	Snore signals
+Pressure Snore	MISC	n/a	256	n/a	20.0	n/a	n/a	good	n/a	Percentage of snore signals
+Pressure Flow	RESP	n/a	256	n/a	n/a	1.0	n/a	good	n/a	not described in the data descriptor
+Flow Th	RESP	n/a	32	n/a	n/a	1.0	n/a	good	n/a	Thermistor airflow
+RIP Abdomen	RESP	n/a	32	n/a	n/a	1.0	n/a	good	n/a	not described in the data descriptor
+SPO2	MISC	%	4	n/a	n/a	n/a	n/a	good	n/a	Pulse oximeter
+Pulse	MISC	bpm	4	n/a	n/a	n/a	n/a	good	n/a	Beats per minute
+Pos.	MISC	n/a	4	n/a	n/a	n/a	n/a	good	n/a	Sleep position (4 types)
+RIP Thorax	RESP	n/a	32	n/a	n/a	1.0	n/a	good	n/a	not described in the data descriptor
+Light	MISC	lux	4	n/a	n/a	n/a	n/a	good	n/a	Light level (0 during sleep)
+Accu	MISC	mV	4	n/a	n/a	n/a	n/a	good	n/a	not described in the data descriptor
+Activit	MISC	mg	32	n/a	0.2	n/a	n/a	good	n/a	not described in the data descriptor
+Sum RIPs	RESP	n/a	32	n/a	n/a	n/a	n/a	good	n/a	not described in the data descriptor

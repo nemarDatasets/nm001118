@@ -1,719 +1,1068 @@
-onset	duration	trial_type	sleep_stage
-0.000	30.000	A	A
-30.000	30.000	Wake	Wake
-60.000	30.000	Wake	Wake
-90.000	30.000	Wake	Wake
-120.000	30.000	Wake	Wake
-150.000	30.000	Wake	Wake
-180.000	30.000	Wake	Wake
-210.000	30.000	Wake	Wake
-240.000	30.000	Wake	Wake
-270.000	30.000	Wake	Wake
-300.000	30.000	Wake	Wake
-330.000	30.000	Wake	Wake
-360.000	30.000	Wake	Wake
-390.000	30.000	Wake	Wake
-420.000	30.000	Wake	Wake
-450.000	30.000	Wake	Wake
-480.000	30.000	Wake	Wake
-510.000	30.000	Wake	Wake
-540.000	30.000	Wake	Wake
-570.000	30.000	Wake	Wake
-600.000	30.000	Wake	Wake
-630.000	30.000	Wake	Wake
-660.000	30.000	Wake	Wake
-690.000	30.000	Wake	Wake
-720.000	30.000	Wake	Wake
-750.000	30.000	Wake	Wake
-780.000	30.000	Wake	Wake
-810.000	30.000	Wake	Wake
-840.000	30.000	Wake	Wake
-870.000	30.000	Wake	Wake
-900.000	30.000	Wake	Wake
-930.000	30.000	Wake	Wake
-960.000	30.000	Wake	Wake
-990.000	30.000	Wake	Wake
-1020.000	30.000	Wake	Wake
-1050.000	30.000	Wake	Wake
-1080.000	30.000	Wake	Wake
-1110.000	30.000	Wake	Wake
-1140.000	30.000	Wake	Wake
-1170.000	30.000	Wake	Wake
-1200.000	30.000	Wake	Wake
-1230.000	30.000	Wake	Wake
-1260.000	30.000	Wake	Wake
-1290.000	30.000	Wake	Wake
-1320.000	30.000	Wake	Wake
-1350.000	30.000	Wake	Wake
-1380.000	30.000	Wake	Wake
-1410.000	30.000	Wake	Wake
-1440.000	30.000	Wake	Wake
-1470.000	30.000	Wake	Wake
-1500.000	30.000	Wake	Wake
-1530.000	30.000	Wake	Wake
-1560.000	30.000	Wake	Wake
-1590.000	30.000	N1	N1
-1620.000	30.000	N2	N2
-1650.000	30.000	Wake	Wake
-1680.000	30.000	N2	N2
-1710.000	30.000	N1	N1
-1740.000	30.000	N2	N2
-1770.000	30.000	N1	N1
-1800.000	30.000	N2	N2
-1830.000	30.000	N1	N1
-1860.000	30.000	N2	N2
-1890.000	30.000	N2	N2
-1920.000	30.000	Wake	Wake
-1950.000	30.000	Wake	Wake
-1980.000	30.000	Wake	Wake
-2010.000	30.000	Wake	Wake
-2040.000	30.000	Wake	Wake
-2070.000	30.000	Wake	Wake
-2100.000	30.000	Wake	Wake
-2130.000	30.000	Wake	Wake
-2160.000	30.000	N1	N1
-2190.000	30.000	N1	N1
-2220.000	30.000	N1	N1
-2250.000	30.000	N1	N1
-2280.000	30.000	N1	N1
-2310.000	30.000	N2	N2
-2340.000	30.000	N2	N2
-2370.000	30.000	N2	N2
-2400.000	30.000	N2	N2
-2430.000	30.000	N2	N2
-2460.000	30.000	N2	N2
-2490.000	30.000	N2	N2
-2520.000	30.000	N2	N2
-2550.000	30.000	N2	N2
-2580.000	30.000	N2	N2
-2610.000	30.000	N2	N2
-2640.000	30.000	N2	N2
-2670.000	30.000	N2	N2
-2700.000	30.000	N2	N2
-2730.000	30.000	N2	N2
-2760.000	30.000	N2	N2
-2790.000	30.000	N2	N2
-2820.000	30.000	N2	N2
-2850.000	30.000	N2	N2
-2880.000	30.000	N2	N2
-2910.000	30.000	N2	N2
-2940.000	30.000	N2	N2
-2970.000	30.000	N2	N2
-3000.000	30.000	N2	N2
-3030.000	30.000	N2	N2
-3060.000	30.000	N2	N2
-3090.000	30.000	N2	N2
-3120.000	30.000	N2	N2
-3150.000	30.000	N2	N2
-3180.000	30.000	N2	N2
-3210.000	30.000	N2	N2
-3240.000	30.000	N2	N2
-3270.000	30.000	N2	N2
-3300.000	30.000	N2	N2
-3330.000	30.000	N2	N2
-3360.000	30.000	N2	N2
-3390.000	30.000	N2	N2
-3420.000	30.000	N2	N2
-3450.000	30.000	N2	N2
-3480.000	30.000	N2	N2
-3510.000	30.000	N2	N2
-3540.000	30.000	N2	N2
-3570.000	30.000	N2	N2
-3600.000	30.000	N2	N2
-3630.000	30.000	N2	N2
-3660.000	30.000	N2	N2
-3690.000	30.000	N2	N2
-3720.000	30.000	N1	N1
-3750.000	30.000	N2	N2
-3780.000	30.000	N2	N2
-3810.000	30.000	Wake	Wake
-3840.000	30.000	N2	N2
-3870.000	30.000	N2	N2
-3900.000	30.000	N2	N2
-3930.000	30.000	N2	N2
-3960.000	30.000	N2	N2
-3990.000	30.000	Wake	Wake
-4020.000	30.000	N1	N1
-4050.000	30.000	N2	N2
-4080.000	30.000	N2	N2
-4110.000	30.000	N2	N2
-4140.000	30.000	N2	N2
-4170.000	30.000	N2	N2
-4200.000	30.000	N2	N2
-4230.000	30.000	Wake	Wake
-4260.000	30.000	Wake	Wake
-4290.000	30.000	Wake	Wake
-4320.000	30.000	Wake	Wake
-4350.000	30.000	Wake	Wake
-4380.000	30.000	Wake	Wake
-4410.000	30.000	Wake	Wake
-4440.000	30.000	Wake	Wake
-4470.000	30.000	Wake	Wake
-4500.000	30.000	N1	N1
-4530.000	30.000	N1	N1
-4560.000	30.000	N1	N1
-4590.000	30.000	N1	N1
-4620.000	30.000	N1	N1
-4650.000	30.000	N1	N1
-4680.000	30.000	N1	N1
-4710.000	30.000	N1	N1
-4740.000	30.000	N1	N1
-4770.000	30.000	N1	N1
-4800.000	30.000	N1	N1
-4830.000	30.000	N1	N1
-4860.000	30.000	N1	N1
-4890.000	30.000	N1	N1
-4920.000	30.000	N1	N1
-4950.000	30.000	N1	N1
-4980.000	30.000	N1	N1
-5010.000	30.000	N1	N1
-5040.000	30.000	N1	N1
-5070.000	30.000	N1	N1
-5100.000	30.000	N1	N1
-5130.000	30.000	N1	N1
-5160.000	30.000	Wake	Wake
-5190.000	30.000	Wake	Wake
-5220.000	30.000	Wake	Wake
-5250.000	30.000	Wake	Wake
-5280.000	30.000	Wake	Wake
-5310.000	30.000	Wake	Wake
-5340.000	30.000	Wake	Wake
-5370.000	30.000	Wake	Wake
-5400.000	30.000	Wake	Wake
-5430.000	30.000	Wake	Wake
-5460.000	30.000	Wake	Wake
-5490.000	30.000	Wake	Wake
-5520.000	30.000	Wake	Wake
-5550.000	30.000	Wake	Wake
-5580.000	30.000	Wake	Wake
-5610.000	30.000	Wake	Wake
-5640.000	30.000	Wake	Wake
-5670.000	30.000	Wake	Wake
-5700.000	30.000	Wake	Wake
-5730.000	30.000	Wake	Wake
-5760.000	30.000	Wake	Wake
-5790.000	30.000	Wake	Wake
-5820.000	30.000	Wake	Wake
-5850.000	30.000	Wake	Wake
-5880.000	30.000	Wake	Wake
-5910.000	30.000	Wake	Wake
-5940.000	30.000	Wake	Wake
-5970.000	30.000	Wake	Wake
-6000.000	30.000	Wake	Wake
-6030.000	30.000	Wake	Wake
-6060.000	30.000	Wake	Wake
-6090.000	30.000	Wake	Wake
-6120.000	30.000	Wake	Wake
-6150.000	30.000	Wake	Wake
-6180.000	30.000	Wake	Wake
-6210.000	30.000	Wake	Wake
-6240.000	30.000	Wake	Wake
-6270.000	30.000	Wake	Wake
-6300.000	30.000	Wake	Wake
-6330.000	30.000	Wake	Wake
-6360.000	30.000	Wake	Wake
-6390.000	30.000	Wake	Wake
-6420.000	30.000	Wake	Wake
-6450.000	30.000	Wake	Wake
-6480.000	30.000	Wake	Wake
-6510.000	30.000	Wake	Wake
-6540.000	30.000	Wake	Wake
-6570.000	30.000	Wake	Wake
-6600.000	30.000	N1	N1
-6630.000	30.000	N1	N1
-6660.000	30.000	N1	N1
-6690.000	30.000	Wake	Wake
-6720.000	30.000	Wake	Wake
-6750.000	30.000	Wake	Wake
-6780.000	30.000	Wake	Wake
-6810.000	30.000	Wake	Wake
-6840.000	30.000	Wake	Wake
-6870.000	30.000	Wake	Wake
-6900.000	30.000	Wake	Wake
-6930.000	30.000	Wake	Wake
-6960.000	30.000	Wake	Wake
-6990.000	30.000	Wake	Wake
-7020.000	30.000	Wake	Wake
-7050.000	30.000	Wake	Wake
-7080.000	30.000	N1	N1
-7110.000	30.000	N1	N1
-7140.000	30.000	N1	N1
-7170.000	30.000	Wake	Wake
-7200.000	30.000	Wake	Wake
-7230.000	30.000	Wake	Wake
-7260.000	30.000	Wake	Wake
-7290.000	30.000	Wake	Wake
-7320.000	30.000	Wake	Wake
-7350.000	30.000	Wake	Wake
-7380.000	30.000	Wake	Wake
-7410.000	30.000	Wake	Wake
-7440.000	30.000	Wake	Wake
-7470.000	30.000	Wake	Wake
-7500.000	30.000	Wake	Wake
-7530.000	30.000	Wake	Wake
-7560.000	30.000	Wake	Wake
-7590.000	30.000	Wake	Wake
-7620.000	30.000	Wake	Wake
-7650.000	30.000	Wake	Wake
-7680.000	30.000	Wake	Wake
-7710.000	30.000	Wake	Wake
-7740.000	30.000	Wake	Wake
-7770.000	30.000	Wake	Wake
-7800.000	30.000	Wake	Wake
-7830.000	30.000	Wake	Wake
-7860.000	30.000	Wake	Wake
-7890.000	30.000	Wake	Wake
-7920.000	30.000	Wake	Wake
-7950.000	30.000	N2	N2
-7980.000	30.000	N2	N2
-8010.000	30.000	N2	N2
-8040.000	30.000	N2	N2
-8070.000	30.000	N2	N2
-8100.000	30.000	N2	N2
-8130.000	30.000	N2	N2
-8160.000	30.000	N2	N2
-8190.000	30.000	N2	N2
-8220.000	30.000	N2	N2
-8250.000	30.000	N2	N2
-8280.000	30.000	N2	N2
-8310.000	30.000	N2	N2
-8340.000	30.000	N2	N2
-8370.000	30.000	N2	N2
-8400.000	30.000	N2	N2
-8430.000	30.000	N2	N2
-8460.000	30.000	N2	N2
-8490.000	30.000	N2	N2
-8520.000	30.000	N2	N2
-8550.000	30.000	N2	N2
-8580.000	30.000	Wake	Wake
-8610.000	30.000	Wake	Wake
-8640.000	30.000	Wake	Wake
-8670.000	30.000	N1	N1
-8700.000	30.000	Wake	Wake
-8730.000	30.000	Wake	Wake
-8760.000	30.000	Wake	Wake
-8790.000	30.000	Wake	Wake
-8820.000	30.000	Wake	Wake
-8850.000	30.000	Wake	Wake
-8880.000	30.000	Wake	Wake
-8910.000	30.000	Wake	Wake
-8940.000	30.000	Wake	Wake
-8970.000	30.000	Wake	Wake
-9000.000	30.000	Wake	Wake
-9030.000	30.000	Wake	Wake
-9060.000	30.000	Wake	Wake
-9090.000	30.000	Wake	Wake
-9120.000	30.000	Wake	Wake
-9150.000	30.000	Wake	Wake
-9180.000	30.000	N1	N1
-9210.000	30.000	N1	N1
-9240.000	30.000	N2	N2
-9270.000	30.000	N2	N2
-9300.000	30.000	N2	N2
-9330.000	30.000	Wake	Wake
-9360.000	30.000	N2	N2
-9390.000	30.000	N2	N2
-9420.000	30.000	N2	N2
-9450.000	30.000	N2	N2
-9480.000	30.000	N2	N2
-9510.000	30.000	N2	N2
-9540.000	30.000	N2	N2
-9570.000	30.000	N2	N2
-9600.000	30.000	N2	N2
-9630.000	30.000	N2	N2
-9660.000	30.000	N2	N2
-9690.000	30.000	N2	N2
-9720.000	30.000	N2	N2
-9750.000	30.000	N2	N2
-9780.000	30.000	N2	N2
-9810.000	30.000	N2	N2
-9840.000	30.000	N2	N2
-9870.000	30.000	N2	N2
-9900.000	30.000	N2	N2
-9930.000	30.000	N2	N2
-9960.000	30.000	N2	N2
-9990.000	30.000	N2	N2
-10020.000	30.000	N2	N2
-10050.000	30.000	N2	N2
-10080.000	30.000	N2	N2
-10110.000	30.000	N3	N3
-10140.000	30.000	N3	N3
-10170.000	30.000	N3	N3
-10200.000	30.000	N3	N3
-10230.000	30.000	N3	N3
-10260.000	30.000	N3	N3
-10290.000	30.000	N3	N3
-10320.000	30.000	N3	N3
-10350.000	30.000	N3	N3
-10380.000	30.000	N3	N3
-10410.000	30.000	N3	N3
-10440.000	30.000	N3	N3
-10470.000	30.000	N3	N3
-10500.000	30.000	N3	N3
-10530.000	30.000	N3	N3
-10560.000	30.000	N3	N3
-10590.000	30.000	N3	N3
-10620.000	30.000	N3	N3
-10650.000	30.000	N3	N3
-10680.000	30.000	N3	N3
-10710.000	30.000	N3	N3
-10740.000	30.000	N3	N3
-10770.000	30.000	N3	N3
-10800.000	30.000	N2	N2
-10830.000	30.000	N2	N2
-10860.000	30.000	N2	N2
-10890.000	30.000	N2	N2
-10920.000	30.000	N2	N2
-10950.000	30.000	N2	N2
-10980.000	30.000	N2	N2
-11010.000	30.000	N2	N2
-11040.000	30.000	N1	N1
-11070.000	30.000	N1	N1
-11100.000	30.000	Wake	Wake
-11130.000	30.000	Wake	Wake
-11160.000	30.000	N1	N1
-11190.000	30.000	N1	N1
-11220.000	30.000	N1	N1
-11250.000	30.000	N1	N1
-11280.000	30.000	Wake	Wake
-11310.000	30.000	N1	N1
-11340.000	30.000	N1	N1
-11370.000	30.000	N2	N2
-11400.000	30.000	N2	N2
-11430.000	30.000	N2	N2
-11460.000	30.000	N2	N2
-11490.000	30.000	N2	N2
-11520.000	30.000	N2	N2
-11550.000	30.000	N2	N2
-11580.000	30.000	N2	N2
-11610.000	30.000	N2	N2
-11640.000	30.000	N2	N2
-11670.000	30.000	N2	N2
-11700.000	30.000	N2	N2
-11730.000	30.000	N2	N2
-11760.000	30.000	N2	N2
-11790.000	30.000	N2	N2
-11820.000	30.000	N2	N2
-11850.000	30.000	N2	N2
-11880.000	30.000	N2	N2
-11910.000	30.000	N2	N2
-11940.000	30.000	N2	N2
-11970.000	30.000	N2	N2
-12000.000	30.000	N2	N2
-12030.000	30.000	N2	N2
-12060.000	30.000	N2	N2
-12090.000	30.000	N2	N2
-12120.000	30.000	N2	N2
-12150.000	30.000	N2	N2
-12180.000	30.000	N2	N2
-12210.000	30.000	N2	N2
-12240.000	30.000	N2	N2
-12270.000	30.000	N2	N2
-12300.000	30.000	N2	N2
-12330.000	30.000	N2	N2
-12360.000	30.000	N2	N2
-12390.000	30.000	N2	N2
-12420.000	30.000	N2	N2
-12450.000	30.000	N2	N2
-12480.000	30.000	N2	N2
-12510.000	30.000	N2	N2
-12540.000	30.000	N2	N2
-12570.000	30.000	N1	N1
-12600.000	30.000	N1	N1
-12630.000	30.000	N2	N2
-12660.000	30.000	N2	N2
-12690.000	30.000	N2	N2
-12720.000	30.000	N2	N2
-12750.000	30.000	N2	N2
-12780.000	30.000	N2	N2
-12810.000	30.000	N2	N2
-12840.000	30.000	Wake	Wake
-12870.000	30.000	Wake	Wake
-12900.000	30.000	Wake	Wake
-12930.000	30.000	Wake	Wake
-12960.000	30.000	Wake	Wake
-12990.000	30.000	Wake	Wake
-13020.000	30.000	Wake	Wake
-13050.000	30.000	Wake	Wake
-13080.000	30.000	Wake	Wake
-13110.000	30.000	Wake	Wake
-13140.000	30.000	Wake	Wake
-13170.000	30.000	Wake	Wake
-13200.000	30.000	Wake	Wake
-13230.000	30.000	Wake	Wake
-13260.000	30.000	Wake	Wake
-13290.000	30.000	Wake	Wake
-13320.000	30.000	Wake	Wake
-13350.000	30.000	Wake	Wake
-13380.000	30.000	Wake	Wake
-13410.000	30.000	Wake	Wake
-13440.000	30.000	Wake	Wake
-13470.000	30.000	Wake	Wake
-13500.000	30.000	Wake	Wake
-13530.000	30.000	Wake	Wake
-13560.000	30.000	Wake	Wake
-13590.000	30.000	Wake	Wake
-13620.000	30.000	Wake	Wake
-13650.000	30.000	Wake	Wake
-13680.000	30.000	Wake	Wake
-13710.000	30.000	Wake	Wake
-13740.000	30.000	Wake	Wake
-13770.000	30.000	Wake	Wake
-13800.000	30.000	Wake	Wake
-13830.000	30.000	Wake	Wake
-13860.000	30.000	Wake	Wake
-13890.000	30.000	N1	N1
-13920.000	30.000	N2	N2
-13950.000	30.000	N2	N2
-13980.000	30.000	N2	N2
-14010.000	30.000	N2	N2
-14040.000	30.000	N2	N2
-14070.000	30.000	Wake	Wake
-14100.000	30.000	N2	N2
-14130.000	30.000	N2	N2
-14160.000	30.000	N2	N2
-14190.000	30.000	N2	N2
-14220.000	30.000	N2	N2
-14250.000	30.000	N2	N2
-14280.000	30.000	N2	N2
-14310.000	30.000	N2	N2
-14340.000	30.000	N2	N2
-14370.000	30.000	N2	N2
-14400.000	30.000	N2	N2
-14430.000	30.000	N2	N2
-14460.000	30.000	N2	N2
-14490.000	30.000	N2	N2
-14520.000	30.000	N2	N2
-14550.000	30.000	N2	N2
-14580.000	30.000	N2	N2
-14610.000	30.000	N2	N2
-14640.000	30.000	N2	N2
-14670.000	30.000	N2	N2
-14700.000	30.000	N2	N2
-14730.000	30.000	N2	N2
-14760.000	30.000	N2	N2
-14790.000	30.000	N2	N2
-14820.000	30.000	N2	N2
-14850.000	30.000	N2	N2
-14880.000	30.000	N2	N2
-14910.000	30.000	N2	N2
-14940.000	30.000	Wake	Wake
-14970.000	30.000	N1	N1
-15000.000	30.000	N1	N1
-15030.000	30.000	Wake	Wake
-15060.000	30.000	Wake	Wake
-15090.000	30.000	Wake	Wake
-15120.000	30.000	N1	N1
-15150.000	30.000	N2	N2
-15180.000	30.000	N2	N2
-15210.000	30.000	Wake	Wake
-15240.000	30.000	Wake	Wake
-15270.000	30.000	Wake	Wake
-15300.000	30.000	Wake	Wake
-15330.000	30.000	Wake	Wake
-15360.000	30.000	Wake	Wake
-15390.000	30.000	N1	N1
-15420.000	30.000	N2	N2
-15450.000	30.000	N2	N2
-15480.000	30.000	N1	N1
-15510.000	30.000	N2	N2
-15540.000	30.000	N2	N2
-15570.000	30.000	N2	N2
-15600.000	30.000	N2	N2
-15630.000	30.000	N2	N2
-15660.000	30.000	N2	N2
-15690.000	30.000	N2	N2
-15720.000	30.000	N2	N2
-15750.000	30.000	N2	N2
-15780.000	30.000	N2	N2
-15810.000	30.000	N2	N2
-15840.000	30.000	N2	N2
-15870.000	30.000	N2	N2
-15900.000	30.000	N2	N2
-15930.000	30.000	N2	N2
-15960.000	30.000	N2	N2
-15990.000	30.000	N2	N2
-16020.000	30.000	N2	N2
-16050.000	30.000	N2	N2
-16080.000	30.000	N2	N2
-16110.000	30.000	N2	N2
-16140.000	30.000	N2	N2
-16170.000	30.000	N2	N2
-16200.000	30.000	N2	N2
-16230.000	30.000	N2	N2
-16260.000	30.000	N2	N2
-16290.000	30.000	N2	N2
-16320.000	30.000	N2	N2
-16350.000	30.000	N2	N2
-16380.000	30.000	N2	N2
-16410.000	30.000	N2	N2
-16440.000	30.000	N2	N2
-16470.000	30.000	N2	N2
-16500.000	30.000	N2	N2
-16530.000	30.000	N2	N2
-16560.000	30.000	N2	N2
-16590.000	30.000	N2	N2
-16620.000	30.000	N2	N2
-16650.000	30.000	N2	N2
-16680.000	30.000	N2	N2
-16710.000	30.000	N2	N2
-16740.000	30.000	N2	N2
-16770.000	30.000	N2	N2
-16800.000	30.000	Wake	Wake
-16830.000	30.000	N1	N1
-16860.000	30.000	N2	N2
-16890.000	30.000	N2	N2
-16920.000	30.000	N2	N2
-16950.000	30.000	N2	N2
-16980.000	30.000	N2	N2
-17010.000	30.000	N2	N2
-17040.000	30.000	N2	N2
-17070.000	30.000	N1	N1
-17100.000	30.000	N2	N2
-17130.000	30.000	Wake	Wake
-17160.000	30.000	N1	N1
-17190.000	30.000	N2	N2
-17220.000	30.000	N2	N2
-17250.000	30.000	N2	N2
-17280.000	30.000	N2	N2
-17310.000	30.000	REM	REM
-17340.000	30.000	N1	N1
-17370.000	30.000	Wake	Wake
-17400.000	30.000	Wake	Wake
-17430.000	30.000	Wake	Wake
-17460.000	30.000	Wake	Wake
-17490.000	30.000	Wake	Wake
-17520.000	30.000	Wake	Wake
-17550.000	30.000	N1	N1
-17580.000	30.000	N1	N1
-17610.000	30.000	N2	N2
-17640.000	30.000	N2	N2
-17670.000	30.000	N1	N1
-17700.000	30.000	N2	N2
-17730.000	30.000	N2	N2
-17760.000	30.000	N2	N2
-17790.000	30.000	N2	N2
-17820.000	30.000	N2	N2
-17850.000	30.000	N2	N2
-17880.000	30.000	N2	N2
-17910.000	30.000	N2	N2
-17940.000	30.000	N2	N2
-17970.000	30.000	Wake	Wake
-18000.000	30.000	Wake	Wake
-18030.000	30.000	Wake	Wake
-18060.000	30.000	N1	N1
-18090.000	30.000	Wake	Wake
-18120.000	30.000	Wake	Wake
-18150.000	30.000	N1	N1
-18180.000	30.000	N1	N1
-18210.000	30.000	N2	N2
-18240.000	30.000	N2	N2
-18270.000	30.000	N2	N2
-18300.000	30.000	N2	N2
-18330.000	30.000	N2	N2
-18360.000	30.000	N2	N2
-18390.000	30.000	N2	N2
-18420.000	30.000	N2	N2
-18450.000	30.000	Wake	Wake
-18480.000	30.000	Wake	Wake
-18510.000	30.000	Wake	Wake
-18540.000	30.000	Wake	Wake
-18570.000	30.000	N2	N2
-18600.000	30.000	N2	N2
-18630.000	30.000	N2	N2
-18660.000	30.000	N2	N2
-18690.000	30.000	N2	N2
-18720.000	30.000	N2	N2
-18750.000	30.000	N2	N2
-18780.000	30.000	N2	N2
-18810.000	30.000	N2	N2
-18840.000	30.000	N2	N2
-18870.000	30.000	N2	N2
-18900.000	30.000	N2	N2
-18930.000	30.000	N2	N2
-18960.000	30.000	N2	N2
-18990.000	30.000	N2	N2
-19020.000	30.000	N2	N2
-19050.000	30.000	N2	N2
-19080.000	30.000	N2	N2
-19110.000	30.000	N2	N2
-19140.000	30.000	N2	N2
-19170.000	30.000	N2	N2
-19200.000	30.000	N2	N2
-19230.000	30.000	N2	N2
-19260.000	30.000	N2	N2
-19290.000	30.000	N2	N2
-19320.000	30.000	N2	N2
-19350.000	30.000	N2	N2
-19380.000	30.000	N2	N2
-19410.000	30.000	N2	N2
-19440.000	30.000	N2	N2
-19470.000	30.000	N2	N2
-19500.000	30.000	N2	N2
-19530.000	30.000	N2	N2
-19560.000	30.000	N2	N2
-19590.000	30.000	N2	N2
-19620.000	30.000	N2	N2
-19650.000	30.000	N2	N2
-19680.000	30.000	Wake	Wake
-19710.000	30.000	N2	N2
-19740.000	30.000	N2	N2
-19770.000	30.000	N2	N2
-19800.000	30.000	N2	N2
-19830.000	30.000	N2	N2
-19860.000	30.000	Wake	Wake
-19890.000	30.000	N1	N1
-19920.000	30.000	N2	N2
-19950.000	30.000	N2	N2
-19980.000	30.000	N2	N2
-20010.000	30.000	N2	N2
-20040.000	30.000	N2	N2
-20070.000	30.000	N2	N2
-20100.000	30.000	N2	N2
-20130.000	30.000	N2	N2
-20160.000	30.000	N2	N2
-20190.000	30.000	Wake	Wake
-20220.000	30.000	Wake	Wake
-20250.000	30.000	N2	N2
-20280.000	30.000	N3	N3
-20310.000	30.000	N3	N3
-20340.000	30.000	N2	N2
-20370.000	30.000	N2	N2
-20400.000	30.000	N2	N2
-20430.000	30.000	N2	N2
-20460.000	30.000	N2	N2
-20490.000	30.000	N2	N2
-20520.000	30.000	N2	N2
-20550.000	30.000	N2	N2
-20580.000	30.000	N2	N2
-20610.000	30.000	N2	N2
-20640.000	30.000	N2	N2
-20670.000	30.000	N2	N2
-20700.000	30.000	N2	N2
-20730.000	30.000	N2	N2
-20760.000	30.000	N2	N2
-20790.000	30.000	N2	N2
-20820.000	30.000	N2	N2
-20850.000	30.000	N2	N2
-20880.000	30.000	N2	N2
-20910.000	30.000	Wake	Wake
-20940.000	30.000	N2	N2
-20970.000	30.000	N2	N2
-21000.000	30.000	N2	N2
-21030.000	30.000	N2	N2
-21060.000	30.000	N2	N2
-21090.000	30.000	N2	N2
-21120.000	30.000	N2	N2
-21150.000	30.000	N2	N2
-21180.000	30.000	N2	N2
-21210.000	30.000	REM	REM
-21240.000	30.000	N1	N1
-21270.000	30.000	N1	N1
-21300.000	30.000	N2	N2
-21330.000	30.000	Wake	Wake
-21360.000	30.000	N1	N1
-21390.000	30.000	N2	N2
-21420.000	30.000	N2	N2
-21450.000	30.000	Wake	Wake
-21480.000	30.000	Wake	Wake
-21510.000	5.000	Wake	Wake
+onset	duration	trial_type	event_source	event_value	sleep_stage
+0	26	A	Sleep profile	n/a	A
+26	30	Wake	Sleep profile	n/a	Wake
+56	30	Wake	Sleep profile	n/a	Wake
+86	30	Wake	Sleep profile	n/a	Wake
+92.965	4.701	Desaturation	SpO2 Events	1	Wake
+116	30	Wake	Sleep profile	n/a	Wake
+146	30	Wake	Sleep profile	n/a	Wake
+176	30	Wake	Sleep profile	n/a	Wake
+206	30	Wake	Sleep profile	n/a	Wake
+236	30	Wake	Sleep profile	n/a	Wake
+266	30	Wake	Sleep profile	n/a	Wake
+296	30	Wake	Sleep profile	n/a	Wake
+326	30	Wake	Sleep profile	n/a	Wake
+356	30	Wake	Sleep profile	n/a	Wake
+386	30	Wake	Sleep profile	n/a	Wake
+416	30	Wake	Sleep profile	n/a	Wake
+446	30	Wake	Sleep profile	n/a	Wake
+476	30	Wake	Sleep profile	n/a	Wake
+506	30	Wake	Sleep profile	n/a	Wake
+536	30	Wake	Sleep profile	n/a	Wake
+565.3	0	Lights Off	EDF+ annotation	n/a	n/a
+566	30	Wake	Sleep profile	n/a	Wake
+596	30	Wake	Sleep profile	n/a	Wake
+626	30	Wake	Sleep profile	n/a	Wake
+656	30	Wake	Sleep profile	n/a	Wake
+686	30	Wake	Sleep profile	n/a	Wake
+716	30	Wake	Sleep profile	n/a	Wake
+746	30	Wake	Sleep profile	n/a	Wake
+776	30	Wake	Sleep profile	n/a	Wake
+806	30	Wake	Sleep profile	n/a	Wake
+836	30	Wake	Sleep profile	n/a	Wake
+866	30	Wake	Sleep profile	n/a	Wake
+880.567	3.869	Desaturation	SpO2 Events	0	Wake
+896	30	Wake	Sleep profile	n/a	Wake
+926	30	Wake	Sleep profile	n/a	Wake
+956	30	Wake	Sleep profile	n/a	Wake
+986	30	Wake	Sleep profile	n/a	Wake
+1016	30	Wake	Sleep profile	n/a	Wake
+1046	30	Wake	Sleep profile	n/a	Wake
+1076	30	Wake	Sleep profile	n/a	Wake
+1106	30	Wake	Sleep profile	n/a	Wake
+1136	30	Wake	Sleep profile	n/a	Wake
+1166	30	Wake	Sleep profile	n/a	Wake
+1176.037	7.059	Desaturation	SpO2 Events	0	Wake
+1196	30	Wake	Sleep profile	n/a	Wake
+1226	30	Wake	Sleep profile	n/a	Wake
+1256	30	Wake	Sleep profile	n/a	Wake
+1286	30	Wake	Sleep profile	n/a	Wake
+1316	30	Wake	Sleep profile	n/a	Wake
+1346	30	Wake	Sleep profile	n/a	Wake
+1376	30	Wake	Sleep profile	n/a	Wake
+1406	30	Wake	Sleep profile	n/a	Wake
+1436	30	Wake	Sleep profile	n/a	Wake
+1466	30	Wake	Sleep profile	n/a	Wake
+1496	30	Wake	Sleep profile	n/a	Wake
+1526	30	Wake	Sleep profile	n/a	Wake
+1556	30	Wake	Sleep profile	n/a	Wake
+1586	30	N1	Sleep profile	n/a	N1
+1589.479	42.081	Hypopnea	Flow Events	42	N1
+1616	30	N2	Sleep profile	n/a	N2
+1646	30	Wake	Sleep profile	n/a	Wake
+1676	30	N2	Sleep profile	n/a	N2
+1678.138	33.258	Hypopnea	Flow Events	33	N2
+1706	30	N1	Sleep profile	n/a	N1
+1720.983	30.543	Hypopnea	Flow Events	31	N1
+1736	30	N2	Sleep profile	n/a	N2
+1756.048	13.702	Arousal	Classification Arousals	14	N2
+1766	30	N1	Sleep profile	n/a	N1
+1796	30	N2	Sleep profile	n/a	N2
+1798.019	36.821	Hypopnea	Flow Events	37	N2
+1826	30	N1	Sleep profile	n/a	N1
+1848.364	29.932	Hypopnea	Flow Events	30	N1
+1856	30	N2	Sleep profile	n/a	N2
+1879.518	16.086	Hypopnea	Flow Events	16	N2
+1886	30	N2	Sleep profile	n/a	N2
+1896.732	7.789	Respiratory Arousal (EEG)	Classification Arousals	8	N2
+1916	30	Wake	Sleep profile	n/a	Wake
+1946	30	Wake	Sleep profile	n/a	Wake
+1976	30	Wake	Sleep profile	n/a	Wake
+2006	30	Wake	Sleep profile	n/a	Wake
+2036	30	Wake	Sleep profile	n/a	Wake
+2066	30	Wake	Sleep profile	n/a	Wake
+2096	30	Wake	Sleep profile	n/a	Wake
+2126	30	Wake	Sleep profile	n/a	Wake
+2156	30	N1	Sleep profile	n/a	N1
+2186	30	N1	Sleep profile	n/a	N1
+2216	30	N1	Sleep profile	n/a	N1
+2246	30	N1	Sleep profile	n/a	N1
+2276	30	N1	Sleep profile	n/a	N1
+2306	30	N2	Sleep profile	n/a	N2
+2336	30	N2	Sleep profile	n/a	N2
+2366	30	N2	Sleep profile	n/a	N2
+2396	30	N2	Sleep profile	n/a	N2
+2426	30	N2	Sleep profile	n/a	N2
+2456	30	N2	Sleep profile	n/a	N2
+2486	30	N2	Sleep profile	n/a	N2
+2516	30	N2	Sleep profile	n/a	N2
+2521.998	10.385	Arousal	Classification Arousals	10	N2
+2546	30	N2	Sleep profile	n/a	N2
+2576	30	N2	Sleep profile	n/a	N2
+2588.378	10.164	Snore Arousal (EEG)	Classification Arousals	10	N2
+2596.362	12.76	Hypopnea	Flow Events	13	N2
+2606	30	N2	Sleep profile	n/a	N2
+2636	30	N2	Sleep profile	n/a	N2
+2643.907	17.444	Obstructive Apnea	Flow Events	17	N2
+2666	30	N2	Sleep profile	n/a	N2
+2675.74	32.308	Hypopnea	Flow Events	32	N2
+2696	30	N2	Sleep profile	n/a	N2
+2712.298	8.111	SpO2 Arousal (EEG)	Classification Arousals	8	N2
+2726	30	N2	Sleep profile	n/a	N2
+2726.305	2.715	Desaturation	SpO2 Events	0	N2
+2727.391	23.892	Obstructive Apnea	Flow Events	24	N2
+2733.305	1.883	Desaturation	SpO2 Events	0	N2
+2756	30	N2	Sleep profile	n/a	N2
+2758.138	32.376	Hypopnea	Flow Events	32	N2
+2786	30	N2	Sleep profile	n/a	N2
+2803.41	21.787	Hypopnea	Flow Events	22	N2
+2816	30	N2	Sleep profile	n/a	N2
+2834.903	25.859	Hypopnea	Flow Events	26	N2
+2846	30	N2	Sleep profile	n/a	N2
+2876	30	N2	Sleep profile	n/a	N2
+2881.286	8.823	Desaturation	SpO2 Events	0	N2
+2893.036	16.493	Obstructive Apnea	Flow Events	16	N2
+2906	30	N2	Sleep profile	n/a	N2
+2912.898	9.485	Respiratory Arousal (EEG)	Classification Arousals	9	N2
+2922.765	29.185	Hypopnea	Flow Events	29	N2
+2936	30	N2	Sleep profile	n/a	N2
+2961.486	31.154	Hypopnea	Flow Events	31	N2
+2966	30	N2	Sleep profile	n/a	N2
+2996	30	N2	Sleep profile	n/a	N2
+3001.532	28.846	Hypopnea	Flow Events	29	N2
+3026	30	N2	Sleep profile	n/a	N2
+3033.118	10.758	Respiratory Arousal (EEG)	Classification Arousals	11	N2
+3043.919	20.972	Hypopnea	Flow Events	21	N2
+3056	30	N2	Sleep profile	n/a	N2
+3066.758	20.769	Hypopnea	Flow Events	21	N2
+3086	30	N2	Sleep profile	n/a	N2
+3101.17	31.086	Hypopnea	Flow Events	31	N2
+3116	30	N2	Sleep profile	n/a	N2
+3141.079	32.987	Hypopnea	Flow Events	33	N2
+3146	30	N2	Sleep profile	n/a	N2
+3176	30	N2	Sleep profile	n/a	N2
+3188.523	26.945	Hypopnea	Flow Events	27	N2
+3206	30	N2	Sleep profile	n/a	N2
+3225.276	10.113	Hypopnea	Flow Events	10	N2
+3236	30	N2	Sleep profile	n/a	N2
+3236.577	10.588	Hypopnea	Flow Events	11	N2
+3242.456	2.715	Desaturation	SpO2 Events	1	N2
+3260.129	26.199	Hypopnea	Flow Events	26	N2
+3266	30	N2	Sleep profile	n/a	N2
+3296	30	N2	Sleep profile	n/a	N2
+3303.093	20.362	Hypopnea	Flow Events	20	N2
+3326	30	N2	Sleep profile	n/a	N2
+3334.781	12.115	Arousal	Classification Arousals	12	N2
+3351.894	35.022	Hypopnea	Flow Events	35	N2
+3356	30	N2	Sleep profile	n/a	N2
+3386	30	N2	Sleep profile	n/a	N2
+3390.471	6.635	Desaturation	SpO2 Events	1	N2
+3392.278	37.806	Hypopnea	Flow Events	38	N2
+3416	30	N2	Sleep profile	n/a	N2
+3432.731	39.57	Hypopnea	Flow Events	40	N2
+3446	30	N2	Sleep profile	n/a	N2
+3476	30	N2	Sleep profile	n/a	N2
+3481.532	26.063	Hypopnea	Flow Events	26	N2
+3506	30	N2	Sleep profile	n/a	N2
+3513.907	48.665	Hypopnea	Flow Events	49	N2
+3536	30	N2	Sleep profile	n/a	N2
+3566	30	N2	Sleep profile	n/a	N2
+3568.002	38.349	Hypopnea	Flow Events	38	N2
+3596	30	N2	Sleep profile	n/a	N2
+3613.274	49.683	Hypopnea	Flow Events	50	N2
+3626	30	N2	Sleep profile	n/a	N2
+3632.219	14.508	Desaturation	SpO2 Events	1	N2
+3656	30	N2	Sleep profile	n/a	N2
+3668.361	2.342	Desaturation	SpO2 Events	0	N2
+3670.219	48.258	Hypopnea	Flow Events	48	N2
+3686	30	N2	Sleep profile	n/a	N2
+3693.542	3.055	Desaturation	SpO2 Events	0	N2
+3716	30	N1	Sleep profile	n/a	N1
+3735.989	26.878	Hypopnea	Flow Events	27	N1
+3746	30	N2	Sleep profile	n/a	N2
+3775.695	39.705	Hypopnea	Flow Events	40	N2
+3776	30	N2	Sleep profile	n/a	N2
+3806	30	Wake	Sleep profile	n/a	Wake
+3828.356	5.447	Desaturation	SpO2 Events	0	Wake
+3836	30	N2	Sleep profile	n/a	N2
+3836.594	41.742	Hypopnea	Flow Events	42	N2
+3866	30	N2	Sleep profile	n/a	N2
+3880.423	36.787	Hypopnea	Flow Events	37	N2
+3896	30	N2	Sleep profile	n/a	N2
+3905.952	4.785	Desaturation	SpO2 Events	1	N2
+3919.586	62.24	Hypopnea	Flow Events	62	N2
+3926	30	N2	Sleep profile	n/a	N2
+3956	30	N2	Sleep profile	n/a	N2
+3973.469	2.834	Desaturation	SpO2 Events	1	N2
+3986	30	Wake	Sleep profile	n/a	Wake
+4016	30	N1	Sleep profile	n/a	N1
+4017.985	111.143	Hypopnea	Flow Events	111	N1
+4046	30	N2	Sleep profile	n/a	N2
+4076	30	N2	Sleep profile	n/a	N2
+4106	30	N2	Sleep profile	n/a	N2
+4130.808	21.04	Hypopnea	Flow Events	21	N2
+4136	30	N2	Sleep profile	n/a	N2
+4163.862	12.081	Hypopnea	Flow Events	12	N2
+4166	30	N2	Sleep profile	n/a	N2
+4178.048	46.832	Hypopnea	Flow Events	47	N2
+4196	30	N2	Sleep profile	n/a	N2
+4226	30	Wake	Sleep profile	n/a	Wake
+4256	30	Wake	Sleep profile	n/a	Wake
+4286	30	Wake	Sleep profile	n/a	Wake
+4316	30	Wake	Sleep profile	n/a	Wake
+4346	30	Wake	Sleep profile	n/a	Wake
+4376	30	Wake	Sleep profile	n/a	Wake
+4406	30	Wake	Sleep profile	n/a	Wake
+4436	30	Wake	Sleep profile	n/a	Wake
+4466	30	Wake	Sleep profile	n/a	Wake
+4496	30	N1	Sleep profile	n/a	N1
+4526	30	N1	Sleep profile	n/a	N1
+4556	30	N1	Sleep profile	n/a	N1
+4586	30	N1	Sleep profile	n/a	N1
+4616	30	N1	Sleep profile	n/a	N1
+4646	30	N1	Sleep profile	n/a	N1
+4676	30	N1	Sleep profile	n/a	N1
+4706	30	N1	Sleep profile	n/a	N1
+4736	30	N1	Sleep profile	n/a	N1
+4766	30	N1	Sleep profile	n/a	N1
+4785.488	9.842	Arousal	Classification Arousals	10	N1
+4796	30	N1	Sleep profile	n/a	N1
+4826	30	N1	Sleep profile	n/a	N1
+4856	30	N1	Sleep profile	n/a	N1
+4886	30	N1	Sleep profile	n/a	N1
+4916	30	N1	Sleep profile	n/a	N1
+4946	30	N1	Sleep profile	n/a	N1
+4976	30	N1	Sleep profile	n/a	N1
+5006	30	N1	Sleep profile	n/a	N1
+5018.311	5.854	Desaturation	SpO2 Events	0	N1
+5036	30	N1	Sleep profile	n/a	N1
+5066	30	N1	Sleep profile	n/a	N1
+5076.546	5.786	Desaturation	SpO2 Events	0	N1
+5096	30	N1	Sleep profile	n/a	N1
+5104.51	3.665	Desaturation	SpO2 Events	0	N1
+5126	30	N1	Sleep profile	n/a	N1
+5145.827	5.821	Arousal	Classification Arousals	6	N1
+5156	30	Wake	Sleep profile	n/a	Wake
+5170.516	7.67	Desaturation	SpO2 Events	0	Wake
+5186	30	Wake	Sleep profile	n/a	Wake
+5201.144	3.767	Desaturation	SpO2 Events	1	Wake
+5216	30	Wake	Sleep profile	n/a	Wake
+5246	30	Wake	Sleep profile	n/a	Wake
+5276	30	Wake	Sleep profile	n/a	Wake
+5306	30	Wake	Sleep profile	n/a	Wake
+5336	30	Wake	Sleep profile	n/a	Wake
+5348.531	4.14	Desaturation	SpO2 Events	0	Wake
+5366	30	Wake	Sleep profile	n/a	Wake
+5372.813	2.647	Desaturation	SpO2 Events	0	Wake
+5396	30	Wake	Sleep profile	n/a	Wake
+5426	30	Wake	Sleep profile	n/a	Wake
+5438.65	1.629	Desaturation	SpO2 Events	0	Wake
+5456	30	Wake	Sleep profile	n/a	Wake
+5486	30	Wake	Sleep profile	n/a	Wake
+5497.292	6.092	Desaturation	SpO2 Events	0	Wake
+5516	30	Wake	Sleep profile	n/a	Wake
+5546	30	Wake	Sleep profile	n/a	Wake
+5576	30	Wake	Sleep profile	n/a	Wake
+5582.83	3.427	Desaturation	SpO2 Events	0	Wake
+5588.497	2.427	Desaturation	SpO2 Events	1	Wake
+5606	30	Wake	Sleep profile	n/a	Wake
+5636	30	Wake	Sleep profile	n/a	Wake
+5646.529	3.92	Desaturation	SpO2 Events	0	Wake
+5666	30	Wake	Sleep profile	n/a	Wake
+5696	30	Wake	Sleep profile	n/a	Wake
+5726	30	Wake	Sleep profile	n/a	Wake
+5756	30	Wake	Sleep profile	n/a	Wake
+5786	30	Wake	Sleep profile	n/a	Wake
+5816	30	Wake	Sleep profile	n/a	Wake
+5846	30	Wake	Sleep profile	n/a	Wake
+5876	30	Wake	Sleep profile	n/a	Wake
+5906	30	Wake	Sleep profile	n/a	Wake
+5936	30	Wake	Sleep profile	n/a	Wake
+5966	30	Wake	Sleep profile	n/a	Wake
+5996	30	Wake	Sleep profile	n/a	Wake
+6026	30	Wake	Sleep profile	n/a	Wake
+6056	30	Wake	Sleep profile	n/a	Wake
+6086	30	Wake	Sleep profile	n/a	Wake
+6116	30	Wake	Sleep profile	n/a	Wake
+6146	30	Wake	Sleep profile	n/a	Wake
+6176	30	Wake	Sleep profile	n/a	Wake
+6206	30	Wake	Sleep profile	n/a	Wake
+6211.778	6.549	Desaturation	SpO2 Events	0	Wake
+6236	30	Wake	Sleep profile	n/a	Wake
+6252.536	8.942	Desaturation	SpO2 Events	0	Wake
+6266	30	Wake	Sleep profile	n/a	Wake
+6296	30	Wake	Sleep profile	n/a	Wake
+6326	30	Wake	Sleep profile	n/a	Wake
+6356	30	Wake	Sleep profile	n/a	Wake
+6386	30	Wake	Sleep profile	n/a	Wake
+6416	30	Wake	Sleep profile	n/a	Wake
+6446	30	Wake	Sleep profile	n/a	Wake
+6476	30	Wake	Sleep profile	n/a	Wake
+6506	30	Wake	Sleep profile	n/a	Wake
+6536	30	Wake	Sleep profile	n/a	Wake
+6566	30	Wake	Sleep profile	n/a	Wake
+6596	30	N1	Sleep profile	n/a	N1
+6602.796	2.698	Desaturation	SpO2 Events	0	N1
+6626	30	N1	Sleep profile	n/a	N1
+6656	30	N1	Sleep profile	n/a	N1
+6686	30	Wake	Sleep profile	n/a	Wake
+6716	30	Wake	Sleep profile	n/a	Wake
+6746	30	Wake	Sleep profile	n/a	Wake
+6776	30	Wake	Sleep profile	n/a	Wake
+6806	30	Wake	Sleep profile	n/a	Wake
+6836	30	Wake	Sleep profile	n/a	Wake
+6866	30	Wake	Sleep profile	n/a	Wake
+6896	30	Wake	Sleep profile	n/a	Wake
+6926	30	Wake	Sleep profile	n/a	Wake
+6956	30	Wake	Sleep profile	n/a	Wake
+6986	30	Wake	Sleep profile	n/a	Wake
+6996.512	3.631	Desaturation	SpO2 Events	0	Wake
+7016	30	Wake	Sleep profile	n/a	Wake
+7046	30	Wake	Sleep profile	n/a	Wake
+7076	30	N1	Sleep profile	n/a	N1
+7106	30	N1	Sleep profile	n/a	N1
+7136	30	N1	Sleep profile	n/a	N1
+7136.976	7.517	SpO2 Arousal (EEG)	Classification Arousals	8	N1
+7146.851	3.92	Desaturation	SpO2 Events	0	N1
+7166	30	Wake	Sleep profile	n/a	Wake
+7196	30	Wake	Sleep profile	n/a	Wake
+7226	30	Wake	Sleep profile	n/a	Wake
+7256	30	Wake	Sleep profile	n/a	Wake
+7286	30	Wake	Sleep profile	n/a	Wake
+7316	30	Wake	Sleep profile	n/a	Wake
+7346	30	Wake	Sleep profile	n/a	Wake
+7376	30	Wake	Sleep profile	n/a	Wake
+7406	30	Wake	Sleep profile	n/a	Wake
+7436	30	Wake	Sleep profile	n/a	Wake
+7466	30	Wake	Sleep profile	n/a	Wake
+7496	30	Wake	Sleep profile	n/a	Wake
+7526	30	Wake	Sleep profile	n/a	Wake
+7556	30	Wake	Sleep profile	n/a	Wake
+7563.967	3.716	Desaturation	SpO2 Events	1	Wake
+7569.006	6.397	Desaturation	SpO2 Events	0	Wake
+7586	30	Wake	Sleep profile	n/a	Wake
+7616	30	Wake	Sleep profile	n/a	Wake
+7646	30	Wake	Sleep profile	n/a	Wake
+7676	30	Wake	Sleep profile	n/a	Wake
+7706	30	Wake	Sleep profile	n/a	Wake
+7721.687	5.057	Desaturation	SpO2 Events	1	Wake
+7736	30	Wake	Sleep profile	n/a	Wake
+7766	30	Wake	Sleep profile	n/a	Wake
+7796	30	Wake	Sleep profile	n/a	Wake
+7826	30	Wake	Sleep profile	n/a	Wake
+7856	30	Wake	Sleep profile	n/a	Wake
+7886	30	Wake	Sleep profile	n/a	Wake
+7916	30	Wake	Sleep profile	n/a	Wake
+7946	30	N2	Sleep profile	n/a	N2
+7976	30	N2	Sleep profile	n/a	N2
+8006	30	N2	Sleep profile	n/a	N2
+8022.12	10.452	Obstructive Apnea	Flow Events	10	N2
+8036	30	N2	Sleep profile	n/a	N2
+8043.364	17.579	Hypopnea	Flow Events	18	N2
+8066	30	N2	Sleep profile	n/a	N2
+8096	30	N2	Sleep profile	n/a	N2
+8125.593	21.04	Hypopnea	Flow Events	21	N2
+8126	30	N2	Sleep profile	n/a	N2
+8156	30	N2	Sleep profile	n/a	N2
+8165.765	2.359	Desaturation	SpO2 Events	0	N2
+8186	30	N2	Sleep profile	n/a	N2
+8216	30	N2	Sleep profile	n/a	N2
+8246	30	N2	Sleep profile	n/a	N2
+8276	30	N2	Sleep profile	n/a	N2
+8294.343	24.264	Hypopnea	Flow Events	24	N2
+8306	30	N2	Sleep profile	n/a	N2
+8336	30	N2	Sleep profile	n/a	N2
+8366	30	N2	Sleep profile	n/a	N2
+8395.813	16.629	Obstructive Apnea	Flow Events	17	N2
+8396	30	N2	Sleep profile	n/a	N2
+8424.15	23.417	Obstructive Apnea	Flow Events	23	N2
+8426	30	N2	Sleep profile	n/a	N2
+8456	30	N2	Sleep profile	n/a	N2
+8486	30	N2	Sleep profile	n/a	N2
+8516	30	N2	Sleep profile	n/a	N2
+8546	30	N2	Sleep profile	n/a	N2
+8555.46	3.427	Desaturation	SpO2 Events	1	N2
+8566.099	13.651	SpO2 Arousal (EEG)	Classification Arousals	14	N2
+8576	30	Wake	Sleep profile	n/a	Wake
+8583.339	2.664	Desaturation	SpO2 Events	1	Wake
+8606	30	Wake	Sleep profile	n/a	Wake
+8636	30	Wake	Sleep profile	n/a	Wake
+8640.675	5.633	Desaturation	SpO2 Events	1	Wake
+8647.734	4.937	Desaturation	SpO2 Events	1	Wake
+8666	30	N1	Sleep profile	n/a	N1
+8696	30	Wake	Sleep profile	n/a	Wake
+8704.951	5.718	Desaturation	SpO2 Events	1	Wake
+8726	30	Wake	Sleep profile	n/a	Wake
+8756	30	Wake	Sleep profile	n/a	Wake
+8786	30	Wake	Sleep profile	n/a	Wake
+8816	30	Wake	Sleep profile	n/a	Wake
+8823.865	2.477	Desaturation	SpO2 Events	0	Wake
+8846	30	Wake	Sleep profile	n/a	Wake
+8876	30	Wake	Sleep profile	n/a	Wake
+8906	30	Wake	Sleep profile	n/a	Wake
+8910.556	4.632	Desaturation	SpO2 Events	0	Wake
+8936	30	Wake	Sleep profile	n/a	Wake
+8966	30	Wake	Sleep profile	n/a	Wake
+8982.01	1.442	Desaturation	SpO2 Events	0	Wake
+8996	30	Wake	Sleep profile	n/a	Wake
+8999.979	2.41	Desaturation	SpO2 Events	1	Wake
+9003.661	3.394	Desaturation	SpO2 Events	1	Wake
+9013.096	1.815	Desaturation	SpO2 Events	0	Wake
+9026	30	Wake	Sleep profile	n/a	Wake
+9056	30	Wake	Sleep profile	n/a	Wake
+9065.833	6.923	Desaturation	SpO2 Events	0	Wake
+9086	30	Wake	Sleep profile	n/a	Wake
+9116	30	Wake	Sleep profile	n/a	Wake
+9128.005	5.209	Desaturation	SpO2 Events	0	Wake
+9146	30	Wake	Sleep profile	n/a	Wake
+9176	30	N1	Sleep profile	n/a	N1
+9193.757	5.261	SpO2 Arousal (EEG)	Classification Arousals	5	N1
+9194.725	2.511	Desaturation	SpO2 Events	1	N1
+9206	30	N1	Sleep profile	n/a	N1
+9216.546	1.154	Desaturation	SpO2 Events	0	N1
+9236	30	N2	Sleep profile	n/a	N2
+9241.09	31.053	Hypopnea	Flow Events	31	N2
+9254.232	3.445	Desaturation	SpO2 Events	0	N2
+9266	30	N2	Sleep profile	n/a	N2
+9290.867	2.562	Desaturation	SpO2 Events	0	N2
+9296	30	N2	Sleep profile	n/a	N2
+9326	30	Wake	Sleep profile	n/a	Wake
+9337.7	3.716	Desaturation	SpO2 Events	1	Wake
+9348.407	3.801	Desaturation	SpO2 Events	1	Wake
+9356	30	N2	Sleep profile	n/a	N2
+9362.482	16.493	Hypopnea	Flow Events	16	N2
+9386	30	N2	Sleep profile	n/a	N2
+9387.145	11.692	Arousal	Classification Arousals	12	N2
+9416	30	N2	Sleep profile	n/a	N2
+9439.561	13.939	SpO2 Arousal (EEG)	Classification Arousals	14	N2
+9446	30	N2	Sleep profile	n/a	N2
+9457.691	36.821	Hypopnea	Flow Events	37	N2
+9461.67	7.636	Desaturation	SpO2 Events	0	N2
+9476	30	N2	Sleep profile	n/a	N2
+9487.157	9.79	Arousal	Classification Arousals	10	N2
+9506	30	N2	Sleep profile	n/a	N2
+9526.667	33.326	Hypopnea	Flow Events	33	N2
+9536	30	N2	Sleep profile	n/a	N2
+9560.375	15.102	Respiratory Arousal (EEG)	Classification Arousals	15	N2
+9566	30	N2	Sleep profile	n/a	N2
+9576.919	5.175	Desaturation	SpO2 Events	0	N2
+9596	30	N2	Sleep profile	n/a	N2
+9612.697	21.855	Hypopnea	Flow Events	22	N2
+9626	30	N2	Sleep profile	n/a	N2
+9637.369	12.964	Hypopnea	Flow Events	13	N2
+9656	30	N2	Sleep profile	n/a	N2
+9686	30	N2	Sleep profile	n/a	N2
+9692.753	14.661	Hypopnea	Flow Events	15	N2
+9716	30	N2	Sleep profile	n/a	N2
+9735.242	24.367	Hypopnea	Flow Events	24	N2
+9746	30	N2	Sleep profile	n/a	N2
+9773.998	22.194	Hypopnea	Flow Events	22	N2
+9776	30	N2	Sleep profile	n/a	N2
+9806	30	N2	Sleep profile	n/a	N2
+9813.568	17.511	Hypopnea	Flow Events	18	N2
+9836	30	N2	Sleep profile	n/a	N2
+9842.007	10.588	Hypopnea	Flow Events	11	N2
+9854.428	16.425	Hypopnea	Flow Events	16	N2
+9866	30	N2	Sleep profile	n/a	N2
+9896	30	N2	Sleep profile	n/a	N2
+9926	30	N2	Sleep profile	n/a	N2
+9956	30	N2	Sleep profile	n/a	N2
+9956.577	13.642	Hypopnea	Flow Events	14	N2
+9980.604	11.81	Hypopnea	Flow Events	12	N2
+9986	30	N2	Sleep profile	n/a	N2
+9999.855	8.467	Arousal	Classification Arousals	8	N2
+10016	30	N2	Sleep profile	n/a	N2
+10038.093	21.176	Hypopnea	Flow Events	21	N2
+10046	30	N2	Sleep profile	n/a	N2
+10076	30	N2	Sleep profile	n/a	N2
+10087.233	11.063	Hypopnea	Flow Events	11	N2
+10106	30	N3	Sleep profile	n/a	N3
+10111.998	5.77	Desaturation	SpO2 Events	1	N3
+10136	30	N3	Sleep profile	n/a	N3
+10166	30	N3	Sleep profile	n/a	N3
+10196	30	N3	Sleep profile	n/a	N3
+10200.242	22.398	Hypopnea	Flow Events	22	N3
+10226	30	N3	Sleep profile	n/a	N3
+10241.984	12.625	Hypopnea	Flow Events	13	N3
+10256	30	N3	Sleep profile	n/a	N3
+10260.149	1.866	Desaturation	SpO2 Events	1	N3
+10269.676	15.204	Hypopnea	Flow Events	15	N3
+10286	30	N3	Sleep profile	n/a	N3
+10295.536	11.471	Hypopnea	Flow Events	11	N3
+10316	30	N3	Sleep profile	n/a	N3
+10326.894	11.131	Hypopnea	Flow Events	11	N3
+10346	30	N3	Sleep profile	n/a	N3
+10356.011	29.865	Hypopnea	Flow Events	30	N3
+10366.048	7.229	Desaturation	SpO2 Events	0	N3
+10376	30	N3	Sleep profile	n/a	N3
+10399.654	22.059	Hypopnea	Flow Events	22	N3
+10406	30	N3	Sleep profile	n/a	N3
+10435.898	23.892	Hypopnea	Flow Events	24	N3
+10436	30	N3	Sleep profile	n/a	N3
+10466	30	N3	Sleep profile	n/a	N3
+10496	30	N3	Sleep profile	n/a	N3
+10515.785	32.511	Hypopnea	Flow Events	33	N3
+10526	30	N3	Sleep profile	n/a	N3
+10532.236	9.468	Desaturation	SpO2 Events	1	N3
+10556	30	N3	Sleep profile	n/a	N3
+10571.042	7.45	Desaturation	SpO2 Events	0	N3
+10577.007	15.136	Hypopnea	Flow Events	15	N3
+10586	30	N3	Sleep profile	n/a	N3
+10597.14	2.426	Desaturation	SpO2 Events	0	N3
+10600.822	3.614	Desaturation	SpO2 Events	0	N3
+10603.681	15.475	Hypopnea	Flow Events	15	N3
+10616	30	N3	Sleep profile	n/a	N3
+10625.604	18.054	Hypopnea	Flow Events	18	N3
+10646	30	N3	Sleep profile	n/a	N3
+10654.925	19.141	Hypopnea	Flow Events	19	N3
+10676	30	N3	Sleep profile	n/a	N3
+10685.731	2.376	I-Marker	PLM Events	29	N3
+10697.957	33.122	Hypopnea	Flow Events	33	N3
+10706	30	N3	Sleep profile	n/a	N3
+10734.753	0.712	I-Marker	PLM Events	8	N3
+10736	30	N3	Sleep profile	n/a	N3
+10753.749	38.891	Obstructive Apnea	Flow Events	39	N3
+10766	30	N3	Sleep profile	n/a	N3
+10796	30	N2	Sleep profile	n/a	N2
+10810.313	4.055	Desaturation	SpO2 Events	0	N2
+10811.577	27.692	Hypopnea	Flow Events	28	N2
+10826	30	N2	Sleep profile	n/a	N2
+10856	30	N2	Sleep profile	n/a	N2
+10857.663	22.398	Hypopnea	Flow Events	22	N2
+10866.054	6.906	Desaturation	SpO2 Events	0	N2
+10886	30	N2	Sleep profile	n/a	N2
+10894.348	20.43	Hypopnea	Flow Events	20	N2
+10916	30	N2	Sleep profile	n/a	N2
+10940.808	20.701	Hypopnea	Flow Events	21	N2
+10946	30	N2	Sleep profile	n/a	N2
+10964.088	13.643	Hypopnea	Flow Events	14	N2
+10976	30	N2	Sleep profile	n/a	N2
+10984.136	11.284	Desaturation	SpO2 Events	0	N2
+10989.761	53.111	Central Apnea	Flow Events	53	N2
+10996.031	3.92	Desaturation	SpO2 Events	0	N2
+11006	30	N2	Sleep profile	n/a	N2
+11008.876	1.867	Desaturation	SpO2 Events	0	N2
+11026.252	3.309	Desaturation	SpO2 Events	0	N2
+11036	30	N1	Sleep profile	n/a	N1
+11044.713	13.694	Respiratory Arousal (EEG)	Classification Arousals	14	N1
+11066	30	N1	Sleep profile	n/a	N1
+11070.827	3.021	Desaturation	SpO2 Events	0	N1
+11074.051	5.872	Desaturation	SpO2 Events	0	N1
+11096	30	Wake	Sleep profile	n/a	Wake
+11126	30	Wake	Sleep profile	n/a	Wake
+11156	30	N1	Sleep profile	n/a	N1
+11186	30	N1	Sleep profile	n/a	N1
+11216	30	N1	Sleep profile	n/a	N1
+11221.659	3.971	Arousal	Classification Arousals	4	N1
+11246	30	N1	Sleep profile	n/a	N1
+11276	30	Wake	Sleep profile	n/a	Wake
+11306	30	N1	Sleep profile	n/a	N1
+11336	30	N1	Sleep profile	n/a	N1
+11366	30	N2	Sleep profile	n/a	N2
+11396	30	N2	Sleep profile	n/a	N2
+11415.446	19.954	Hypopnea	Flow Events	20	N2
+11426	30	N2	Sleep profile	n/a	N2
+11456	30	N2	Sleep profile	n/a	N2
+11474.249	5.702	SpO2 Arousal (EEG)	Classification Arousals	6	N2
+11484.609	13.235	Hypopnea	Flow Events	13	N2
+11486	30	N2	Sleep profile	n/a	N2
+11492.813	2.053	Desaturation	SpO2 Events	0	N2
+11500.16	1.867	Desaturation	SpO2 Events	1	N2
+11507.278	27.964	Hypopnea	Flow Events	28	N2
+11516	30	N2	Sleep profile	n/a	N2
+11526.682	1.781	Desaturation	SpO2 Events	1	N2
+11544.066	29.66	Hypopnea	Flow Events	30	N2
+11546	30	N2	Sleep profile	n/a	N2
+11576	30	N2	Sleep profile	n/a	N2
+11595.412	32.783	Hypopnea	Flow Events	33	N2
+11606	30	N2	Sleep profile	n/a	N2
+11636	30	N2	Sleep profile	n/a	N2
+11638.138	26.946	Hypopnea	Flow Events	27	N2
+11666	30	N2	Sleep profile	n/a	N2
+11679.066	32.986	Hypopnea	Flow Events	33	N2
+11696	30	N2	Sleep profile	n/a	N2
+11725.898	30.815	Hypopnea	Flow Events	31	N2
+11726	30	N2	Sleep profile	n/a	N2
+11756	30	N2	Sleep profile	n/a	N2
+11762.55	36.108	Hypopnea	Flow Events	36	N2
+11772.162	2.478	Desaturation	SpO2 Events	0	N2
+11786	30	N2	Sleep profile	n/a	N2
+11807.126	37.839	Hypopnea	Flow Events	38	N2
+11807.779	3.173	Arousal	Classification Arousals	3	N2
+11816	30	N2	Sleep profile	n/a	N2
+11846	30	N2	Sleep profile	n/a	N2
+11854.722	46.493	Hypopnea	Flow Events	46	N2
+11876	30	N2	Sleep profile	n/a	N2
+11906	30	N2	Sleep profile	n/a	N2
+11907.179	3.53	SpO2 Arousal (EEG)	Classification Arousals	4	N2
+11913.237	2.698	Desaturation	SpO2 Events	1	N2
+11915.808	34.208	Hypopnea	Flow Events	34	N2
+11936	30	N2	Sleep profile	n/a	N2
+11965.219	40.724	Hypopnea	Flow Events	41	N2
+11966	30	N2	Sleep profile	n/a	N2
+11996	30	N2	Sleep profile	n/a	N2
+12024.88	29.457	Hypopnea	Flow Events	29	N2
+12026	30	N2	Sleep profile	n/a	N2
+12036.274	2.63	Desaturation	SpO2 Events	0	N2
+12039.193	6.075	Desaturation	SpO2 Events	0	N2
+12056	30	N2	Sleep profile	n/a	N2
+12068.998	32.172	Hypopnea	Flow Events	32	N2
+12086	30	N2	Sleep profile	n/a	N2
+12113.048	39.57	Hypopnea	Flow Events	40	N2
+12116	30	N2	Sleep profile	n/a	N2
+12146	30	N2	Sleep profile	n/a	N2
+12157.946	69.57	Hypopnea	Flow Events	70	N2
+12176	30	N2	Sleep profile	n/a	N2
+12206	30	N2	Sleep profile	n/a	N2
+12236	30	N2	Sleep profile	n/a	N2
+12236.238	23.823	Hypopnea	Flow Events	24	N2
+12266	30	N2	Sleep profile	n/a	N2
+12283.885	20.09	Hypopnea	Flow Events	20	N2
+12296	30	N2	Sleep profile	n/a	N2
+12310.423	23.009	Hypopnea	Flow Events	23	N2
+12326	30	N2	Sleep profile	n/a	N2
+12347.821	33.462	Hypopnea	Flow Events	33	N2
+12356	30	N2	Sleep profile	n/a	N2
+12386	30	N2	Sleep profile	n/a	N2
+12390.963	1.85	Desaturation	SpO2 Events	1	N2
+12400.898	22.263	Hypopnea	Flow Events	22	N2
+12403.214	3.241	Desaturation	SpO2 Events	1	N2
+12416	30	N2	Sleep profile	n/a	N2
+12446	30	N2	Sleep profile	n/a	N2
+12458.37	28.167	Obstructive Apnea	Flow Events	28	N2
+12476	30	N2	Sleep profile	n/a	N2
+12506	30	N2	Sleep profile	n/a	N2
+12536	30	N2	Sleep profile	n/a	N2
+12543.551	38.179	Obstructive Apnea	Flow Events	38	N2
+12547.072	6.821	Desaturation	SpO2 Events	0	N2
+12566	30	N1	Sleep profile	n/a	N1
+12596	30	N1	Sleep profile	n/a	N1
+12596.322	40.894	Hypopnea	Flow Events	41	N1
+12626	30	N2	Sleep profile	n/a	N2
+12644.046	6.668	Desaturation	SpO2 Events	0	N2
+12644.088	45.272	Hypopnea	Flow Events	45	N2
+12651.139	1.696	Desaturation	SpO2 Events	0	N2
+12656	30	N2	Sleep profile	n/a	N2
+12669.176	3.512	Desaturation	SpO2 Events	1	N2
+12686	30	N2	Sleep profile	n/a	N2
+12713.251	41.742	Hypopnea	Flow Events	42	N2
+12716	30	N2	Sleep profile	n/a	N2
+12746	30	N2	Sleep profile	n/a	N2
+12776	30	N2	Sleep profile	n/a	N2
+12783.483	53.45	Obstructive Apnea	Flow Events	53	N2
+12806	30	N2	Sleep profile	n/a	N2
+12836	30	Wake	Sleep profile	n/a	Wake
+12866	30	Wake	Sleep profile	n/a	Wake
+12896	30	Wake	Sleep profile	n/a	Wake
+12926	30	Wake	Sleep profile	n/a	Wake
+12956	30	Wake	Sleep profile	n/a	Wake
+12986	30	Wake	Sleep profile	n/a	Wake
+13016	30	Wake	Sleep profile	n/a	Wake
+13046	30	Wake	Sleep profile	n/a	Wake
+13065.098	3.444	Desaturation	SpO2 Events	0	Wake
+13076	30	Wake	Sleep profile	n/a	Wake
+13076.67	3.038	Desaturation	SpO2 Events	1	Wake
+13106	30	Wake	Sleep profile	n/a	Wake
+13136	30	Wake	Sleep profile	n/a	Wake
+13166	30	Wake	Sleep profile	n/a	Wake
+13184.758	3.615	Desaturation	SpO2 Events	0	Wake
+13196	30	Wake	Sleep profile	n/a	Wake
+13226	30	Wake	Sleep profile	n/a	Wake
+13256	30	Wake	Sleep profile	n/a	Wake
+13286	30	Wake	Sleep profile	n/a	Wake
+13316	30	Wake	Sleep profile	n/a	Wake
+13346	30	Wake	Sleep profile	n/a	Wake
+13376	30	Wake	Sleep profile	n/a	Wake
+13406	30	Wake	Sleep profile	n/a	Wake
+13436	30	Wake	Sleep profile	n/a	Wake
+13445.222	4.904	Desaturation	SpO2 Events	1	Wake
+13466	30	Wake	Sleep profile	n/a	Wake
+13496	30	Wake	Sleep profile	n/a	Wake
+13526	30	Wake	Sleep profile	n/a	Wake
+13556	30	Wake	Sleep profile	n/a	Wake
+13561.303	3.461	Desaturation	SpO2 Events	0	Wake
+13586	30	Wake	Sleep profile	n/a	Wake
+13616	30	Wake	Sleep profile	n/a	Wake
+13646	30	Wake	Sleep profile	n/a	Wake
+13676	30	Wake	Sleep profile	n/a	Wake
+13706	30	Wake	Sleep profile	n/a	Wake
+13736	30	Wake	Sleep profile	n/a	Wake
+13766	30	Wake	Sleep profile	n/a	Wake
+13796	30	Wake	Sleep profile	n/a	Wake
+13826	30	Wake	Sleep profile	n/a	Wake
+13856	30	Wake	Sleep profile	n/a	Wake
+13886	30	N1	Sleep profile	n/a	N1
+13916	30	N2	Sleep profile	n/a	N2
+13946	30	N2	Sleep profile	n/a	N2
+13976	30	N2	Sleep profile	n/a	N2
+14006	30	N2	Sleep profile	n/a	N2
+14007.833	35.294	Hypopnea	Flow Events	35	N2
+14036	30	N2	Sleep profile	n/a	N2
+14066	30	Wake	Sleep profile	n/a	Wake
+14096	30	N2	Sleep profile	n/a	N2
+14126	30	N2	Sleep profile	n/a	N2
+14135.952	6.261	Desaturation	SpO2 Events	1	N2
+14156	30	N2	Sleep profile	n/a	N2
+14186	30	N2	Sleep profile	n/a	N2
+14216	30	N2	Sleep profile	n/a	N2
+14246	30	N2	Sleep profile	n/a	N2
+14261.008	3.004	Desaturation	SpO2 Events	0	N2
+14276	30	N2	Sleep profile	n/a	N2
+14306	30	N2	Sleep profile	n/a	N2
+14336	30	N2	Sleep profile	n/a	N2
+14366	30	N2	Sleep profile	n/a	N2
+14396	30	N2	Sleep profile	n/a	N2
+14426	30	N2	Sleep profile	n/a	N2
+14456	30	N2	Sleep profile	n/a	N2
+14486	30	N2	Sleep profile	n/a	N2
+14516	30	N2	Sleep profile	n/a	N2
+14546	30	N2	Sleep profile	n/a	N2
+14576	30	N2	Sleep profile	n/a	N2
+14606	30	N2	Sleep profile	n/a	N2
+14636	30	N2	Sleep profile	n/a	N2
+14666	30	N2	Sleep profile	n/a	N2
+14682.663	15.339	Hypopnea	Flow Events	15	N2
+14696	30	N2	Sleep profile	n/a	N2
+14726	30	N2	Sleep profile	n/a	N2
+14756	30	N2	Sleep profile	n/a	N2
+14786	30	N2	Sleep profile	n/a	N2
+14811.486	22.568	Hypopnea	Flow Events	23	N2
+14816	30	N2	Sleep profile	n/a	N2
+14846	30	N2	Sleep profile	n/a	N2
+14856.928	66.515	Hypopnea	Flow Events	67	N2
+14876	30	N2	Sleep profile	n/a	N2
+14906	30	N2	Sleep profile	n/a	N2
+14936	30	Wake	Sleep profile	n/a	Wake
+14966	30	N1	Sleep profile	n/a	N1
+14982.069	39.536	Hypopnea	Flow Events	40	N1
+14996	30	N1	Sleep profile	n/a	N1
+15026	30	Wake	Sleep profile	n/a	Wake
+15056	30	Wake	Sleep profile	n/a	Wake
+15086	30	Wake	Sleep profile	n/a	Wake
+15116	30	N1	Sleep profile	n/a	N1
+15146	30	N2	Sleep profile	n/a	N2
+15176	30	N2	Sleep profile	n/a	N2
+15206	30	Wake	Sleep profile	n/a	Wake
+15236	30	Wake	Sleep profile	n/a	Wake
+15266	30	Wake	Sleep profile	n/a	Wake
+15296	30	Wake	Sleep profile	n/a	Wake
+15326	30	Wake	Sleep profile	n/a	Wake
+15331.218	3.767	Desaturation	SpO2 Events	1	Wake
+15356	30	Wake	Sleep profile	n/a	Wake
+15386	30	N1	Sleep profile	n/a	N1
+15416	30	N2	Sleep profile	n/a	N2
+15446	30	N2	Sleep profile	n/a	N2
+15476	30	N1	Sleep profile	n/a	N1
+15476.959	5.701	Arousal	Classification Arousals	6	N1
+15477.205	21.55	Hypopnea	Flow Events	22	N1
+15505.762	22.738	Hypopnea	Flow Events	23	N1
+15506	30	N2	Sleep profile	n/a	N2
+15536	30	N2	Sleep profile	n/a	N2
+15545.4	17.172	Hypopnea	Flow Events	17	N2
+15566	30	N2	Sleep profile	n/a	N2
+15569.699	24.977	Hypopnea	Flow Events	25	N2
+15596	30	N2	Sleep profile	n/a	N2
+15603.704	25.995	Hypopnea	Flow Events	26	N2
+15626	30	N2	Sleep profile	n/a	N2
+15638.183	28.914	Hypopnea	Flow Events	29	N2
+15656	30	N2	Sleep profile	n/a	N2
+15681.419	34.819	Hypopnea	Flow Events	35	N2
+15686	30	N2	Sleep profile	n/a	N2
+15716	30	N2	Sleep profile	n/a	N2
+15729.337	11.81	Hypopnea	Flow Events	12	N2
+15746	30	N2	Sleep profile	n/a	N2
+15758.658	55.181	Hypopnea	Flow Events	55	N2
+15776	30	N2	Sleep profile	n/a	N2
+15806	30	N2	Sleep profile	n/a	N2
+15826.124	42.625	Hypopnea	Flow Events	43	N2
+15836	30	N2	Sleep profile	n/a	N2
+15866	30	N2	Sleep profile	n/a	N2
+15875.256	8.315	Arousal	Classification Arousals	8	N2
+15896	30	N2	Sleep profile	n/a	N2
+15910.152	25.52	Hypopnea	Flow Events	26	N2
+15926	30	N2	Sleep profile	n/a	N2
+15944.945	7.517	Arousal	Classification Arousals	8	N2
+15956	30	N2	Sleep profile	n/a	N2
+15986	30	N2	Sleep profile	n/a	N2
+16015.27	39.367	Hypopnea	Flow Events	39	N2
+16016	30	N2	Sleep profile	n/a	N2
+16046	30	N2	Sleep profile	n/a	N2
+16059.956	6.974	Arousal	Classification Arousals	7	N2
+16076	30	N2	Sleep profile	n/a	N2
+16085.129	35.158	Hypopnea	Flow Events	35	N2
+16106	30	N2	Sleep profile	n/a	N2
+16134.676	38.62	Hypopnea	Flow Events	39	N2
+16136	30	N2	Sleep profile	n/a	N2
+16166	30	N2	Sleep profile	n/a	N2
+16188.568	32.986	Hypopnea	Flow Events	33	N2
+16196	30	N2	Sleep profile	n/a	N2
+16226	30	N2	Sleep profile	n/a	N2
+16227.527	38.009	Hypopnea	Flow Events	38	N2
+16256	30	N2	Sleep profile	n/a	N2
+16270.313	8.06	Arousal	Classification Arousals	8	N2
+16286	30	N2	Sleep profile	n/a	N2
+16287.459	13.779	Hypopnea	Flow Events	14	N2
+16316	30	N2	Sleep profile	n/a	N2
+16319.852	39.536	Hypopnea	Flow Events	40	N2
+16346	30	N2	Sleep profile	n/a	N2
+16374.15	34.955	Hypopnea	Flow Events	35	N2
+16376	30	N2	Sleep profile	n/a	N2
+16406	30	N2	Sleep profile	n/a	N2
+16413.916	7.126	Arousal	Classification Arousals	7	N2
+16423.477	15.543	Hypopnea	Flow Events	16	N2
+16436	30	N2	Sleep profile	n/a	N2
+16445.672	17.104	Hypopnea	Flow Events	17	N2
+16466	30	N2	Sleep profile	n/a	N2
+16476.079	38.552	Hypopnea	Flow Events	39	N2
+16496	30	N2	Sleep profile	n/a	N2
+16526	30	N2	Sleep profile	n/a	N2
+16532.075	22.534	Hypopnea	Flow Events	23	N2
+16556	30	N2	Sleep profile	n/a	N2
+16570.152	28.778	Hypopnea	Flow Events	29	N2
+16586	30	N2	Sleep profile	n/a	N2
+16600.482	7.5	Respiratory Arousal (EEG)	Classification Arousals	8	N2
+16616	30	N2	Sleep profile	n/a	N2
+16616.441	23.145	Hypopnea	Flow Events	23	N2
+16646	30	N2	Sleep profile	n/a	N2
+16654.722	37.194	Hypopnea	Flow Events	37	N2
+16676	30	N2	Sleep profile	n/a	N2
+16704.609	32.104	Hypopnea	Flow Events	32	N2
+16706	30	N2	Sleep profile	n/a	N2
+16710.446	11.538	Desaturation	SpO2 Events	2	N2
+16736	30	N2	Sleep profile	n/a	N2
+16766	30	N2	Sleep profile	n/a	N2
+16768.494	24.095	Mixed Apnea	Flow Events	24	N2
+16796	30	Wake	Sleep profile	n/a	Wake
+16814.156	10.724	Desaturation	SpO2 Events	3	Wake
+16826	30	N1	Sleep profile	n/a	N1
+16856	30	N2	Sleep profile	n/a	N2
+16870.118	26.063	Hypopnea	Flow Events	26	N2
+16886	30	N2	Sleep profile	n/a	N2
+16914.541	25.181	Hypopnea	Flow Events	25	N2
+16916	30	N2	Sleep profile	n/a	N2
+16946	30	N2	Sleep profile	n/a	N2
+16970.061	32.172	Hypopnea	Flow Events	32	N2
+16976	30	N2	Sleep profile	n/a	N2
+17006	30	N2	Sleep profile	n/a	N2
+17032.352	33.088	Obstructive Apnea	Flow Events	33	N2
+17036	30	N2	Sleep profile	n/a	N2
+17066	30	N1	Sleep profile	n/a	N1
+17083.41	13.438	Desaturation	SpO2 Events	2	N1
+17096	30	N2	Sleep profile	n/a	N2
+17106.164	33.258	Obstructive Apnea	Flow Events	33	N2
+17126	30	Wake	Sleep profile	n/a	Wake
+17152.505	18.325	Desaturation	SpO2 Events	6	Wake
+17156	30	N1	Sleep profile	n/a	N1
+17186	30	N2	Sleep profile	n/a	N2
+17216	30	N2	Sleep profile	n/a	N2
+17246	30	N2	Sleep profile	n/a	N2
+17265.242	28.914	Desaturation	SpO2 Events	7	N2
+17268.441	6.685	SpO2 Arousal (EEG)	Classification Arousals	7	N2
+17276	30	N2	Sleep profile	n/a	N2
+17306	30	REM	Sleep profile	n/a	REM
+17314.026	32.579	Obstructive Apnea	Flow Events	33	REM
+17336	30	N1	Sleep profile	n/a	N1
+17356.328	19.751	Desaturation	SpO2 Events	5	N1
+17366	30	Wake	Sleep profile	n/a	Wake
+17396	30	Wake	Sleep profile	n/a	Wake
+17426	30	Wake	Sleep profile	n/a	Wake
+17456	30	Wake	Sleep profile	n/a	Wake
+17486	30	Wake	Sleep profile	n/a	Wake
+17516	30	Wake	Sleep profile	n/a	Wake
+17546	30	N1	Sleep profile	n/a	N1
+17576	30	N1	Sleep profile	n/a	N1
+17606	30	N2	Sleep profile	n/a	N2
+17636	30	N2	Sleep profile	n/a	N2
+17644.993	22.67	Hypopnea	Flow Events	23	N2
+17666	30	N1	Sleep profile	n/a	N1
+17696	30	N2	Sleep profile	n/a	N2
+17700.446	33.054	Hypopnea	Flow Events	33	N2
+17726	30	N2	Sleep profile	n/a	N2
+17744.02	25.928	Hypopnea	Flow Events	26	N2
+17754.812	18.122	Desaturation	SpO2 Events	2	N2
+17756	30	N2	Sleep profile	n/a	N2
+17786	30	N2	Sleep profile	n/a	N2
+17786.17	22.737	Desaturation	SpO2 Events	0	N2
+17816	30	N2	Sleep profile	n/a	N2
+17846	30	N2	Sleep profile	n/a	N2
+17848.817	23.212	Obstructive Apnea	Flow Events	23	N2
+17876	30	N2	Sleep profile	n/a	N2
+17881.192	18.665	Desaturation	SpO2 Events	3	N2
+17906	30	N2	Sleep profile	n/a	N2
+17912.618	33.054	Obstructive Apnea	Flow Events	33	N2
+17936	30	N2	Sleep profile	n/a	N2
+17946.011	37.941	Desaturation	SpO2 Events	0	N2
+17966	30	Wake	Sleep profile	n/a	Wake
+17996	30	Wake	Sleep profile	n/a	Wake
+18026	30	Wake	Sleep profile	n/a	Wake
+18056	30	N1	Sleep profile	n/a	N1
+18086	30	Wake	Sleep profile	n/a	Wake
+18116	30	Wake	Sleep profile	n/a	Wake
+18146	30	N1	Sleep profile	n/a	N1
+18176	30	N1	Sleep profile	n/a	N1
+18206	30	N2	Sleep profile	n/a	N2
+18236	30	N2	Sleep profile	n/a	N2
+18266	30	N2	Sleep profile	n/a	N2
+18281.034	11.063	Hypopnea	Flow Events	11	N2
+18296	30	N2	Sleep profile	n/a	N2
+18326	30	N2	Sleep profile	n/a	N2
+18354.88	36.244	Hypopnea	Flow Events	36	N2
+18356	30	N2	Sleep profile	n/a	N2
+18386	30	N2	Sleep profile	n/a	N2
+18416	30	N2	Sleep profile	n/a	N2
+18416.305	19.955	Hypopnea	Flow Events	20	N2
+18446	30	Wake	Sleep profile	n/a	Wake
+18476	30	Wake	Sleep profile	n/a	Wake
+18506	30	Wake	Sleep profile	n/a	Wake
+18536	30	Wake	Sleep profile	n/a	Wake
+18566	30	N2	Sleep profile	n/a	N2
+18596	30	N2	Sleep profile	n/a	N2
+18604.637	31.9	Hypopnea	Flow Events	32	N2
+18626	30	N2	Sleep profile	n/a	N2
+18644.631	15.883	Hypopnea	Flow Events	16	N2
+18656	30	N2	Sleep profile	n/a	N2
+18686	30	N2	Sleep profile	n/a	N2
+18690.989	16.968	Hypopnea	Flow Events	17	N2
+18716	30	N2	Sleep profile	n/a	N2
+18746	30	N2	Sleep profile	n/a	N2
+18776	30	N2	Sleep profile	n/a	N2
+18776.17	24.163	Hypopnea	Flow Events	24	N2
+18806	30	N2	Sleep profile	n/a	N2
+18817.097	17.376	Hypopnea	Flow Events	17	N2
+18836	30	N2	Sleep profile	n/a	N2
+18841.43	33.767	Hypopnea	Flow Events	34	N2
+18866	30	N2	Sleep profile	n/a	N2
+18896	30	N2	Sleep profile	n/a	N2
+18905.061	21.21	Hypopnea	Flow Events	21	N2
+18926	30	N2	Sleep profile	n/a	N2
+18956	30	N2	Sleep profile	n/a	N2
+18985.321	21.889	Hypopnea	Flow Events	22	N2
+18986	30	N2	Sleep profile	n/a	N2
+19016	30	N2	Sleep profile	n/a	N2
+19046	30	N2	Sleep profile	n/a	N2
+19076	30	N2	Sleep profile	n/a	N2
+19106	30	N2	Sleep profile	n/a	N2
+19136	30	N2	Sleep profile	n/a	N2
+19166	30	N2	Sleep profile	n/a	N2
+19196	30	N2	Sleep profile	n/a	N2
+19226	30	N2	Sleep profile	n/a	N2
+19256	30	N2	Sleep profile	n/a	N2
+19286	30	N2	Sleep profile	n/a	N2
+19316	30	N2	Sleep profile	n/a	N2
+19346	30	N2	Sleep profile	n/a	N2
+19376	30	N2	Sleep profile	n/a	N2
+19406	30	N2	Sleep profile	n/a	N2
+19428.296	27.625	Hypopnea	Flow Events	28	N2
+19436	30	N2	Sleep profile	n/a	N2
+19466	30	N2	Sleep profile	n/a	N2
+19469.758	9.842	Arousal	Classification Arousals	10	N2
+19496	30	N2	Sleep profile	n/a	N2
+19526	30	N2	Sleep profile	n/a	N2
+19556	30	N2	Sleep profile	n/a	N2
+19586	30	N2	Sleep profile	n/a	N2
+19605.98	5.668	Arousal	Classification Arousals	6	N2
+19606.107	64.989	Hypopnea	Flow Events	65	N2
+19616	30	N2	Sleep profile	n/a	N2
+19646	30	N2	Sleep profile	n/a	N2
+19676	30	Wake	Sleep profile	n/a	Wake
+19706	30	N2	Sleep profile	n/a	N2
+19723.308	24.706	Hypopnea	Flow Events	25	N2
+19736	30	N2	Sleep profile	n/a	N2
+19766	30	N2	Sleep profile	n/a	N2
+19767.222	24.298	Hypopnea	Flow Events	24	N2
+19796	30	N2	Sleep profile	n/a	N2
+19816.888	40.554	Hypopnea	Flow Events	41	N2
+19826	30	N2	Sleep profile	n/a	N2
+19856	30	Wake	Sleep profile	n/a	Wake
+19876.735	8.213	Desaturation	SpO2 Events	1	Wake
+19886	30	N1	Sleep profile	n/a	N1
+19886.127	8.62	SpO2 Arousal (EEG)	Classification Arousals	9	N1
+19888.41	9.027	Desaturation	SpO2 Events	1	N1
+19902.239	14.083	Hypopnea	Flow Events	14	N1
+19916	30	N2	Sleep profile	n/a	N2
+19928.031	22.058	Hypopnea	Flow Events	22	N2
+19946	30	N2	Sleep profile	n/a	N2
+19976	30	N2	Sleep profile	n/a	N2
+20006	30	N2	Sleep profile	n/a	N2
+20036	30	N2	Sleep profile	n/a	N2
+20066	30	N2	Sleep profile	n/a	N2
+20096	30	N2	Sleep profile	n/a	N2
+20126	30	N2	Sleep profile	n/a	N2
+20156	30	N2	Sleep profile	n/a	N2
+20186	30	Wake	Sleep profile	n/a	Wake
+20186.144	1.29	I-Marker	PLM Events	19	Wake
+20187.943	1.849	I-Marker	PLM Events	31	Wake
+20190.03	9.095	I-Marker	PLM Events	163	Wake
+20216	30	Wake	Sleep profile	n/a	Wake
+20246	30	N2	Sleep profile	n/a	N2
+20276	30	N3	Sleep profile	n/a	N3
+20306	30	N3	Sleep profile	n/a	N3
+20336	30	N2	Sleep profile	n/a	N2
+20347.869	8.96	Arousal	Classification Arousals	9	N2
+20366	30	N2	Sleep profile	n/a	N2
+20396	30	N2	Sleep profile	n/a	N2
+20416.939	15.204	Hypopnea	Flow Events	15	N2
+20426	30	N2	Sleep profile	n/a	N2
+20450.061	19.276	Hypopnea	Flow Events	19	N2
+20456	30	N2	Sleep profile	n/a	N2
+20486	30	N2	Sleep profile	n/a	N2
+20488.206	24.231	Hypopnea	Flow Events	24	N2
+20516	30	N2	Sleep profile	n/a	N2
+20531.848	27.489	Hypopnea	Flow Events	27	N2
+20546	30	N2	Sleep profile	n/a	N2
+20576	30	N2	Sleep profile	n/a	N2
+20599.382	25.928	Hypopnea	Flow Events	26	N2
+20606	30	N2	Sleep profile	n/a	N2
+20631.139	4.598	Arousal	Classification Arousals	5	N2
+20636	30	N2	Sleep profile	n/a	N2
+20644.722	17.036	Hypopnea	Flow Events	17	N2
+20666	30	N2	Sleep profile	n/a	N2
+20675.842	10.316	Hypopnea	Flow Events	10	N2
+20696	30	N2	Sleep profile	n/a	N2
+20709.609	20.429	Hypopnea	Flow Events	20	N2
+20726	30	N2	Sleep profile	n/a	N2
+20748.975	21.584	Hypopnea	Flow Events	22	N2
+20756	30	N2	Sleep profile	n/a	N2
+20786	30	N2	Sleep profile	n/a	N2
+20811.283	17.647	Hypopnea	Flow Events	18	N2
+20816	30	N2	Sleep profile	n/a	N2
+20840.587	23.756	Hypopnea	Flow Events	24	N2
+20846	30	N2	Sleep profile	n/a	N2
+20876	30	N2	Sleep profile	n/a	N2
+20901.563	2.019	I-Marker	PLM Events	32	N2
+20906	30	Wake	Sleep profile	n/a	Wake
+20936	30	N2	Sleep profile	n/a	N2
+20951.916	32.172	Hypopnea	Flow Events	32	N2
+20966	30	N2	Sleep profile	n/a	N2
+20996	30	N2	Sleep profile	n/a	N2
+21000.174	21.177	Hypopnea	Flow Events	21	N2
+21026	30	N2	Sleep profile	n/a	N2
+21028.274	10.927	Hypopnea	Flow Events	11	N2
+21056	30	N2	Sleep profile	n/a	N2
+21066.894	14.321	Hypopnea	Flow Events	14	N2
+21086	30	N2	Sleep profile	n/a	N2
+21102.527	23.552	Hypopnea	Flow Events	24	N2
+21116	30	N2	Sleep profile	n/a	N2
+21136.286	0.831	I-Marker	PLM Events	11	N2
+21146	30	N2	Sleep profile	n/a	N2
+21159.066	35.565	Hypopnea	Flow Events	36	N2
+21176	30	N2	Sleep profile	n/a	N2
+21205.406	26.98	Obstructive Apnea	Flow Events	27	N2
+21206	30	REM	Sleep profile	n/a	REM
+21231.173	7.381	Respiratory Arousal (EEG)	Classification Arousals	7	REM
+21236	30	N1	Sleep profile	n/a	N1
+21246.622	11.267	Desaturation	SpO2 Events	1	N1
+21266	30	N1	Sleep profile	n/a	N1
+21296	30	N2	Sleep profile	n/a	N2
+21312.476	14.763	RERA	Flow Events	15	N2
+21325.239	4	Respiratory Arousal	Classification Arousals	4	N2
+21326	30	Wake	Sleep profile	n/a	Wake
+21353.54	29.524	Obstructive Apnea	Flow Events	30	Wake
+21356	30	N1	Sleep profile	n/a	N1
+21386	30	N2	Sleep profile	n/a	N2
+21416	30	N2	Sleep profile	n/a	N2
+21432.103	36.821	Obstructive Apnea	Flow Events	37	N2
+21446	30	Wake	Sleep profile	n/a	Wake
+21476	30	Wake	Sleep profile	n/a	Wake
+21503.61	0	Lights On	EDF+ annotation	n/a	n/a
+21506	9	Wake	Sleep profile	n/a	Wake

@@ -14,6 +14,10 @@
       "Name": "MNE-BIDS",
       "Version": "0.20.0",
       "CodeURL": "https://mne.tools/mne-bids/"
+    },
+    {
+      "Name": "nemar-digestion-framework curation scripts",
+      "Description": "Rebuilt channels.tsv, the EEG sidecars, events.tsv, events.json and participants.tsv from the upstream EDF headers, annotation workbooks and data descriptor (dataset version 1.1.0)."
     }
   ],
   "License": "CC-BY-4.0",
@@ -23,13 +27,13 @@
       "URL": "https://zenodo.org/records/14873844"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.1.0",
   "EthicsApprovals": [
-    "Approval was obtained from the NIMHANS Institutional Ethics Committee [No. All participating patients provided written informed consent, ensuring they were fully aware of the study procedures and objectives. (PMC13004959, Ethics statement)"
+    "Approval was obtained from the NIMHANS Institutional Ethics Committee [No. NIMHANS/34th IEC (BS&NS DIV.)/2022 dated 05.02.2022]."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/14873844",
     "https://doi.org/10.1038/s41597-026-06747-w"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the Zenodo record (doi:10.5281/zenodo.14873844) and the data descriptor (doi:10.1038/s41597-026-06747-w)."
 }

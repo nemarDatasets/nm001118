@@ -1,3 +1,10 @@
+1.1.0 2026-12-06
+  - Rebuilt the sidecars from the recording headers: channels.tsv now lists every channel at its own sampling rate and unit with the types EEG, EOG, EMG, ECG, RESP and MISC (previously all channels were listed at 256 Hz in uV), and the *_eeg.json files give manufacturer, model, hardware filters and per-recording channel counts.
+  - Rebuilt events.tsv from the upstream annotation workbooks and the EDF+ annotations, aligned to the recording start (sleep stages plus respiratory events, desaturations, arousals, periodic limb movements and Lights On/Off markers); events.json now describes only these columns and values (one file, task-sleep_events.json, replaces the per-subject copies).
+  - Removed sub-28: its EDF holds the same signal data and recording start time as sub-15, so the dataset now has 39 participants and 39 recordings (306.05 h) instead of 40 and 313.38 h.
+  - Removed derivatives/neuralreport, whose figures (40 recordings, 313.38 h, 256 and 512 Hz) no longer matched the tree.
+  - participants.tsv: clinical_group now reads "ischemic stroke" (data descriptor); README rewritten (upstream record, scope, preprocessing, header changes, label key, ethics, licence); EthicsApprovals now holds the complete sentence of the data descriptor (it was cut after "[No."); HowToAcknowledge names the Zenodo record and the data descriptor; version set to 1.1.0.
+
 1.0.1 2026-12-05
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (68 of 404 entries are "not documented upstream") (enrich_events).
 
