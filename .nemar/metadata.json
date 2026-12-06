@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Whole-night clinical polysomnography (PSG) recordings of 39 patients with ischemic stroke from NIMHANS, Bengaluru, India (306.05 recording hours), converted to BIDS from Zenodo record 14873844 (iSLEEPS data descriptor, doi:10.1038/s41597-026-06747-w). Scalp EEG with mastoid references, EOG, EMG, ECG, airflow, respiratory effort, snore, SpO2 and other channels at their own sampling rates, with manually scored 30-second sleep stages (AASM 2017) and respiratory, desaturation, arousal and periodic-limb-movement events in the events files.",
-  "methods_description": "Overnight PSG recorded with the SOMNOscreen plus system and stored as EDF+; the deposited EDF files hold the upstream signal data unchanged (only patient and recording identification, start date and start time of the header were overwritten). Channel sampling rates are those of the EDF headers (mostly 128 Hz EEG/EOG, 256 Hz EMG/ECG, 4 Hz SpO2). Sleep stages and events were taken from the upstream annotation workbooks and EDF+ markers and aligned to the recording start.",
+  "description": "This dataset contains 39 overnight clinical polysomnography recordings of patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, with the SOMNOscreen plus system. Recordings include scalp EEG, EOG, EMG, ECG, and respiratory, oximetry, pulse, body position and light channels. Manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as BIDS events files.",
+  "methods_description": "Overnight clinical polysomnography was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+. Scalp EEG (C3, C4, O1, O2, and F3/F4 in some recordings) was referenced to the mastoids. Sleep stages were manually scored in 30-second epochs according to AASM 2017 guidelines. Hardware band-pass filters and a 50 Hz notch were applied to the biopotential channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     },
     {
-      "term": "EEG"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
       "term": "Stroke",
@@ -73,12 +75,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "EEG"
     },
     {
       "term": "sleep staging"
+    },
+    {
+      "term": "ischemic stroke"
     }
   ],
   "related_identifiers": [
@@ -113,10 +116,9 @@
   ],
   "formats": [
     ".edf",
-    ".html",
     ".json",
     ".md",
     ".tsv"
   ],
-  "source_hash": "afa89bfe0b2807d7b354597c268bfcca0dd3bdc67d45fe7e645304d4b104d994"
+  "source_hash": "1cb5e6e6932d6e889452c90693c1f52a2351496b967c9410587f9c489ba33e24"
 }
