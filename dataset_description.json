@@ -24,10 +24,11 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.14873844",
-      "URL": "https://zenodo.org/records/14873844"
+      "URL": "https://zenodo.org/records/14873844",
+      "Version": "1.0.0"
     }
   ],
-  "Version": "1.1.1",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "Approval was obtained from the NIMHANS Institutional Ethics Committee [No. NIMHANS/34th IEC (BS&NS DIV.)/2022 dated 05.02.2022]."
   ],
