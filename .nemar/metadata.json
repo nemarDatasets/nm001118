@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, using the SOMNOscreen plus system. Recordings include scalp EEG, EOG, EMG, ECG and respiratory, oximetry, pulse, body position and light channels, totalling 306 hours. Manual AASM 2017 sleep staging in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as BIDS events files.",
-  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+. EEG was recorded at C3, C4, O1 and O2 (plus F3 and F4 in some recordings) with mastoid references, alongside EOG, EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, position and light channels. Sleep was manually scored in 30-second epochs per AASM 2017 guidelines. Hardware band-pass filters with a 50 Hz notch were applied.",
+  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, with the SOMNOscreen plus system. The recordings include scalp EEG, EOG, EMG, ECG, respiratory, SpO2 and body-position channels, totalling about 306 hours. Manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic-limb-movement events are provided. The data are a BIDS conversion of a subset of the iSLEEPS dataset.",
+  "methods_description": "Overnight PSG recorded with the SOMNOmedics SOMNOscreen plus system and stored as EDF+. Scalp EEG (C3, C4, O1, O2, and F3/F4 in some recordings) was referenced to the mastoids, with EOG, EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light channels. Hardware band-pass filters with a 50 Hz notch were applied. Sleep stages were manually scored in 30-second epochs according to AASM 2017.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,20 +60,10 @@
   },
   "keywords": [
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+      "term": "polysomnography"
     },
     {
       "term": "EEG"
-    },
-    {
-      "term": "sleep staging"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
       "term": "Sleep",
@@ -81,7 +71,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "ischemic stroke"
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "clinical neurophysiology"
     }
   ],
   "related_identifiers": [
@@ -127,5 +125,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bd39dfb5b75af18edda9beed1f38f505b871e7d9a6a47e5232b74c8c0f56f1ce"
+  "source_hash": "e0000735de3c07a92aa29f0e54db0cdeea06440ff06239cb8a20549bfbe236d8"
 }
