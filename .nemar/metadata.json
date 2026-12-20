@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, with the SOMNOscreen plus system. The recordings include scalp EEG, EOG, EMG, ECG, respiratory, SpO2 and body-position channels, totalling about 306 hours. Manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic-limb-movement events are provided. The data are a BIDS conversion of a subset of the iSLEEPS dataset.",
-  "methods_description": "Overnight PSG recorded with the SOMNOmedics SOMNOscreen plus system and stored as EDF+. Scalp EEG (C3, C4, O1, O2, and F3/F4 in some recordings) was referenced to the mastoids, with EOG, EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light channels. Hardware band-pass filters with a 50 Hz notch were applied. Sleep stages were manually scored in 30-second epochs according to AASM 2017.",
+  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, using the SOMNOscreen plus system. Recordings include scalp EEG, EOG, EMG, ECG, and respiratory, SpO2, pulse, body position and light channels, with manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events. This is a BIDS conversion of a subset of the iSLEEPS dataset, supporting sleep analysis in stroke.",
+  "methods_description": "Overnight PSG recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+ files. Hardware band-pass filters were 0.2-35 Hz with a 50 Hz notch for EEG, EOG and EMG, 0.3-70 Hz for ECG, and 0.1-15 Hz for respiratory channels. EEG was recorded at C3, C4, O1 and O2 (plus F3 and F4 in 27 recordings) with mastoid references. Sleep stages were manually scored in 30-second epochs according to AASM 2017 guidelines.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -66,9 +66,7 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep staging"
     },
     {
       "term": "Stroke",
@@ -76,10 +74,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "sleep staging"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "clinical neurophysiology"
+      "term": "ischemic stroke"
     }
   ],
   "related_identifiers": [
@@ -125,5 +125,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e0000735de3c07a92aa29f0e54db0cdeea06440ff06239cb8a20549bfbe236d8"
+  "source_hash": "f5a202c501ba52297ebb694e8dc95f50fe022800b55f04b13170206205138060"
 }
