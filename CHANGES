@@ -1,20 +1,24 @@
-1.1.2 2026-12-12
+1.1.3	2026-12-20
+  - Added official CC-BY-4.0 LICENSE file and normalized CHANGES headers.
+  - Documented per-recording biopotential/MISC channel sums (17-22), EDF+ annotation audit, and BIDS directory layout in README.md.
+
+1.1.2	2026-12-12
   - Pin SourceDatasets[0].Version=1.0.0 and add derivatives/neuralreport.
 
-1.1.1 2026-12-06
+1.1.1	2026-12-06
   - README corrections after an independent audit; no data file, sidecar or event file changed. The filters bullet now says that the generic header text "HP:10.0Hz LP:1000.0Hz N:NoneHz" of sub-01 and sub-02 was not copied into channels.tsv (low_cutoff, high_cutoff and notch are n/a for those two recordings); the units sentence now says that n/a is also written where the header gives a non-unit label ("position" for Pos. in 37 recordings) and for the non-biopotential channels of sub-01 and sub-02.
   - README names the data descriptor by its title (Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients, Scientific Data 2026, doi:10.1038/s41597-026-06747-w) and uses iSLEEPS only as the acronym of the 100-patient dataset; the SpO2 alignment check is described as consistent within the 30-second resolution of the SpO2 sheet; the SN15/SN28 comparison is stated precisely (event rows identical, SN28.xlsx has no "Sleep stage" column, authors' subject_description.xlsx gives identical clinical rows).
   - Version set to 1.1.1.
 
-1.1.0 2026-12-06
+1.1.0	2026-12-06
   - Rebuilt the sidecars from the recording headers: channels.tsv now lists every channel at its own sampling rate and unit with the types EEG, EOG, EMG, ECG, RESP and MISC (previously all channels were listed at 256 Hz in uV), and the *_eeg.json files give manufacturer, model, hardware filters and per-recording channel counts.
   - Rebuilt events.tsv from the upstream annotation workbooks and the EDF+ annotations, aligned to the recording start (sleep stages plus respiratory events, desaturations, arousals, periodic limb movements and Lights On/Off markers); events.json now describes only these columns and values (one file, task-sleep_events.json, replaces the per-subject copies).
   - Removed sub-28: its EDF holds the same signal data and recording start time as sub-15, so the dataset now has 39 participants and 39 recordings (306.05 h) instead of 40 and 313.38 h.
   - Removed derivatives/neuralreport, whose figures (40 recordings, 313.38 h, 256 and 512 Hz) no longer matched the tree.
   - participants.tsv: clinical_group now reads "ischemic stroke" (data descriptor); README rewritten (upstream record, scope, preprocessing, header changes, label key, ethics, licence); EthicsApprovals now holds the complete sentence of the data descriptor (it was cut after "[No."); HowToAcknowledge names the Zenodo record and the data descriptor; version set to 1.1.0.
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (68 of 404 entries are "not documented upstream") (enrich_events).
 
-1.0.0 2026-12-04
+1.0.0	2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.
