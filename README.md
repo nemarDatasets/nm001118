@@ -54,7 +54,7 @@ All EDF+ annotation streams across the 39 recordings were audited against the ge
 ## Directory layout
 
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-sleep_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
-- `sub-01/` .. `sub-39/eeg/`: 39 overnight clinical PSG recordings (`*_task-sleep_eeg.edf`) with per-recording `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `sub-01/` .. `sub-40/` (excluding `sub-28`, 39 subject folders, `sub-*/eeg/`): 39 overnight clinical PSG recordings (`*_task-sleep_eeg.edf`) with per-recording `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
 - `code/events_code_table.json`: event label table used for BIDS event encoding.
 - `sourcedata/README`: upstream Zenodo release provenance note.
 - `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
