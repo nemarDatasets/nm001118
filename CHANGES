@@ -1,3 +1,7 @@
+1.1.5	2026-12-25
+  - README.md: corrected the description of the EDF+ annotations (65 lights on/off markers only), removed the entry for the deleted sourcedata/ directory, and explained the sampling frequencies listed in derivatives/neuralreport.
+  - Added .gitattributes. No recording, channel or event file changed.
+
 1.1.4	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Corrected Directory layout subject folder range in README.md to sub-01..sub-40 (excluding sub-28).

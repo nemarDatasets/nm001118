@@ -1,6 +1,6 @@
 # Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25.
 
 ## What this dataset is
 
@@ -51,12 +51,11 @@ The Zenodo record is licensed CC-BY-4.0, and this dataset carries the same licen
 
 ## Identifier screening and EDF+ annotations
 
-All EDF+ annotation streams across the 39 recordings were audited against the generated `*_events.tsv` tables and consist exclusively of AASM clinical sleep-stage labels and scored respiratory, arousal, desaturation, movement, and body-position event labels (no personal names or patient identifiers).
+The header and every EDF+ annotation of the 39 recordings were read in full. The annotation channels contain only 65 lighting markers: `Lights On` (27), `Lights Off` (23), `lights off` (9) and `lights on` (6). They contain no sleep stages, scored events, personal names or patient identifiers; the sleep stages and scored events in `*_events.tsv` come from the upstream workbooks. An automated name check may flag `Lights Off` because it is two capitalised words; it is the marker for the room lights being switched off.
 
 ## Directory layout
 
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-sleep_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-01/` .. `sub-40/` (excluding `sub-28`, 39 subject folders, `sub-*/eeg/`): 39 overnight clinical PSG recordings (`*_task-sleep_eeg.edf`) with per-recording `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
 - `code/events_code_table.json`: event label table used for BIDS event encoding.
-- `sourcedata/README`: upstream Zenodo release provenance note.
-- `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
+- `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`). The sampling frequencies it lists (256 and 512 Hz) are the highest channel rate of each file, not the EEG rate given above.
