@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS in Bengaluru, India, with the SOMNOscreen plus system. The recordings include scalp EEG, EOG, EMG, ECG and respiratory and oximetry channels. Manual AASM 2017 sleep staging in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as BIDS events files. The dataset is a BIDS conversion of a subset of the iSLEEPS collection, intended for sleep analysis in stroke.",
-  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH), stored as EDF+ and converted to EDF with Dominos software. Channels include EEG (C3, C4, O1, O2, and F3/F4 in some recordings, referenced to mastoids), two EOG, chin EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light. Sampling rates were mostly 128 or 256 Hz for EEG. Sleep stages were scored manually in 30-second epochs according to AASM 2017 guidelines. Recording duration ranged from 3.93 to 9.31 hours.",
+  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, with the SOMNOscreen plus system. The recordings include scalp EEG, EOG, EMG, ECG and respiratory, oximetry, pulse, body position and light channels. Manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as BIDS events files. The dataset is a BIDS conversion of a subset of the iSLEEPS collection.",
+  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+, then converted to EDF with Dominos software. Hardware band-pass filters were 0.2-35 Hz with a 50 Hz notch for EEG, EOG and EMG, 0.3-70 Hz for ECG, and 0.1-15 Hz for respiratory channels. EEG and EOG were sampled at 128 Hz in most recordings and 256 Hz in four. Sleep stages were manually scored in 30-second epochs following AASM 2017 guidelines.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,14 +60,13 @@
   },
   "keywords": [
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+      "term": "polysomnography"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "EEG"
+    },
+    {
+      "term": "sleep staging"
     },
     {
       "term": "Stroke",
@@ -75,10 +74,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "EEG"
-    },
-    {
-      "term": "sleep staging"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
       "term": "ischemic stroke"
@@ -127,5 +125,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1c8e69513da2cc8af39302b8837033ff44243b6247e7a26ae4cc6abbceb49328"
+  "source_hash": "10fad8cd93d8c7f54513e2143267372feb1f7babd848672ae7f90ca8dd1a71d5"
 }
