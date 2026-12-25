@@ -1,5 +1,6 @@
 1.1.5	2026-12-25
   - README.md: corrected the description of the EDF+ annotations (65 lights on/off markers only), removed the entry for the deleted sourcedata/ directory, and explained the sampling frequencies listed in derivatives/neuralreport.
+  - Regenerated derivatives/neuralreport from the 39 recordings; report.html is now a regular file (its content was missing from the archive before).
   - Added .gitattributes. No recording, channel or event file changed.
 
 1.1.4	2026-12-20

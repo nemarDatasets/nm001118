@@ -6,6 +6,8 @@ The original source files (sourcedata/) are not part of this NEMAR copy: they we
 
 This is a BIDS (EEG, raw) version of 39 overnight clinical polysomnography (PSG) recordings of patients with ischemic stroke, recorded at the National Institute of Mental Health and Neurosciences (NIMHANS), Bengaluru, India, with the SOMNOscreen plus system (SOMNOmedics GmbH). The recordings, each stored as one EDF+ file per participant, hold scalp EEG (C3, C4, O1 and O2 in every recording and F3 and F4 in 27 of the 39, each channel labelled with its mastoid reference M1 or M2), two EOG channels, EMG, ECG, and airflow, respiratory effort, snore, SpO2, pulse, body position and light-level channels; the exact channel list differs between recordings (20 to 28 total channels per `channels.tsv`, corresponding to 17, 18, 19, 20, 21, or 22 biopotential/MISC channels plus 3 to 6 respiratory channels in `*_eeg.json`). Manual sleep scoring (30-second epochs, AASM 2017) and the scored respiratory, desaturation, arousal and periodic-limb-movement events are provided as `events.tsv` files. The total recording time is 306.05 hours (3.93 to 9.31 hours per recording).
 
+## Source
+
 This dataset converts the Zenodo record "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients" (Maiti, Suvadeep; S, Mythirayee; Bapi, Raju Surampudi; Srijithesh, PR; Sharma, Shivam; published 2025-02-15; doi:10.5281/zenodo.14873844; https://zenodo.org/records/14873844). The record has a single version. The data are described in the data descriptor "Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients" (Scientific Data, 2026, doi:10.1038/s41597-026-06747-w); "iSLEEPS" is the acronym the descriptor gives to the full 100-patient dataset.
 
 ## Participants and recordings
