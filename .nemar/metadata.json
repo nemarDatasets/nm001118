@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Overnight clinical polysomnography recordings from 39 patients with ischemic stroke, collected at NIMHANS, Bengaluru, India, and converted to BIDS (EEG, raw). Recordings include scalp EEG, EOG, EMG, ECG and respiratory, oximetry, pulse, position and light channels. Manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as events files. The data are a subset (39 of 100 patients) of the iSLEEPS dataset described in the associated data descriptor.",
-  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+, with scalp EEG (C3, C4, O1, O2, and F3, F4 in some recordings) referenced to mastoids, EOG, EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light channels. Hardware band-pass filters were applied (0.2-35 Hz with 50 Hz notch for EEG/EOG/EMG). Sleep stages were manually scored in 30-second epochs according to AASM 2017 guidelines.",
+  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS in Bengaluru, India, with the SOMNOscreen plus system. The recordings include scalp EEG, EOG, EMG, ECG and respiratory and oximetry channels. Manual AASM 2017 sleep staging in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as BIDS events files. The dataset is a BIDS conversion of a subset of the iSLEEPS collection, intended for sleep analysis in stroke.",
+  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH), stored as EDF+ and converted to EDF with Dominos software. Channels include EEG (C3, C4, O1, O2, and F3/F4 in some recordings, referenced to mastoids), two EOG, chin EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light. Sampling rates were mostly 128 or 256 Hz for EEG. Sleep stages were scored manually in 30-second epochs according to AASM 2017 guidelines. Recording duration ranged from 3.93 to 9.31 hours.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -127,5 +127,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e67ac71c89c7d5330c7596f58944c79efd21274e10132053d4f25d3714d3ea13"
+  "source_hash": "1c8e69513da2cc8af39302b8837033ff44243b6247e7a26ae4cc6abbceb49328"
 }
