@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, and converted to BIDS (EEG, raw). Recordings include scalp EEG, EOG, EMG, ECG and respiratory, oximetry and body-position channels. Manual AASM 2017 sleep staging in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as events files. The dataset is a subset of the larger iSLEEPS collection.",
-  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+ files, with scalp EEG (C3, C4, O1, O2, and F3/F4 in some recordings) referenced to mastoids, two EOG channels, EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light. Hardware band-pass filters were 0.2-35 Hz with a 50 Hz notch for EEG, EOG and EMG, 0.3-70 Hz for ECG, and 0.1-15 Hz for respiratory channels. Sleep stages were manually scored in 30-second epochs according to AASM 2017 guidelines.",
+  "description": "Overnight polysomnography (PSG) recordings from 39 patients with ischemic stroke at NIMHANS, Bengaluru, India, recorded with the SOMNOscreen plus system. The dataset includes scalp EEG, EOG, EMG, ECG and respiratory channels, with sleep stages manually scored in 30-second epochs per AASM 2017 guidelines. It also includes annotated respiratory, limb movement, arousal and SpO2 events. It is a BIDS conversion of a subset of the iSLEEPS dataset.",
+  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH), stored as EDF+ and converted to EDF with Dominos software. Channels include scalp EEG (C3, C4, O1, O2, and F3/F4 in some recordings), two EOG channels, EMG, ECG, respiratory and SpO2 channels. Sleep stages were manually scored in 30-second epochs according to AASM 2017. Hardware filters were 0.2-35 Hz with a 50 Hz notch for EEG, EOG and EMG.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,10 +76,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "ischemic stroke"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "sleep"
+      "term": "ischemic stroke"
     }
   ],
   "related_identifiers": [
@@ -102,11 +104,6 @@
       "identifier": "https://nemar.org/dataset/nm001118",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.6084/m9.figshare.29253068",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -125,5 +122,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0d72a15ed6597446c312feb26a7274e916647926cb3bebcc966b0599b99a0a3a"
+  "source_hash": "187ff11edec97de4220751538c27fedc8b752511138dc62ae3f1afa02b4cf576"
 }
