@@ -14,7 +14,7 @@ This dataset converts the Zenodo record "Polysomnography Dataset for Sleep Analy
 - Each participant has one recording. There are 39 participant rows and 39 subject directories. The gap in the numbering reflects the removal of one duplicate in release 1.1.0.
 - The conversion omitted `SN28.edf` and its workbook `SN28.xlsx`. The EDF has the same signal samples, channel list, record count and start time as another recording in the release. The two workbooks agree on the sleep profile and event times, names and values, although one lacks a sleep-stage column.
 - The paper describes anonymised case numbers in the file names. Some patient labels in the original EDF headers recur across distinct recordings of different lengths and start times. Those header labels were excluded from the BIDS files.
-- Age and sex are not part of the Zenodo files; the descriptor reports them for the 100 patients only as group statistics, so `participants.tsv` holds only the species, the clinical group (ischemic stroke, diagnosed within one month of onset according to the descriptor) and the recording duration in hours.
+- The Zenodo description mentions a clinical workbook (`subject_description.xlsx`) for the full cohort. The 82 files in this release do not include that workbook. The participant table records a BIDS label, species, clinical group and recording duration. The study enrolled patients diagnosed with ischemic stroke within one month of onset.
 
 ## Task label
 
@@ -22,7 +22,7 @@ There is one task, `task-sleep`: the overnight PSG recording of a patient, with 
 
 ## What the signals are (raw or preprocessed)
 
-- The EDF+ files are the recordings as provided in the Zenodo record. According to the data descriptor, the SOMNOmedics system stored the signals in EDF+ "preserving raw signals", and the files were then converted to EDF with Dominos software. `DatasetType` is therefore `raw`.
+- The EDF+ files retain the raw signals from Zenodo. The conversion replaced identifying header fields and recording timestamps as described below. According to the data descriptor, the SOMNOmedics system stored the signals in EDF+ "preserving raw signals", and the files were then converted to EDF with Dominos software. `DatasetType` is therefore `raw`.
 - Filters. The data descriptor states hardware band-pass filters of 0.2 to 35 Hz with a 50 Hz notch for EEG, EOG and EMG, 0.3 to 70 Hz with a notch for ECG, and 0.1 to 15 Hz for respiratory channels; these are written in `HardwareFilters` of each `*_eeg.json`. `SoftwareFilters` is `n/a` because neither the descriptor nor the headers name a software filter applied to the stored signals. The `prefilter` field of the EDF headers is filled for some channels only and does not always agree with the descriptor (for example `HP:10.0Hz N:50.0Hz` on EMG, `HP:0.2Hz LP:1000.0Hz N:50.0Hz` on ECG); for the 37 recordings other than `sub-01` and `sub-02` the header values are given as written in the `low_cutoff`, `high_cutoff` and `notch` columns of `channels.tsv`, and `n/a` is written where the header is empty. In `sub-01` and `sub-02` every header signal reads the generic text `HP:10.0Hz LP:1000.0Hz N:NoneHz` (see the last bullet of this section); that text was not copied, and the three columns are `n/a` for all channels of these two recordings.
 - The downsampling to 100 Hz and the `.npz` epoch files described in the descriptor's "Data preprocessing" section belong to the authors' benchmark code and are not in the record, so they are not in this dataset.
 - The paper gives nominal acquisition rates of 128 Hz for EEG, EOG and respiratory channels, 256 Hz for EMG, ECG and snore, and 4 Hz for SpO2. Actual rates vary across files. Respiratory channels in the deposited files use 32 or 256 Hz. Sampling rates are those of the EDF headers and are listed per channel in `channels.tsv`: EEG and EOG are 128 Hz in 35 recordings and 256 Hz in `sub-01`, `sub-02`, `sub-13` and `sub-17`; in `sub-01` and `sub-02` every channel is sampled at 256 Hz; in the other recordings the remaining channels range from 4 Hz (SpO2, pulse, position, light) to 256 Hz, and the ECG, the two chin EMG channels and the snore channel of `sub-13` and `sub-17` are 512 Hz. The `SamplingFrequency` field of each `*_eeg.json` is the highest EEG sampling rate of the recording. The recordings have between 20 and 28 channels (20 recordings have 28).
@@ -49,9 +49,18 @@ The data descriptor (Methods, "Ethical consideration") states: "Approval was obt
 
 The Zenodo record is licensed CC-BY-4.0, and this dataset carries the same licence. Please cite the Zenodo record (doi:10.5281/zenodo.14873844) and the data descriptor (doi:10.1038/s41597-026-06747-w).
 
-## Identifier screening and EDF+ annotations
+## Room lighting markers
 
-The header and every EDF+ annotation of the 39 recordings were read in full. The annotation channels contain only 65 lighting markers: `Lights On` (27), `Lights Off` (23), `lights off` (9) and `lights on` (6). They contain no sleep stages, scored events, personal names or patient identifiers; the sleep stages and scored events in `*_events.tsv` come from the upstream workbooks. An automated name check may flag `Lights Off` because it is two capitalised words; it is the marker for the room lights being switched off.
+The 65 text annotations in the EDF+ files mark changes in room lighting. In each event table, filter `event_source` to `EDF+ annotation` to recover these markers and their onsets. The spelling in `trial_type` matches the EDF+ text.
+
+| Marker | Count | Meaning |
+| --- | ---: | --- |
+| `Lights Off` | 23 | Room lights switched off |
+| `lights off` | 9 | Room lights switched off |
+| `Lights On` | 27 | Room lights switched on |
+| `lights on` | 6 | Room lights switched on |
+
+A name detector can flag the two capitalised words in `Lights Off`. This label describes the room lighting. The sleep stages and scored clinical events come from the annotation workbooks.
 
 ## Directory layout
 

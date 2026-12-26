@@ -83,11 +83,11 @@
       "source": "see description"
     },
     "Lights Off": {
-      "description": "EDF+ marker 'Lights Off' (kept with the capitalisation recorded in the file); not defined in the record or the data descriptor",
+      "description": "EDF+ room lighting marker 'Lights Off'. The lights were switched off. The event table preserves the original spelling.",
       "source": "see description"
     },
     "Lights On": {
-      "description": "EDF+ marker 'Lights On' (kept with the capitalisation recorded in the file); the data descriptor refers to “Lights On” as the time after which unscorable epochs typically occur",
+      "description": "EDF+ room lighting marker 'Lights On'. The lights were switched on. The event table preserves the original spelling.",
       "source": "see description"
     },
     "Mixed Apnea": {
@@ -183,11 +183,11 @@
       "source": "paper: \"sleep stages manually scored at 30-second epochs ... as per AASM (2017) guidelines\" and \"Sleep stage W\" (wake)"
     },
     "lights off": {
-      "description": "EDF+ marker 'Lights Off' (kept with the capitalisation recorded in the file); not defined in the record or the data descriptor",
+      "description": "EDF+ room lighting marker 'lights off'. The lights were switched off. The event table preserves the original spelling.",
       "source": "see description"
     },
     "lights on": {
-      "description": "EDF+ marker 'Lights On' (kept with the capitalisation recorded in the file); the data descriptor refers to “Lights On” as the time after which unscorable epochs typically occur",
+      "description": "EDF+ room lighting marker 'lights on'. The lights were switched on. The event table preserves the original spelling.",
       "source": "see description"
     }
   },

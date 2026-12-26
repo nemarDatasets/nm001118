@@ -1,3 +1,8 @@
+1.1.8	2026-12-26
+  - Documented the 65 EDF+ room lighting markers and their original spellings in README.md, task-sleep_events.json and the event code table.
+  - Clarified which clinical metadata are available in the Zenodo file list and which header fields changed during conversion.
+  - Regenerated NeuralReport in regular Git. The recordings and event tables are unchanged.
+
 1.1.7	2026-12-26
   - README.md explains the 39-recording subset, distinguishes respiratory channels from the sidecar counts and compares acquisition rates with EDF channel rates.
   - Clarified participant labels in participants.json and removed individual file-to-participant examples from the documentation.
