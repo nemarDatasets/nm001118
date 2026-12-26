@@ -8,7 +8,7 @@ This is a BIDS (EEG, raw) version of 39 overnight clinical polysomnography (PSG)
 
 ## Source
 
-This dataset converts the Zenodo record "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients" (Maiti, Suvadeep; S, Mythirayee; Bapi, Raju Surampudi; Srijithesh, PR; Sharma, Shivam; published 2025-02-15; doi:10.5281/zenodo.14873844; https://zenodo.org/records/14873844). The record has a single version. The data are described in the data descriptor "Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients" (Scientific Data, 2026, doi:10.1038/s41597-026-06747-w); "iSLEEPS" is the acronym the descriptor gives to the full 100-patient dataset.
+This dataset converts the Zenodo record "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients" (Maiti, Suvadeep; S, Mythirayee; Bapi, Raju Surampudi; Srijithesh, PR; Sharma, Shivam; published 2025-02-15; doi:10.5281/zenodo.14873844; https://zenodo.org/records/14873844). The record has a single version (v1) and states no version number of its own. The data are described in the data descriptor "Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients" (Scientific Data, 2026, doi:10.1038/s41597-026-06747-w); "iSLEEPS" is the acronym the descriptor gives to the full 100-patient dataset.
 
 ## Participants and recordings
 

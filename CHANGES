@@ -1,3 +1,7 @@
+1.1.6	2026-12-26
+  - dataset_description.json: the source version is now v1, the only version of the Zenodo record. The earlier value 1.0.0 is not stated in the record.
+  - No recording, channel or event file changed.
+
 1.1.5	2026-12-25
   - README.md: corrected the description of the EDF+ annotations (65 lights on/off markers only), removed the entry for the deleted sourcedata/ directory, and explained the sampling frequencies listed in derivatives/neuralreport.
   - Regenerated derivatives/neuralreport from the 39 recordings; report.html is now a regular file (its content was missing from the archive before).
