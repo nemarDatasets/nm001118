@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients",
-  "description": "This dataset provides 39 overnight clinical polysomnography recordings from patients with ischemic stroke, collected at NIMHANS, Bengaluru, India, with the SOMNOscreen plus system. Recordings include scalp EEG, EOG, EMG, ECG, and respiratory, SpO2, pulse, body position and light channels. Manual AASM 2017 sleep scoring in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as BIDS events files. It is a BIDS conversion of a subset of the iSLEEPS dataset.",
-  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+, with hardware band-pass filters (0.2-35 Hz for EEG, EOG and EMG; 0.3-70 Hz for ECG; 0.1-15 Hz for respiratory channels) and a 50 Hz notch. Sleep stages were scored manually in 30-second epochs according to AASM 2017 guidelines. Recording lengths range from 3.93 to 9.31 hours.",
+  "description": "Overnight clinical polysomnography (PSG) recordings from 39 patients with ischemic stroke, acquired at NIMHANS, Bengaluru, India, and converted to BIDS (EEG, raw). Recordings include scalp EEG, EOG, EMG, ECG and respiratory, oximetry and body-position channels. Manual AASM 2017 sleep staging in 30-second epochs and scored respiratory, desaturation, arousal and periodic limb movement events are provided as events files. The dataset is a subset of the larger iSLEEPS collection.",
+  "methods_description": "Overnight PSG was recorded with the SOMNOscreen plus system (SOMNOmedics GmbH) and stored as EDF+ files, with scalp EEG (C3, C4, O1, O2, and F3/F4 in some recordings) referenced to mastoids, two EOG channels, EMG, ECG, airflow, respiratory effort, snore, SpO2, pulse, body position and light. Hardware band-pass filters were 0.2-35 Hz with a 50 Hz notch for EEG, EOG and EMG, 0.3-70 Hz for ECG, and 0.1-15 Hz for respiratory channels. Sleep stages were manually scored in 30-second epochs according to AASM 2017 guidelines.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -125,5 +125,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "38b8bf7b094f7b0608bd162531ca5934c5ca7c8925c2556251c47b05459d15b0"
+  "source_hash": "0d72a15ed6597446c312feb26a7274e916647926cb3bebcc966b0599b99a0a3a"
 }
