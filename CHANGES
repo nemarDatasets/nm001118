@@ -1,3 +1,8 @@
+1.1.7	2026-12-26
+  - README.md explains the 39-recording subset, distinguishes respiratory channels from the sidecar counts and compares acquisition rates with EDF channel rates.
+  - Clarified participant labels in participants.json and removed individual file-to-participant examples from the documentation.
+  - Refreshed the regular Git NeuralReport for the 39 retained recordings. No EDF or event data changed.
+
 1.1.6	2026-12-26
   - dataset_description.json: the source version is now v1, the only version of the Zenodo record. The earlier value 1.0.0 is not stated in the record.
   - No recording, channel or event file changed.

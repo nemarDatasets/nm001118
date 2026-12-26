@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Participant label; the number is the number of the upstream recording (sub-05 is SN5.edf). sub-28 is not present, see README."
+    "Description": "Unique BIDS participant label. A gap in the numbering reflects the exclusion of a duplicate recording."
   },
   "species": {
     "Description": "Species of the participant"
