@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001118-blue)](https://doi.org/10.82901/nemar.nm001118)
+
 # Polysomnography Dataset for Sleep Analysis in Indian Stroke Patients
 
 This raw BIDS dataset contains 39 distinct overnight polysomnography (PSG) recordings from patients with ischemic stroke at the National Institute of Mental Health and Neurosciences (NIMHANS), Bengaluru, India. One of the 40 EDF files in the Zenodo release duplicates another recording. The 39 recordings total 306.05 hours and range from 3.93 to 9.31 hours each.
